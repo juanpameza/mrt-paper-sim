@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-30T21:22:07",
+ "generatedAt": "2026-11-30T21:37:09",
  "asof": "2026-11-30",
- "lastPoll": "2026-11-30T16:22-05:00",
+ "lastPoll": "2026-11-30T16:37-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -4556,7 +4556,7 @@
      "openedAt": "16:22",
      "lastMark": 3.13,
      "lastMarkDate": "2026-11-30",
-     "lastMarkTime": "16:22",
+     "lastMarkTime": "16:37",
      "markSource": "chain",
      "marks": [
       {
@@ -4592,7 +4592,7 @@
        "mark": 3.13,
        "source": "chain",
        "price": 171.02,
-       "time": "16:22"
+       "time": "16:37"
       }
      ]
     }
@@ -4680,27 +4680,6 @@
      }
     },
     {
-     "date": "2026-11-12",
-     "ticker": "AMD",
-     "action": "skip",
-     "reason": "deployment cap: 443 left, spread costs 475",
-     "time": "16:07"
-    },
-    {
-     "date": "2026-11-12",
-     "ticker": "AMD",
-     "action": "skip",
-     "reason": "deployment cap: 443 left, spread costs 473",
-     "time": "16:22"
-    },
-    {
-     "date": "2026-11-12",
-     "ticker": "AMD",
-     "action": "skip",
-     "reason": "deployment cap: 443 left, spread costs 485",
-     "time": "16:37"
-    },
-    {
      "date": "2026-11-16",
      "ticker": "FCX",
      "action": "exit",
@@ -4710,13 +4689,6 @@
       "exit": 0.97,
       "pnl": -110.6
      }
-    },
-    {
-     "date": "2026-11-16",
-     "ticker": "DIS",
-     "action": "skip",
-     "reason": "earnings 2026-11-17 before expiry 2026-12-18",
-     "time": "16:07"
     },
     {
      "date": "2026-11-17",
@@ -5307,6 +5279,34 @@
      "action": "skip",
      "reason": "position limit 182 < spread cost 245",
      "time": "16:22"
+    },
+    {
+     "date": "2026-11-30",
+     "ticker": "HOOD",
+     "action": "skip",
+     "reason": "position limit 182 < spread cost 218",
+     "time": "16:37"
+    },
+    {
+     "date": "2026-11-30",
+     "ticker": "WMT",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 135/130: long leg open interest 661 < 1000; 130/125: long leg bid/ask 0.85 wider than 0.40; 140/135: long leg open interest 129 < 1000",
+     "time": "16:37"
+    },
+    {
+     "date": "2026-11-30",
+     "ticker": "QQQ",
+     "action": "skip",
+     "reason": "deployment cap: 350 left, spread costs 497",
+     "time": "16:37"
+    },
+    {
+     "date": "2026-11-30",
+     "ticker": "SPY",
+     "action": "skip",
+     "reason": "deployment cap: 350 left, spread costs 485",
+     "time": "16:37"
     }
    ]
   }
@@ -5570,7 +5570,7 @@
     "openedAt": "10:52",
     "lastMark": 3.34,
     "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -5613,7 +5613,7 @@
       "mark": 3.34,
       "source": "chain",
       "price": 50.71,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },
@@ -5769,9 +5769,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.43,
+    "lastMark": 7.53,
     "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -5811,10 +5811,10 @@
      },
      {
       "date": "2026-11-30",
-      "mark": 7.43,
+      "mark": 7.53,
       "source": "chain",
       "price": 658.15,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },
@@ -5877,7 +5877,7 @@
     "openedAt": "12:52",
     "lastMark": 3.69,
     "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -5920,7 +5920,7 @@
       "mark": 3.69,
       "source": "chain",
       "price": 171.02,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },
@@ -5981,9 +5981,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 3.03,
+    "lastMark": 2.99,
     "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -6002,10 +6002,10 @@
      },
      {
       "date": "2026-11-30",
-      "mark": 3.03,
+      "mark": 2.99,
       "source": "chain",
       "price": 332.15,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    }

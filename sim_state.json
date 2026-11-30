@@ -4637,7 +4637,7 @@
   }
  ],
  "lastBar": "2026-11-30",
- "lastRun": "2026-11-30T21:07:09",
+ "lastRun": "2026-11-30T21:22:07",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -4860,7 +4860,7 @@
    "reason": "RSI 34.1 above 30"
   }
  },
- "lastPoll": "2026-11-30T16:07-05:00",
+ "lastPoll": "2026-11-30T16:22-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -8535,9 +8535,9 @@
      },
      "createdAt": "2026-11-23T21:22:07",
      "openedAt": "16:22",
-     "lastMark": 3.2,
+     "lastMark": 3.13,
      "lastMarkDate": "2026-11-30",
-     "lastMarkTime": "16:07",
+     "lastMarkTime": "16:22",
      "markSource": "chain",
      "marks": [
       {
@@ -8570,10 +8570,10 @@
       },
       {
        "date": "2026-11-30",
-       "mark": 3.2,
+       "mark": 3.13,
        "source": "chain",
-       "price": 170.98,
-       "time": "16:07"
+       "price": 171.02,
+       "time": "16:22"
       }
      ]
     }
@@ -9526,6 +9526,48 @@
      "action": "skip",
      "reason": "valid setup, already have a position",
      "time": "16:07"
+    },
+    {
+     "date": "2026-11-30",
+     "ticker": "HOOD",
+     "action": "skip",
+     "reason": "position limit 182 < spread cost 215",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-11-30",
+     "ticker": "WMT",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 135/130: long leg open interest 661 < 1000; 130/125: long leg bid/ask 0.90 wider than 0.41; 140/135: long leg open interest 129 < 1000",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-11-30",
+     "ticker": "GS",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 830/840: long leg open interest 414 < 1000; 825/835: long leg open interest 153 < 1000; 835/845: long leg open interest 79 < 1000",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-11-30",
+     "ticker": "QQQ",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 655/665: debit 5.64 over 50% of width; 650/660: debit 6.08 over 50% of width; 660/670: debit 5.48 over 50% of width",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-11-30",
+     "ticker": "SPY",
+     "action": "skip",
+     "reason": "deployment cap: 350 left, spread costs 500",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-11-30",
+     "ticker": "NFLX",
+     "action": "skip",
+     "reason": "position limit 182 < spread cost 245",
+     "time": "16:22"
     }
    ],
    "lastSkip": {
@@ -9535,7 +9577,7 @@
     },
     "WMT": {
      "date": "2026-11-30",
-     "reason": "no strike pair passed (2027-01-15): 135/130: long leg open interest 661 < 1000; 130/125: long leg bid/ask 1.13 wider than 0.35; 140/135: long leg open interest 129 < 1000"
+     "reason": "no strike pair passed (2027-01-15): 135/130: long leg open interest 661 < 1000; 130/125: long leg bid/ask 0.90 wider than 0.41; 140/135: long leg open interest 129 < 1000"
     },
     "HD": {
      "date": "2026-11-10",
@@ -9551,7 +9593,7 @@
     },
     "HOOD": {
      "date": "2026-11-30",
-     "reason": "position limit 182 < spread cost 233"
+     "reason": "position limit 182 < spread cost 215"
     },
     "COIN": {
      "date": "2026-11-04",
@@ -9607,11 +9649,11 @@
     },
     "NFLX": {
      "date": "2026-11-30",
-     "reason": "position limit 182 < spread cost 248"
+     "reason": "position limit 182 < spread cost 245"
     },
     "GS": {
      "date": "2026-11-30",
-     "reason": "no strike pair passed (2027-01-15): 825/835: long leg open interest 153 < 1000; 820/830: long leg open interest 107 < 1000; 830/840: long leg open interest 414 < 1000"
+     "reason": "no strike pair passed (2027-01-15): 830/840: long leg open interest 414 < 1000; 825/835: long leg open interest 153 < 1000; 835/845: long leg open interest 79 < 1000"
     },
     "NEM": {
      "date": "2026-11-27",
@@ -9623,11 +9665,11 @@
     },
     "SPY": {
      "date": "2026-11-30",
-     "reason": "no strike pair passed (2027-01-15): 730/740: debit 6.34 over 50% of width; 725/735: debit 6.58 over 50% of width; 735/745: debit 5.88 over 50% of width"
+     "reason": "deployment cap: 350 left, spread costs 500"
     },
     "QQQ": {
      "date": "2026-11-30",
-     "reason": "no strike pair passed (2027-01-15): 655/665: debit 5.93 over 50% of width; 650/660: debit 6.30 over 50% of width; 660/670: debit 5.65 over 50% of width"
+     "reason": "no strike pair passed (2027-01-15): 655/665: debit 5.64 over 50% of width; 650/660: debit 6.08 over 50% of width; 660/670: debit 5.48 over 50% of width"
     },
     "NVDA": {
      "date": "2026-11-30",
@@ -9897,9 +9939,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 3.76,
+    "lastMark": 3.34,
     "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -9939,10 +9981,10 @@
      },
      {
       "date": "2026-11-30",
-      "mark": 3.76,
+      "mark": 3.34,
       "source": "chain",
-      "price": 50.7,
-      "time": "16:07"
+      "price": 50.71,
+      "time": "16:22"
      }
     ]
    },
@@ -10098,9 +10140,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.04,
+    "lastMark": 7.43,
     "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -10140,10 +10182,10 @@
      },
      {
       "date": "2026-11-30",
-      "mark": 8.04,
+      "mark": 7.43,
       "source": "chain",
       "price": 658.15,
-      "time": "16:07"
+      "time": "16:22"
      }
     ]
    },
@@ -10204,9 +10246,9 @@
     },
     "createdAt": "2026-11-20T17:52:14",
     "openedAt": "12:52",
-    "lastMark": 4.18,
+    "lastMark": 3.69,
     "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -10246,10 +10288,10 @@
      },
      {
       "date": "2026-11-30",
-      "mark": 4.18,
+      "mark": 3.69,
       "source": "chain",
-      "price": 170.98,
-      "time": "16:07"
+      "price": 171.02,
+      "time": "16:22"
      }
     ]
    },
@@ -10310,9 +10352,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 3.23,
+    "lastMark": 3.03,
     "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -10331,10 +10373,10 @@
      },
      {
       "date": "2026-11-30",
-      "mark": 3.23,
+      "mark": 3.03,
       "source": "chain",
-      "price": 332.17,
-      "time": "16:07"
+      "price": 332.15,
+      "time": "16:22"
      }
     ]
    }

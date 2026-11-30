@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-30T15:07:09",
+ "generatedAt": "2026-11-30T15:22:04",
  "asof": "2026-11-30",
- "lastPoll": "2026-11-30T10:07-05:00",
+ "lastPoll": "2026-11-30T10:22-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -909,27 +909,6 @@
     "exit": 0.9,
     "pnl": -108.6
    }
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "GOOGL",
-   "action": "skip",
-   "reason": "RSI 35.9 above 30",
-   "time": "12:52"
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "TGT",
-   "action": "skip",
-   "reason": "RSI 63.7 below 70",
-   "time": "12:52"
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "JPM",
-   "action": "skip",
-   "reason": "RSI 36.4 above 30",
-   "time": "12:52"
   },
   {
    "date": "2026-11-25",
@@ -2670,6 +2649,27 @@
    "action": "skip",
    "reason": "RSI 58.6 below 70",
    "time": "10:07"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "DIS",
+   "action": "skip",
+   "reason": "RSI 69.5 below 70",
+   "time": "10:22"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "WMT",
+   "action": "skip",
+   "reason": "RSI 59.4 below 70",
+   "time": "10:22"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "TSLA",
+   "action": "skip",
+   "reason": "RSI 58.5 below 70",
+   "time": "10:22"
   }
  ],
  "shadow": {
@@ -4554,9 +4554,9 @@
      },
      "createdAt": "2026-11-23T21:22:07",
      "openedAt": "16:22",
-     "lastMark": 2.82,
+     "lastMark": 3.02,
      "lastMarkDate": "2026-11-30",
-     "lastMarkTime": "10:07",
+     "lastMarkTime": "10:22",
      "markSource": "chain",
      "marks": [
       {
@@ -4589,10 +4589,10 @@
       },
       {
        "date": "2026-11-30",
-       "mark": 2.82,
+       "mark": 3.02,
        "source": "chain",
-       "price": 167.71,
-       "time": "10:07"
+       "price": 167.16,
+       "time": "10:22"
       }
      ]
     }
@@ -5568,9 +5568,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 3.55,
+    "lastMark": 3.47,
     "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5610,10 +5610,10 @@
      },
      {
       "date": "2026-11-30",
-      "mark": 3.55,
+      "mark": 3.47,
       "source": "chain",
-      "price": 50.82,
-      "time": "10:07"
+      "price": 50.72,
+      "time": "10:22"
      }
     ]
    },
@@ -5769,9 +5769,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.8,
+    "lastMark": 7.3,
     "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5811,10 +5811,10 @@
      },
      {
       "date": "2026-11-30",
-      "mark": 7.8,
+      "mark": 7.3,
       "source": "chain",
-      "price": 655.97,
-      "time": "10:07"
+      "price": 656.2,
+      "time": "10:22"
      }
     ]
    },
@@ -5875,9 +5875,9 @@
     },
     "createdAt": "2026-11-20T17:52:14",
     "openedAt": "12:52",
-    "lastMark": 3.26,
+    "lastMark": 3.65,
     "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5917,10 +5917,10 @@
      },
      {
       "date": "2026-11-30",
-      "mark": 3.26,
+      "mark": 3.65,
       "source": "chain",
-      "price": 167.71,
-      "time": "10:07"
+      "price": 167.16,
+      "time": "10:22"
      }
     ]
    },
@@ -5981,9 +5981,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 3.25,
+    "lastMark": 3.27,
     "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:22",
     "markSource": "chain",
     "marks": [
      {
@@ -6002,10 +6002,10 @@
      },
      {
       "date": "2026-11-30",
-      "mark": 3.25,
+      "mark": 3.27,
       "source": "chain",
-      "price": 333.94,
-      "time": "10:07"
+      "price": 333.43,
+      "time": "10:22"
      }
     ]
    }
@@ -6127,27 +6127,6 @@
      "target": 4.3,
      "cost": 215.0
     }
-   },
-   {
-    "date": "2026-11-25",
-    "ticker": "QQQ",
-    "action": "skip",
-    "reason": "RSI 38.4 above 30",
-    "time": "14:37"
-   },
-   {
-    "date": "2026-11-25",
-    "ticker": "MSFT",
-    "action": "skip",
-    "reason": "RSI 39.4 above 30",
-    "time": "14:37"
-   },
-   {
-    "date": "2026-11-25",
-    "ticker": "AVGO",
-    "action": "skip",
-    "reason": "RSI 39.7 above 30",
-    "time": "14:37"
    },
    {
     "date": "2026-11-25",
@@ -6967,6 +6946,27 @@
     "action": "skip",
     "reason": "RSI 58.6 below 70",
     "time": "10:07"
+   },
+   {
+    "date": "2026-11-30",
+    "ticker": "DIS",
+    "action": "skip",
+    "reason": "RSI 69.5 below 70",
+    "time": "10:22"
+   },
+   {
+    "date": "2026-11-30",
+    "ticker": "WMT",
+    "action": "skip",
+    "reason": "RSI 59.4 below 70",
+    "time": "10:22"
+   },
+   {
+    "date": "2026-11-30",
+    "ticker": "TSLA",
+    "action": "skip",
+    "reason": "RSI 58.5 below 70",
+    "time": "10:22"
    }
   ]
  }

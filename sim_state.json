@@ -4291,14 +4291,35 @@
    "action": "skip",
    "reason": "ADX 41.3 above 40: trend too strong to fade",
    "time": "13:07"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "DIS",
+   "action": "skip",
+   "reason": "ADX 42.3 above 40: trend too strong to fade",
+   "time": "09:36"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "WMT",
+   "action": "skip",
+   "reason": "RSI 64.1 below 70",
+   "time": "09:36"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "TSLA",
+   "action": "skip",
+   "reason": "RSI 59.7 below 70",
+   "time": "09:36"
   }
  ],
- "lastBar": "2026-11-27",
- "lastRun": "2026-11-27T21:37:04",
+ "lastBar": "2026-11-30",
+ "lastRun": "2026-11-30T14:36:36",
  "lastSkip": {
   "WMT": {
-   "date": "2026-11-27",
-   "reason": "no strike pair passed (2026-12-18): 134/129: long leg open interest 84 < 1000; 133/128: long leg open interest 214 < 1000; 135/130: long leg open interest 244 < 1000"
+   "date": "2026-11-30",
+   "reason": "RSI 64.1 below 70"
   },
   "GOOGL": {
    "date": "2026-11-25",
@@ -4329,8 +4350,8 @@
    "reason": "RSI 42.9 above 30"
   },
   "TSLA": {
-   "date": "2026-11-20",
-   "reason": "RSI 37.8 above 30"
+   "date": "2026-11-30",
+   "reason": "RSI 59.7 below 70"
   },
   "QCOM": {
    "date": "2026-11-20",
@@ -4385,8 +4406,8 @@
    "reason": "RSI 64.9 below 70"
   },
   "DIS": {
-   "date": "2026-11-27",
-   "reason": "ADX 41.3 above 40: trend too strong to fade"
+   "date": "2026-11-30",
+   "reason": "ADX 42.3 above 40: trend too strong to fade"
   },
   "CVS": {
    "date": "2026-11-23",
@@ -4517,7 +4538,7 @@
    "reason": "RSI 34.1 above 30"
   }
  },
- "lastPoll": "2026-11-27T16:37-05:00",
+ "lastPoll": "2026-11-30T09:36-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -8178,9 +8199,9 @@
      },
      "createdAt": "2026-11-23T21:22:07",
      "openedAt": "16:22",
-     "lastMark": 2.63,
-     "lastMarkDate": "2026-11-27",
-     "lastMarkTime": "16:37",
+     "lastMark": 2.45,
+     "lastMarkDate": "2026-11-30",
+     "lastMarkTime": "09:36",
      "markSource": "chain",
      "marks": [
       {
@@ -8210,6 +8231,13 @@
        "source": "chain",
        "price": 167.24,
        "time": "16:37"
+      },
+      {
+       "date": "2026-11-30",
+       "mark": 2.45,
+       "source": "chain",
+       "price": 167.37,
+       "time": "09:36"
       }
      ]
     }
@@ -9463,9 +9491,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 3.47,
-    "lastMarkDate": "2026-11-27",
-    "lastMarkTime": "16:37",
+    "lastMark": 3.51,
+    "lastMarkDate": "2026-11-30",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -9502,6 +9530,13 @@
       "source": "chain",
       "price": 50.77,
       "time": "16:37"
+     },
+     {
+      "date": "2026-11-30",
+      "mark": 3.51,
+      "source": "chain",
+      "price": 50.9,
+      "time": "09:36"
      }
     ]
    },
@@ -9657,9 +9692,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.35,
-    "lastMarkDate": "2026-11-27",
-    "lastMarkTime": "16:37",
+    "lastMark": 7.9,
+    "lastMarkDate": "2026-11-30",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -9696,6 +9731,13 @@
       "source": "chain",
       "price": 650.99,
       "time": "16:37"
+     },
+     {
+      "date": "2026-11-30",
+      "mark": 7.9,
+      "source": "chain",
+      "price": 658.1,
+      "time": "09:36"
      }
     ]
    },
@@ -9756,9 +9798,9 @@
     },
     "createdAt": "2026-11-20T17:52:14",
     "openedAt": "12:52",
-    "lastMark": 3.4,
-    "lastMarkDate": "2026-11-27",
-    "lastMarkTime": "16:37",
+    "lastMark": 3.25,
+    "lastMarkDate": "2026-11-30",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -9795,6 +9837,13 @@
       "source": "chain",
       "price": 167.24,
       "time": "16:37"
+     },
+     {
+      "date": "2026-11-30",
+      "mark": 3.25,
+      "source": "chain",
+      "price": 167.37,
+      "time": "09:36"
      }
     ]
    },
@@ -9855,9 +9904,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 3.48,
-    "lastMarkDate": "2026-11-27",
-    "lastMarkTime": "16:37",
+    "lastMark": 3.27,
+    "lastMarkDate": "2026-11-30",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -9873,6 +9922,13 @@
       "source": "chain",
       "price": 334.4,
       "time": "16:37"
+     },
+     {
+      "date": "2026-11-30",
+      "mark": 3.27,
+      "source": "chain",
+      "price": 331.7,
+      "time": "09:36"
      }
     ]
    }
@@ -15804,6 +15860,27 @@
     "action": "skip",
     "reason": "ADX 41.3 above 40: trend too strong to fade",
     "time": "13:07"
+   },
+   {
+    "date": "2026-11-30",
+    "ticker": "DIS",
+    "action": "skip",
+    "reason": "ADX 42.3 above 40: trend too strong to fade",
+    "time": "09:36"
+   },
+   {
+    "date": "2026-11-30",
+    "ticker": "WMT",
+    "action": "skip",
+    "reason": "RSI 64.1 below 70",
+    "time": "09:36"
+   },
+   {
+    "date": "2026-11-30",
+    "ticker": "TSLA",
+    "action": "skip",
+    "reason": "RSI 59.7 below 70",
+    "time": "09:36"
    }
   ],
   "lastSkip": {
@@ -15812,8 +15889,8 @@
     "reason": "ADX 50.6 above 40: trend too strong to fade"
    },
    "DIS": {
-    "date": "2026-11-27",
-    "reason": "ADX 41.3 above 40: trend too strong to fade"
+    "date": "2026-11-30",
+    "reason": "ADX 42.3 above 40: trend too strong to fade"
    },
    "ABNB": {
     "date": "2026-11-10",
@@ -15968,8 +16045,8 @@
     "reason": "valid setup, already have a position"
    },
    "TSLA": {
-    "date": "2026-11-20",
-    "reason": "RSI 37.8 above 30"
+    "date": "2026-11-30",
+    "reason": "RSI 59.7 below 70"
    },
    "XLF": {
     "date": "2026-11-20",
@@ -15984,8 +16061,8 @@
     "reason": "RSI 34.1 above 30"
    },
    "WMT": {
-    "date": "2026-11-27",
-    "reason": "no strike pair passed (2026-12-18): 134/129: long leg open interest 84 < 1000; 133/128: long leg open interest 214 < 1000; 135/130: long leg open interest 244 < 1000"
+    "date": "2026-11-30",
+    "reason": "RSI 64.1 below 70"
    },
    "AMD": {
     "date": "2026-11-25",

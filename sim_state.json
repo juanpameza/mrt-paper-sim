@@ -4641,10 +4641,17 @@
    "action": "skip",
    "reason": "ADX 43.6 above 40: trend too strong to fade",
    "time": "09:36"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "TSLA",
+   "action": "skip",
+   "reason": "RSI 60.9 below 70",
+   "time": "09:52"
   }
  ],
  "lastBar": "2026-12-01",
- "lastRun": "2026-12-01T14:36:34",
+ "lastRun": "2026-12-01T14:52:05",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -4679,8 +4686,8 @@
    "reason": "RSI 42.9 above 30"
   },
   "TSLA": {
-   "date": "2026-11-30",
-   "reason": "RSI 59.8 below 70"
+   "date": "2026-12-01",
+   "reason": "RSI 60.9 below 70"
   },
   "QCOM": {
    "date": "2026-11-20",
@@ -4867,7 +4874,7 @@
    "reason": "RSI 34.1 above 30"
   }
  },
- "lastPoll": "2026-12-01T09:36-05:00",
+ "lastPoll": "2026-12-01T09:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -8542,9 +8549,9 @@
      },
      "createdAt": "2026-11-23T21:22:07",
      "openedAt": "16:22",
-     "lastMark": 3.62,
+     "lastMark": 3.22,
      "lastMarkDate": "2026-12-01",
-     "lastMarkTime": "09:36",
+     "lastMarkTime": "09:52",
      "markSource": "chain",
      "marks": [
       {
@@ -8584,10 +8591,10 @@
       },
       {
        "date": "2026-12-01",
-       "mark": 3.62,
+       "mark": 3.22,
        "source": "chain",
-       "price": 169.26,
-       "time": "09:36"
+       "price": 170.59,
+       "time": "09:52"
       }
      ]
     }
@@ -9981,9 +9988,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 3.87,
+    "lastMark": 3.82,
     "lastMarkDate": "2026-12-01",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:52",
     "markSource": "chain",
     "marks": [
      {
@@ -10030,10 +10037,10 @@
      },
      {
       "date": "2026-12-01",
-      "mark": 3.87,
+      "mark": 3.82,
       "source": "chain",
-      "price": 51.8,
-      "time": "09:36"
+      "price": 52.56,
+      "time": "09:52"
      }
     ]
    },
@@ -10189,9 +10196,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.36,
+    "lastMark": 8.25,
     "lastMarkDate": "2026-12-01",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:52",
     "markSource": "chain",
     "marks": [
      {
@@ -10238,10 +10245,10 @@
      },
      {
       "date": "2026-12-01",
-      "mark": 8.36,
+      "mark": 8.25,
       "source": "chain",
-      "price": 660.12,
-      "time": "09:36"
+      "price": 663.8,
+      "time": "09:52"
      }
     ]
    },
@@ -10302,9 +10309,9 @@
     },
     "createdAt": "2026-11-20T17:52:14",
     "openedAt": "12:52",
-    "lastMark": 3.94,
+    "lastMark": 3.53,
     "lastMarkDate": "2026-12-01",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:52",
     "markSource": "chain",
     "marks": [
      {
@@ -10351,10 +10358,10 @@
      },
      {
       "date": "2026-12-01",
-      "mark": 3.94,
+      "mark": 3.53,
       "source": "chain",
-      "price": 169.26,
-      "time": "09:36"
+      "price": 170.59,
+      "time": "09:52"
      }
     ]
    },
@@ -10415,9 +10422,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 3.57,
+    "lastMark": 3.21,
     "lastMarkDate": "2026-12-01",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:52",
     "markSource": "chain",
     "marks": [
      {
@@ -10443,10 +10450,10 @@
      },
      {
       "date": "2026-12-01",
-      "mark": 3.57,
+      "mark": 3.21,
       "source": "chain",
-      "price": 332.32,
-      "time": "09:36"
+      "price": 333.7,
+      "time": "09:52"
      }
     ]
    }
@@ -16728,6 +16735,13 @@
     "action": "skip",
     "reason": "ADX 43.6 above 40: trend too strong to fade",
     "time": "09:36"
+   },
+   {
+    "date": "2026-12-01",
+    "ticker": "TSLA",
+    "action": "skip",
+    "reason": "RSI 60.9 below 70",
+    "time": "09:52"
    }
   ],
   "lastSkip": {
@@ -16892,8 +16906,8 @@
     "reason": "valid setup, already have a position"
    },
    "TSLA": {
-    "date": "2026-11-30",
-    "reason": "RSI 59.8 below 70"
+    "date": "2026-12-01",
+    "reason": "RSI 60.9 below 70"
    },
    "XLF": {
     "date": "2026-11-20",

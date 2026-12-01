@@ -4634,10 +4634,17 @@
    "action": "skip",
    "reason": "RSI 61.2 below 70",
    "time": "16:07"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "DIS",
+   "action": "skip",
+   "reason": "ADX 43.6 above 40: trend too strong to fade",
+   "time": "09:36"
   }
  ],
- "lastBar": "2026-11-30",
- "lastRun": "2026-11-30T21:37:09",
+ "lastBar": "2026-12-01",
+ "lastRun": "2026-12-01T14:36:34",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -4728,8 +4735,8 @@
    "reason": "RSI 64.9 below 70"
   },
   "DIS": {
-   "date": "2026-11-30",
-   "reason": "ADX 42.4 above 40: trend too strong to fade"
+   "date": "2026-12-01",
+   "reason": "ADX 43.6 above 40: trend too strong to fade"
   },
   "CVS": {
    "date": "2026-11-23",
@@ -4860,7 +4867,7 @@
    "reason": "RSI 34.1 above 30"
   }
  },
- "lastPoll": "2026-11-30T16:37-05:00",
+ "lastPoll": "2026-12-01T09:36-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -8535,9 +8542,9 @@
      },
      "createdAt": "2026-11-23T21:22:07",
      "openedAt": "16:22",
-     "lastMark": 3.13,
-     "lastMarkDate": "2026-11-30",
-     "lastMarkTime": "16:37",
+     "lastMark": 3.62,
+     "lastMarkDate": "2026-12-01",
+     "lastMarkTime": "09:36",
      "markSource": "chain",
      "marks": [
       {
@@ -8574,6 +8581,13 @@
        "source": "chain",
        "price": 171.02,
        "time": "16:37"
+      },
+      {
+       "date": "2026-12-01",
+       "mark": 3.62,
+       "source": "chain",
+       "price": 169.26,
+       "time": "09:36"
       }
      ]
     }
@@ -9967,9 +9981,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 3.34,
-    "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:37",
+    "lastMark": 3.87,
+    "lastMarkDate": "2026-12-01",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -10013,6 +10027,13 @@
       "source": "chain",
       "price": 50.71,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-01",
+      "mark": 3.87,
+      "source": "chain",
+      "price": 51.8,
+      "time": "09:36"
      }
     ]
    },
@@ -10168,9 +10189,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.53,
-    "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:37",
+    "lastMark": 8.36,
+    "lastMarkDate": "2026-12-01",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -10214,6 +10235,13 @@
       "source": "chain",
       "price": 658.15,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-01",
+      "mark": 8.36,
+      "source": "chain",
+      "price": 660.12,
+      "time": "09:36"
      }
     ]
    },
@@ -10274,9 +10302,9 @@
     },
     "createdAt": "2026-11-20T17:52:14",
     "openedAt": "12:52",
-    "lastMark": 3.69,
-    "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:37",
+    "lastMark": 3.94,
+    "lastMarkDate": "2026-12-01",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -10320,6 +10348,13 @@
       "source": "chain",
       "price": 171.02,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-01",
+      "mark": 3.94,
+      "source": "chain",
+      "price": 169.26,
+      "time": "09:36"
      }
     ]
    },
@@ -10380,9 +10415,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 2.99,
-    "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:37",
+    "lastMark": 3.57,
+    "lastMarkDate": "2026-12-01",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -10405,6 +10440,13 @@
       "source": "chain",
       "price": 332.15,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-01",
+      "mark": 3.57,
+      "source": "chain",
+      "price": 332.32,
+      "time": "09:36"
      }
     ]
    }
@@ -16679,6 +16721,13 @@
     "action": "skip",
     "reason": "RSI 61.2 below 70",
     "time": "16:07"
+   },
+   {
+    "date": "2026-12-01",
+    "ticker": "DIS",
+    "action": "skip",
+    "reason": "ADX 43.6 above 40: trend too strong to fade",
+    "time": "09:36"
    }
   ],
   "lastSkip": {
@@ -16687,8 +16736,8 @@
     "reason": "ADX 50.6 above 40: trend too strong to fade"
    },
    "DIS": {
-    "date": "2026-11-30",
-    "reason": "ADX 42.4 above 40: trend too strong to fade"
+    "date": "2026-12-01",
+    "reason": "ADX 43.6 above 40: trend too strong to fade"
    },
    "ABNB": {
     "date": "2026-11-10",

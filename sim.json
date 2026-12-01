@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-30T21:37:09",
- "asof": "2026-11-30",
- "lastPoll": "2026-11-30T16:37-05:00",
+ "generatedAt": "2026-12-01T14:36:34",
+ "asof": "2026-12-01",
+ "lastPoll": "2026-12-01T09:36-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -909,13 +909,6 @@
     "exit": 0.9,
     "pnl": -108.6
    }
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AMZN",
-   "action": "skip",
-   "reason": "RSI 42.1 above 30",
-   "time": "13:22"
   },
   {
    "date": "2026-11-25",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "RSI 61.2 below 70",
    "time": "16:07"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "DIS",
+   "action": "skip",
+   "reason": "ADX 43.6 above 40: trend too strong to fade",
+   "time": "09:36"
   }
  ],
  "shadow": {
@@ -4554,9 +4554,9 @@
      },
      "createdAt": "2026-11-23T21:22:07",
      "openedAt": "16:22",
-     "lastMark": 3.13,
-     "lastMarkDate": "2026-11-30",
-     "lastMarkTime": "16:37",
+     "lastMark": 3.62,
+     "lastMarkDate": "2026-12-01",
+     "lastMarkTime": "09:36",
      "markSource": "chain",
      "marks": [
       {
@@ -4593,6 +4593,13 @@
        "source": "chain",
        "price": 171.02,
        "time": "16:37"
+      },
+      {
+       "date": "2026-12-01",
+       "mark": 3.62,
+       "source": "chain",
+       "price": 169.26,
+       "time": "09:36"
       }
      ]
     }
@@ -5568,9 +5575,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 3.34,
-    "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:37",
+    "lastMark": 3.87,
+    "lastMarkDate": "2026-12-01",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -5614,6 +5621,13 @@
       "source": "chain",
       "price": 50.71,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-01",
+      "mark": 3.87,
+      "source": "chain",
+      "price": 51.8,
+      "time": "09:36"
      }
     ]
    },
@@ -5769,9 +5783,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.53,
-    "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:37",
+    "lastMark": 8.36,
+    "lastMarkDate": "2026-12-01",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -5815,6 +5829,13 @@
       "source": "chain",
       "price": 658.15,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-01",
+      "mark": 8.36,
+      "source": "chain",
+      "price": 660.12,
+      "time": "09:36"
      }
     ]
    },
@@ -5875,9 +5896,9 @@
     },
     "createdAt": "2026-11-20T17:52:14",
     "openedAt": "12:52",
-    "lastMark": 3.69,
-    "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:37",
+    "lastMark": 3.94,
+    "lastMarkDate": "2026-12-01",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -5921,6 +5942,13 @@
       "source": "chain",
       "price": 171.02,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-01",
+      "mark": 3.94,
+      "source": "chain",
+      "price": 169.26,
+      "time": "09:36"
      }
     ]
    },
@@ -5981,9 +6009,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 2.99,
-    "lastMarkDate": "2026-11-30",
-    "lastMarkTime": "16:37",
+    "lastMark": 3.57,
+    "lastMarkDate": "2026-12-01",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -6006,6 +6034,13 @@
       "source": "chain",
       "price": 332.15,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-01",
+      "mark": 3.57,
+      "source": "chain",
+      "price": 332.32,
+      "time": "09:36"
      }
     ]
    }
@@ -6127,13 +6162,6 @@
      "target": 4.3,
      "cost": 215.0
     }
-   },
-   {
-    "date": "2026-11-25",
-    "ticker": "MU",
-    "action": "skip",
-    "reason": "RSI 35.4 above 30",
-    "time": "15:22"
    },
    {
     "date": "2026-11-25",
@@ -6967,6 +6995,13 @@
     "action": "skip",
     "reason": "RSI 61.2 below 70",
     "time": "16:07"
+   },
+   {
+    "date": "2026-12-01",
+    "ticker": "DIS",
+    "action": "skip",
+    "reason": "ADX 43.6 above 40: trend too strong to fade",
+    "time": "09:36"
    }
   ]
  }

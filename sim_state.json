@@ -4669,10 +4669,17 @@
    "action": "skip",
    "reason": "RSI 61.4 below 70",
    "time": "10:37"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "DIS",
+   "action": "skip",
+   "reason": "ADX 43.7 above 40: trend too strong to fade",
+   "time": "10:52"
   }
  ],
  "lastBar": "2026-12-01",
- "lastRun": "2026-12-01T15:37:08",
+ "lastRun": "2026-12-01T15:52:08",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -4764,7 +4771,7 @@
   },
   "DIS": {
    "date": "2026-12-01",
-   "reason": "ADX 43.6 above 40: trend too strong to fade"
+   "reason": "ADX 43.7 above 40: trend too strong to fade"
   },
   "CVS": {
    "date": "2026-11-23",
@@ -4895,7 +4902,7 @@
    "reason": "RSI 34.1 above 30"
   }
  },
- "lastPoll": "2026-12-01T10:37-05:00",
+ "lastPoll": "2026-12-01T10:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -8570,9 +8577,9 @@
      },
      "createdAt": "2026-11-23T21:22:07",
      "openedAt": "16:22",
-     "lastMark": 3.25,
+     "lastMark": 3.22,
      "lastMarkDate": "2026-12-01",
-     "lastMarkTime": "10:37",
+     "lastMarkTime": "10:52",
      "markSource": "chain",
      "marks": [
       {
@@ -8612,10 +8619,10 @@
       },
       {
        "date": "2026-12-01",
-       "mark": 3.25,
+       "mark": 3.22,
        "source": "chain",
-       "price": 172.29,
-       "time": "10:37"
+       "price": 172.72,
+       "time": "10:52"
       }
      ]
     }
@@ -10009,9 +10016,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.02,
+    "lastMark": 4.0,
     "lastMarkDate": "2026-12-01",
-    "lastMarkTime": "10:37",
+    "lastMarkTime": "10:52",
     "markSource": "chain",
     "marks": [
      {
@@ -10058,10 +10065,10 @@
      },
      {
       "date": "2026-12-01",
-      "mark": 4.02,
+      "mark": 4.0,
       "source": "chain",
-      "price": 52.36,
-      "time": "10:37"
+      "price": 52.44,
+      "time": "10:52"
      }
     ]
    },
@@ -10217,9 +10224,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.04,
+    "lastMark": 8.29,
     "lastMarkDate": "2026-12-01",
-    "lastMarkTime": "10:37",
+    "lastMarkTime": "10:52",
     "markSource": "chain",
     "marks": [
      {
@@ -10266,10 +10273,10 @@
      },
      {
       "date": "2026-12-01",
-      "mark": 8.04,
+      "mark": 8.29,
       "source": "chain",
-      "price": 663.73,
-      "time": "10:37"
+      "price": 665.41,
+      "time": "10:52"
      }
     ]
    },
@@ -10330,9 +10337,9 @@
     },
     "createdAt": "2026-11-20T17:52:14",
     "openedAt": "12:52",
-    "lastMark": 3.01,
+    "lastMark": 2.85,
     "lastMarkDate": "2026-12-01",
-    "lastMarkTime": "10:37",
+    "lastMarkTime": "10:52",
     "markSource": "chain",
     "marks": [
      {
@@ -10379,10 +10386,10 @@
      },
      {
       "date": "2026-12-01",
-      "mark": 3.01,
+      "mark": 2.85,
       "source": "chain",
-      "price": 172.29,
-      "time": "10:37"
+      "price": 172.72,
+      "time": "10:52"
      }
     ]
    },
@@ -10443,9 +10450,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 2.88,
+    "lastMark": 3.17,
     "lastMarkDate": "2026-12-01",
-    "lastMarkTime": "10:37",
+    "lastMarkTime": "10:52",
     "markSource": "chain",
     "marks": [
      {
@@ -10471,10 +10478,10 @@
      },
      {
       "date": "2026-12-01",
-      "mark": 2.88,
+      "mark": 3.17,
       "source": "chain",
-      "price": 330.85,
-      "time": "10:37"
+      "price": 330.5,
+      "time": "10:52"
      }
     ]
    }
@@ -16784,6 +16791,13 @@
     "action": "skip",
     "reason": "RSI 61.4 below 70",
     "time": "10:37"
+   },
+   {
+    "date": "2026-12-01",
+    "ticker": "DIS",
+    "action": "skip",
+    "reason": "ADX 43.7 above 40: trend too strong to fade",
+    "time": "10:52"
    }
   ],
   "lastSkip": {
@@ -16793,7 +16807,7 @@
    },
    "DIS": {
     "date": "2026-12-01",
-    "reason": "ADX 43.6 above 40: trend too strong to fade"
+    "reason": "ADX 43.7 above 40: trend too strong to fade"
    },
    "ABNB": {
     "date": "2026-11-10",

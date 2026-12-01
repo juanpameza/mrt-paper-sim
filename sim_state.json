@@ -4718,10 +4718,17 @@
    "action": "skip",
    "reason": "RSI 62.7 below 70",
    "time": "12:07"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "TSLA",
+   "action": "skip",
+   "reason": "RSI 62.2 below 70",
+   "time": "12:22"
   }
  ],
  "lastBar": "2026-12-01",
- "lastRun": "2026-12-01T17:07:07",
+ "lastRun": "2026-12-01T17:22:56",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -4757,7 +4764,7 @@
   },
   "TSLA": {
    "date": "2026-12-01",
-   "reason": "RSI 62.7 below 70"
+   "reason": "RSI 62.2 below 70"
   },
   "QCOM": {
    "date": "2026-11-20",
@@ -4944,7 +4951,7 @@
    "reason": "RSI 34.1 above 30"
   }
  },
- "lastPoll": "2026-12-01T12:07-05:00",
+ "lastPoll": "2026-12-01T12:22-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -8619,9 +8626,9 @@
      },
      "createdAt": "2026-11-23T21:22:07",
      "openedAt": "16:22",
-     "lastMark": 3.15,
+     "lastMark": 3.3,
      "lastMarkDate": "2026-12-01",
-     "lastMarkTime": "12:07",
+     "lastMarkTime": "12:22",
      "markSource": "chain",
      "marks": [
       {
@@ -8661,10 +8668,10 @@
       },
       {
        "date": "2026-12-01",
-       "mark": 3.15,
+       "mark": 3.3,
        "source": "chain",
-       "price": 172.48,
-       "time": "12:07"
+       "price": 172.35,
+       "time": "12:22"
       }
      ]
     }
@@ -9802,7 +9809,7 @@
   }
  },
  "signals": {
-  "equity": 2178.2,
+  "equity": 2387.6,
   "trades": {
    "s65edfe7368": {
     "id": "s65edfe7368",
@@ -10058,9 +10065,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.0,
+    "lastMark": 3.98,
     "lastMarkDate": "2026-12-01",
-    "lastMarkTime": "12:07",
+    "lastMarkTime": "12:22",
     "markSource": "chain",
     "marks": [
      {
@@ -10107,10 +10114,10 @@
      },
      {
       "date": "2026-12-01",
-      "mark": 4.0,
+      "mark": 3.98,
       "source": "chain",
-      "price": 52.56,
-      "time": "12:07"
+      "price": 52.38,
+      "time": "12:22"
      }
     ]
    },
@@ -10266,9 +10273,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.45,
+    "lastMark": 8.33,
     "lastMarkDate": "2026-12-01",
-    "lastMarkTime": "12:07",
+    "lastMarkTime": "12:22",
     "markSource": "chain",
     "marks": [
      {
@@ -10315,10 +10322,10 @@
      },
      {
       "date": "2026-12-01",
-      "mark": 8.45,
+      "mark": 8.33,
       "source": "chain",
-      "price": 666.56,
-      "time": "12:07"
+      "price": 666.53,
+      "time": "12:22"
      }
     ]
    },
@@ -10340,7 +10347,7 @@
     "stopPct": 50.0,
     "targetPct": 100.0,
     "entryFees": 1.3,
-    "status": "open",
+    "status": "closed",
     "book": "signals",
     "signal": {
      "price": 158.0,
@@ -10379,9 +10386,9 @@
     },
     "createdAt": "2026-11-20T17:52:14",
     "openedAt": "12:52",
-    "lastMark": 3.92,
+    "lastMark": 4.32,
     "lastMarkDate": "2026-12-01",
-    "lastMarkTime": "12:07",
+    "lastMarkTime": "12:22",
     "markSource": "chain",
     "marks": [
      {
@@ -10428,12 +10435,22 @@
      },
      {
       "date": "2026-12-01",
-      "mark": 3.92,
+      "mark": 4.32,
       "source": "chain",
-      "price": 172.48,
-      "time": "12:07"
+      "price": 172.35,
+      "time": "12:22"
      }
-    ]
+    ],
+    "closed": "2026-12-01",
+    "exitPrice": 4.27,
+    "exitMark": 4.32,
+    "exitReason": "target",
+    "exitFees": 1.3,
+    "fees": 2.6,
+    "pnlGross": 212.0,
+    "pnl": 209.4,
+    "closedAt": "2026-12-01T17:22:56",
+    "closedTime": "12:22"
    },
    "s2c40cbf0ad": {
     "id": "s2c40cbf0ad",
@@ -10492,9 +10509,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 3.03,
+    "lastMark": 3.16,
     "lastMarkDate": "2026-12-01",
-    "lastMarkTime": "12:07",
+    "lastMarkTime": "12:22",
     "markSource": "chain",
     "marks": [
      {
@@ -10520,10 +10537,10 @@
      },
      {
       "date": "2026-12-01",
-      "mark": 3.03,
+      "mark": 3.16,
       "source": "chain",
-      "price": 330.62,
-      "time": "12:07"
+      "price": 329.89,
+      "time": "12:22"
      }
     ]
    }
@@ -13445,6 +13462,24 @@
     "action": "skip",
     "reason": "RSI 62.7 below 70",
     "time": "12:07"
+   },
+   {
+    "date": "2026-12-01",
+    "ticker": "BA",
+    "action": "exit",
+    "reason": "target",
+    "time": "12:22",
+    "detail": {
+     "exit": 4.27,
+     "pnl": 209.4
+    }
+   },
+   {
+    "date": "2026-12-01",
+    "ticker": "TSLA",
+    "action": "skip",
+    "reason": "RSI 62.2 below 70",
+    "time": "12:22"
    }
   ],
   "lastSkip": {
@@ -13610,7 +13645,7 @@
    },
    "TSLA": {
     "date": "2026-12-01",
-    "reason": "RSI 62.7 below 70"
+    "reason": "RSI 62.2 below 70"
    },
    "XLF": {
     "date": "2026-11-20",

@@ -5411,10 +5411,45 @@
    "action": "skip",
    "reason": "RSI 53.2 below 70",
    "time": "15:37"
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "TSLA",
+   "action": "skip",
+   "reason": "RSI 63.3 below 70",
+   "time": "15:52"
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "SBUX",
+   "action": "skip",
+   "reason": "RSI 61.0 below 70",
+   "time": "15:52"
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "PLTR",
+   "action": "skip",
+   "reason": "RSI 58.6 below 70",
+   "time": "15:52"
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "COP",
+   "action": "skip",
+   "reason": "RSI 53.6 below 70",
+   "time": "15:52"
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NUE",
+   "action": "skip",
+   "reason": "RSI 52.2 below 70",
+   "time": "15:52"
   }
  ],
  "lastBar": "2026-12-02",
- "lastRun": "2026-12-02T20:37:05",
+ "lastRun": "2026-12-02T20:52:19",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -5434,7 +5469,7 @@
   },
   "NUE": {
    "date": "2026-12-02",
-   "reason": "RSI 53.2 below 70"
+   "reason": "RSI 52.2 below 70"
   },
   "FDX": {
    "date": "2026-11-25",
@@ -5450,7 +5485,7 @@
   },
   "TSLA": {
    "date": "2026-12-02",
-   "reason": "RSI 63.2 below 70"
+   "reason": "RSI 63.3 below 70"
   },
   "QCOM": {
    "date": "2026-11-20",
@@ -5458,7 +5493,7 @@
   },
   "PLTR": {
    "date": "2026-12-02",
-   "reason": "RSI 58.7 below 70"
+   "reason": "RSI 58.6 below 70"
   },
   "JPM": {
    "date": "2026-11-25",
@@ -5578,7 +5613,7 @@
   },
   "SBUX": {
    "date": "2026-12-02",
-   "reason": "RSI 62.3 below 70"
+   "reason": "RSI 61.0 below 70"
   },
   "AVGO": {
    "date": "2026-11-25",
@@ -5602,7 +5637,7 @@
   },
   "COP": {
    "date": "2026-12-02",
-   "reason": "RSI 53.3 below 70"
+   "reason": "RSI 53.6 below 70"
   },
   "ADBE": {
    "date": "2026-11-23",
@@ -5641,7 +5676,7 @@
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-02T15:37-05:00",
+ "lastPoll": "2026-12-02T15:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -10818,9 +10853,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.1,
+    "lastMark": 4.2,
     "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
@@ -10874,10 +10909,10 @@
      },
      {
       "date": "2026-12-02",
-      "mark": 4.1,
+      "mark": 4.2,
       "source": "chain",
-      "price": 53.27,
-      "time": "15:37"
+      "price": 53.2,
+      "time": "15:52"
      }
     ]
    },
@@ -11033,9 +11068,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.6,
+    "lastMark": 8.65,
     "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
@@ -11089,10 +11124,10 @@
      },
      {
       "date": "2026-12-02",
-      "mark": 8.6,
+      "mark": 8.65,
       "source": "chain",
-      "price": 668.0,
-      "time": "15:37"
+      "price": 668.17,
+      "time": "15:52"
      }
     ]
    },
@@ -11276,9 +11311,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 3.5,
+    "lastMark": 3.45,
     "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
@@ -11311,10 +11346,10 @@
      },
      {
       "date": "2026-12-02",
-      "mark": 3.5,
+      "mark": 3.45,
       "source": "chain",
-      "price": 335.98,
-      "time": "15:37"
+      "price": 335.79,
+      "time": "15:52"
      }
     ]
    }
@@ -14940,6 +14975,41 @@
     "action": "skip",
     "reason": "RSI 53.2 below 70",
     "time": "15:37"
+   },
+   {
+    "date": "2026-12-02",
+    "ticker": "TSLA",
+    "action": "skip",
+    "reason": "RSI 63.3 below 70",
+    "time": "15:52"
+   },
+   {
+    "date": "2026-12-02",
+    "ticker": "SBUX",
+    "action": "skip",
+    "reason": "RSI 61.0 below 70",
+    "time": "15:52"
+   },
+   {
+    "date": "2026-12-02",
+    "ticker": "PLTR",
+    "action": "skip",
+    "reason": "RSI 58.6 below 70",
+    "time": "15:52"
+   },
+   {
+    "date": "2026-12-02",
+    "ticker": "COP",
+    "action": "skip",
+    "reason": "RSI 53.6 below 70",
+    "time": "15:52"
+   },
+   {
+    "date": "2026-12-02",
+    "ticker": "NUE",
+    "action": "skip",
+    "reason": "RSI 52.2 below 70",
+    "time": "15:52"
    }
   ],
   "lastSkip": {
@@ -14997,7 +15067,7 @@
    },
    "COP": {
     "date": "2026-12-02",
-    "reason": "RSI 53.3 below 70"
+    "reason": "RSI 53.6 below 70"
    },
    "CRM": {
     "date": "2026-11-20",
@@ -15105,7 +15175,7 @@
    },
    "TSLA": {
     "date": "2026-12-02",
-    "reason": "RSI 63.2 below 70"
+    "reason": "RSI 63.3 below 70"
    },
    "XLF": {
     "date": "2026-11-20",
@@ -15145,15 +15215,15 @@
    },
    "PLTR": {
     "date": "2026-12-02",
-    "reason": "RSI 58.7 below 70"
+    "reason": "RSI 58.6 below 70"
    },
    "NUE": {
     "date": "2026-12-02",
-    "reason": "RSI 53.2 below 70"
+    "reason": "RSI 52.2 below 70"
    },
    "SBUX": {
     "date": "2026-12-02",
-    "reason": "RSI 62.3 below 70"
+    "reason": "RSI 61.0 below 70"
    }
   }
  }

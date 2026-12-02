@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-02T21:07:18",
+ "generatedAt": "2026-12-02T21:22:04",
  "asof": "2026-12-02",
- "lastPoll": "2026-12-02T16:07-05:00",
+ "lastPoll": "2026-12-02T16:22-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -909,13 +909,6 @@
     "exit": 0.9,
     "pnl": -108.6
    }
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "ORCL",
-   "action": "skip",
-   "reason": "RSI 37.9 above 30",
-   "time": "15:07"
   },
   {
    "date": "2026-11-25",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "RSI 52.4 below 70",
    "time": "16:07"
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "COP",
+   "action": "skip",
+   "reason": "RSI 54.4 below 70",
+   "time": "16:22"
   }
  ],
  "shadow": {
@@ -3247,13 +3247,6 @@
     },
     {
      "date": "2026-11-20",
-     "ticker": "PYPL",
-     "action": "skip",
-     "reason": "RSI 34.2 above 30",
-     "time": "16:07"
-    },
-    {
-     "date": "2026-11-20",
      "ticker": "MSFT",
      "action": "skip",
      "reason": "RSI 34.8 above 30",
@@ -3815,6 +3808,13 @@
      "action": "skip",
      "reason": "squeeze: bands inside Keltner",
      "time": "16:07"
+    },
+    {
+     "date": "2026-12-02",
+     "ticker": "COP",
+     "action": "skip",
+     "reason": "RSI 54.4 below 70",
+     "time": "16:22"
     }
    ]
   },
@@ -4718,13 +4718,6 @@
      "date": "2026-11-19",
      "ticker": "PG",
      "action": "skip",
-     "reason": "no strike pair passed (2026-12-18): 170/165: long leg open interest 752 < 1000; 165/160: debit 1.30 under 35% of width; 175/170: long leg open interest 469 < 1000",
-     "time": "16:22"
-    },
-    {
-     "date": "2026-11-19",
-     "ticker": "PG",
-     "action": "skip",
      "reason": "no strike pair passed (2026-12-18): 170/165: long leg open interest 752 < 1000; 165/160: debit 1.34 under 35% of width; 175/170: long leg open interest 469 < 1000",
      "time": "16:37"
     },
@@ -5342,6 +5335,13 @@
      "action": "skip",
      "reason": "no strike pair passed (2027-01-15): 130/125: debit 2.73 over 50% of width; 125/120: debit 1.63 under 35% of width; 135/130: long leg open interest 645 < 1000",
      "time": "16:07"
+    },
+    {
+     "date": "2026-12-02",
+     "ticker": "WMT",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 130/125: debit 2.65 over 50% of width; 125/120: debit 1.61 under 35% of width; 135/130: long leg open interest 645 < 1000",
+     "time": "16:22"
     }
    ]
   }
@@ -5603,9 +5603,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.27,
+    "lastMark": 4.47,
     "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5659,10 +5659,10 @@
      },
      {
       "date": "2026-12-02",
-      "mark": 4.27,
+      "mark": 4.47,
       "source": "chain",
-      "price": 53.08,
-      "time": "16:07"
+      "price": 53.09,
+      "time": "16:22"
      }
     ]
    },
@@ -5818,9 +5818,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 9.33,
+    "lastMark": 9.34,
     "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5874,10 +5874,10 @@
      },
      {
       "date": "2026-12-02",
-      "mark": 9.33,
+      "mark": 9.34,
       "source": "chain",
       "price": 666.26,
-      "time": "16:07"
+      "time": "16:22"
      }
     ]
    },
@@ -6061,9 +6061,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 3.5,
+    "lastMark": 3.37,
     "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -6096,10 +6096,10 @@
      },
      {
       "date": "2026-12-02",
-      "mark": 3.5,
+      "mark": 3.37,
       "source": "chain",
       "price": 335.46,
-      "time": "16:07"
+      "time": "16:22"
      }
     ]
    }
@@ -6221,13 +6221,6 @@
      "target": 4.3,
      "cost": 215.0
     }
-   },
-   {
-    "date": "2026-12-01",
-    "ticker": "DIS",
-    "action": "skip",
-    "reason": "ADX 43.6 above 40: trend too strong to fade",
-    "time": "09:36"
    },
    {
     "date": "2026-12-01",
@@ -7072,6 +7065,13 @@
     "action": "skip",
     "reason": "RSI 52.4 below 70",
     "time": "16:07"
+   },
+   {
+    "date": "2026-12-02",
+    "ticker": "COP",
+    "action": "skip",
+    "reason": "RSI 54.4 below 70",
+    "time": "16:22"
    }
   ]
  }

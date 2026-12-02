@@ -4907,10 +4907,17 @@
    "action": "skip",
    "reason": "squeeze: bands inside Keltner",
    "time": "10:07"
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "PLTR",
+   "action": "skip",
+   "reason": "RSI 57.8 below 70",
+   "time": "10:23"
   }
  ],
  "lastBar": "2026-12-02",
- "lastRun": "2026-12-02T15:07:19",
+ "lastRun": "2026-12-02T15:23:07",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -4954,7 +4961,7 @@
   },
   "PLTR": {
    "date": "2026-12-02",
-   "reason": "RSI 58.3 below 70"
+   "reason": "RSI 57.8 below 70"
   },
   "JPM": {
    "date": "2026-11-25",
@@ -5137,7 +5144,7 @@
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-02T10:07-05:00",
+ "lastPoll": "2026-12-02T10:23-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -10314,9 +10321,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 3.83,
+    "lastMark": 4.04,
     "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:23",
     "markSource": "chain",
     "marks": [
      {
@@ -10370,10 +10377,10 @@
      },
      {
       "date": "2026-12-02",
-      "mark": 3.83,
+      "mark": 4.04,
       "source": "chain",
-      "price": 53.44,
-      "time": "10:07"
+      "price": 53.12,
+      "time": "10:23"
      }
     ]
    },
@@ -10529,9 +10536,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.91,
+    "lastMark": 8.09,
     "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:23",
     "markSource": "chain",
     "marks": [
      {
@@ -10585,10 +10592,10 @@
      },
      {
       "date": "2026-12-02",
-      "mark": 8.91,
+      "mark": 8.09,
       "source": "chain",
-      "price": 667.01,
-      "time": "10:07"
+      "price": 663.93,
+      "time": "10:23"
      }
     ]
    },
@@ -10772,9 +10779,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 3.48,
+    "lastMark": 3.55,
     "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:23",
     "markSource": "chain",
     "marks": [
      {
@@ -10807,10 +10814,10 @@
      },
      {
       "date": "2026-12-02",
-      "mark": 3.48,
+      "mark": 3.55,
       "source": "chain",
-      "price": 335.16,
-      "time": "10:07"
+      "price": 334.01,
+      "time": "10:23"
      }
     ]
    }
@@ -13932,6 +13939,13 @@
     "action": "skip",
     "reason": "squeeze: bands inside Keltner",
     "time": "10:07"
+   },
+   {
+    "date": "2026-12-02",
+    "ticker": "PLTR",
+    "action": "skip",
+    "reason": "RSI 57.8 below 70",
+    "time": "10:23"
    }
   ],
   "lastSkip": {
@@ -14137,7 +14151,7 @@
    },
    "PLTR": {
     "date": "2026-12-02",
-    "reason": "RSI 58.3 below 70"
+    "reason": "RSI 57.8 below 70"
    }
   }
  }

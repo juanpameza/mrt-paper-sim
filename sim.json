@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-02T15:07:19",
+ "generatedAt": "2026-12-02T15:23:07",
  "asof": "2026-12-02",
- "lastPoll": "2026-12-02T10:07-05:00",
+ "lastPoll": "2026-12-02T10:23-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -909,13 +909,6 @@
     "exit": 0.9,
     "pnl": -108.6
    }
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "GLD",
-   "action": "skip",
-   "reason": "no strike pair passed (2026-12-18): 325/330: debit 2.70 over 50% of width; 324/329: long leg open interest 15 < 1000; 326/331: long leg open interest 117 < 1000",
-   "time": "14:07"
   },
   {
    "date": "2026-11-25",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "squeeze: bands inside Keltner",
    "time": "10:07"
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "PLTR",
+   "action": "skip",
+   "reason": "RSI 57.8 below 70",
+   "time": "10:23"
   }
  ],
  "shadow": {
@@ -5603,9 +5603,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 3.83,
+    "lastMark": 4.04,
     "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:23",
     "markSource": "chain",
     "marks": [
      {
@@ -5659,10 +5659,10 @@
      },
      {
       "date": "2026-12-02",
-      "mark": 3.83,
+      "mark": 4.04,
       "source": "chain",
-      "price": 53.44,
-      "time": "10:07"
+      "price": 53.12,
+      "time": "10:23"
      }
     ]
    },
@@ -5818,9 +5818,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.91,
+    "lastMark": 8.09,
     "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:23",
     "markSource": "chain",
     "marks": [
      {
@@ -5874,10 +5874,10 @@
      },
      {
       "date": "2026-12-02",
-      "mark": 8.91,
+      "mark": 8.09,
       "source": "chain",
-      "price": 667.01,
-      "time": "10:07"
+      "price": 663.93,
+      "time": "10:23"
      }
     ]
    },
@@ -6061,9 +6061,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 3.48,
+    "lastMark": 3.55,
     "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:23",
     "markSource": "chain",
     "marks": [
      {
@@ -6096,10 +6096,10 @@
      },
      {
       "date": "2026-12-02",
-      "mark": 3.48,
+      "mark": 3.55,
       "source": "chain",
-      "price": 335.16,
-      "time": "10:07"
+      "price": 334.01,
+      "time": "10:23"
      }
     ]
    }
@@ -6221,13 +6221,6 @@
      "target": 4.3,
      "cost": 215.0
     }
-   },
-   {
-    "date": "2026-11-25",
-    "ticker": "AMZN",
-    "action": "skip",
-    "reason": "RSI 42.3 above 30",
-    "time": "15:52"
    },
    {
     "date": "2026-11-25",
@@ -7072,6 +7065,13 @@
     "action": "skip",
     "reason": "squeeze: bands inside Keltner",
     "time": "10:07"
+   },
+   {
+    "date": "2026-12-02",
+    "ticker": "PLTR",
+    "action": "skip",
+    "reason": "RSI 57.8 below 70",
+    "time": "10:23"
    }
   ]
  }

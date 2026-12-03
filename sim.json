@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-03T16:52:10",
+ "generatedAt": "2026-12-03T17:07:10",
  "asof": "2026-12-03",
- "lastPoll": "2026-12-03T11:52-05:00",
+ "lastPoll": "2026-12-03T12:07-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -909,13 +909,6 @@
     "exit": 0.9,
     "pnl": -108.6
    }
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AMZN",
-   "action": "skip",
-   "reason": "RSI 42.3 above 30",
-   "time": "15:22"
   },
   {
    "date": "2026-11-25",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "RSI 35.7 above 30",
    "time": "11:52"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "ADBE",
+   "action": "skip",
+   "reason": "RSI 35.5 above 30",
+   "time": "12:07"
   }
  ],
  "shadow": {
@@ -5603,9 +5603,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.59,
+    "lastMark": 4.32,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "11:52",
+    "lastMarkTime": "12:07",
     "markSource": "chain",
     "marks": [
      {
@@ -5666,10 +5666,10 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 4.59,
+      "mark": 4.32,
       "source": "chain",
-      "price": 54.34,
-      "time": "11:52"
+      "price": 54.26,
+      "time": "12:07"
      }
     ]
    },
@@ -5825,9 +5825,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.52,
+    "lastMark": 8.16,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "11:52",
+    "lastMarkTime": "12:07",
     "markSource": "chain",
     "marks": [
      {
@@ -5888,10 +5888,10 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 8.52,
+      "mark": 8.16,
       "source": "chain",
-      "price": 673.75,
-      "time": "11:52"
+      "price": 673.74,
+      "time": "12:07"
      }
     ]
    },
@@ -6075,9 +6075,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 3.65,
+    "lastMark": 4.06,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "11:52",
+    "lastMarkTime": "12:07",
     "markSource": "chain",
     "marks": [
      {
@@ -6117,10 +6117,10 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 3.65,
+      "mark": 4.06,
       "source": "chain",
-      "price": 343.05,
-      "time": "11:52"
+      "price": 342.41,
+      "time": "12:07"
      }
     ]
    }
@@ -6253,13 +6253,6 @@
      "exit": 4.27,
      "pnl": 209.4
     }
-   },
-   {
-    "date": "2026-12-01",
-    "ticker": "TSLA",
-    "action": "skip",
-    "reason": "RSI 62.1 below 70",
-    "time": "13:07"
    },
    {
     "date": "2026-12-01",
@@ -7093,6 +7086,13 @@
     "action": "skip",
     "reason": "RSI 35.7 above 30",
     "time": "11:52"
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "ADBE",
+    "action": "skip",
+    "reason": "RSI 35.5 above 30",
+    "time": "12:07"
    }
   ]
  }

@@ -5614,10 +5614,24 @@
    "action": "skip",
    "reason": "RSI 36.1 above 30",
    "time": "12:37"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "CRM",
+   "action": "skip",
+   "reason": "no strike pair passed (2027-01-15): 175/180: long leg open interest 313 < 1000; 170/175: long leg open interest 547 < 1000; 180/185: short leg open interest 485 < 1000",
+   "time": "12:52"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "ADBE",
+   "action": "skip",
+   "reason": "RSI 36.0 above 30",
+   "time": "12:52"
   }
  ],
  "lastBar": "2026-12-03",
- "lastRun": "2026-12-03T17:37:08",
+ "lastRun": "2026-12-03T17:52:06",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -5693,7 +5707,7 @@
   },
   "CRM": {
    "date": "2026-12-03",
-   "reason": "no strike pair passed (2027-01-15): 175/180: long leg open interest 313 < 1000; 170/175: long leg open interest 547 < 1000; 180/185: long leg bid/ask 0.95 wider than 0.90"
+   "reason": "no strike pair passed (2027-01-15): 175/180: long leg open interest 313 < 1000; 170/175: long leg open interest 547 < 1000; 180/185: short leg open interest 485 < 1000"
   },
   "AAPL": {
    "date": "2026-11-13",
@@ -5809,7 +5823,7 @@
   },
   "ADBE": {
    "date": "2026-12-03",
-   "reason": "RSI 36.1 above 30"
+   "reason": "RSI 36.0 above 30"
   },
   "BABA": {
    "date": "2026-11-20",
@@ -5844,7 +5858,7 @@
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-03T12:37-05:00",
+ "lastPoll": "2026-12-03T12:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -11099,9 +11113,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.4,
+    "lastMark": 4.42,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "12:37",
+    "lastMarkTime": "12:52",
     "markSource": "chain",
     "marks": [
      {
@@ -11162,10 +11176,10 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 4.4,
+      "mark": 4.42,
       "source": "chain",
-      "price": 54.35,
-      "time": "12:37"
+      "price": 54.36,
+      "time": "12:52"
      }
     ]
    },
@@ -11321,9 +11335,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.43,
+    "lastMark": 8.62,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "12:37",
+    "lastMarkTime": "12:52",
     "markSource": "chain",
     "marks": [
      {
@@ -11384,10 +11398,10 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 8.43,
+      "mark": 8.62,
       "source": "chain",
-      "price": 674.1,
-      "time": "12:37"
+      "price": 674.55,
+      "time": "12:52"
      }
     ]
    },
@@ -11571,9 +11585,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 4.0,
+    "lastMark": 4.02,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "12:37",
+    "lastMarkTime": "12:52",
     "markSource": "chain",
     "marks": [
      {
@@ -11613,10 +11627,10 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 4.0,
+      "mark": 4.02,
       "source": "chain",
-      "price": 343.03,
-      "time": "12:37"
+      "price": 343.09,
+      "time": "12:52"
      }
     ]
    }
@@ -15445,6 +15459,20 @@
     "action": "skip",
     "reason": "RSI 36.1 above 30",
     "time": "12:37"
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "CRM",
+    "action": "skip",
+    "reason": "no strike pair passed (2027-01-15): 175/180: long leg open interest 313 < 1000; 170/175: long leg open interest 547 < 1000; 180/185: short leg open interest 485 < 1000",
+    "time": "12:52"
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "ADBE",
+    "action": "skip",
+    "reason": "RSI 36.0 above 30",
+    "time": "12:52"
    }
   ],
   "lastSkip": {
@@ -15506,7 +15534,7 @@
    },
    "CRM": {
     "date": "2026-12-03",
-    "reason": "no strike pair passed (2027-01-15): 175/180: long leg open interest 313 < 1000; 170/175: long leg open interest 547 < 1000; 180/185: long leg bid/ask 0.95 wider than 0.90"
+    "reason": "no strike pair passed (2027-01-15): 175/180: long leg open interest 313 < 1000; 170/175: long leg open interest 547 < 1000; 180/185: short leg open interest 485 < 1000"
    },
    "AAPL": {
     "date": "2026-11-13",
@@ -15518,7 +15546,7 @@
    },
    "ADBE": {
     "date": "2026-12-03",
-    "reason": "RSI 36.1 above 30"
+    "reason": "RSI 36.0 above 30"
    },
    "BABA": {
     "date": "2026-11-20",

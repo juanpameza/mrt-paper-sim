@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-02T21:37:09",
- "asof": "2026-12-02",
- "lastPoll": "2026-12-02T16:37-05:00",
+ "generatedAt": "2026-12-03T14:36:44",
+ "asof": "2026-12-03",
+ "lastPoll": "2026-12-03T09:36-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -909,27 +909,6 @@
     "exit": 0.9,
     "pnl": -108.6
    }
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "MSFT",
-   "action": "skip",
-   "reason": "RSI 39.0 above 30",
-   "time": "15:07"
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "TGT",
-   "action": "skip",
-   "reason": "RSI 61.0 below 70",
-   "time": "15:07"
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AVGO",
-   "action": "skip",
-   "reason": "RSI 39.8 above 30",
-   "time": "15:07"
   },
   {
    "date": "2026-11-25",
@@ -2670,6 +2649,27 @@
    "action": "skip",
    "reason": "RSI 54.4 below 70",
    "time": "16:22"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "CRM",
+   "action": "skip",
+   "reason": "no strike pair passed (2027-01-15): 165/170: long leg open interest 296 < 1000; 160/165: long leg open interest 417 < 1000; 170/175: long leg open interest 547 < 1000",
+   "time": "09:36"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "ADBE",
+   "action": "skip",
+   "reason": "RSI 34.2 above 30",
+   "time": "09:36"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "SCHW",
+   "action": "skip",
+   "reason": "squeeze: bands inside Keltner",
+   "time": "09:36"
   }
  ],
  "shadow": {
@@ -5603,9 +5603,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.47,
-    "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "16:37",
+    "lastMark": 4.44,
+    "lastMarkDate": "2026-12-03",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -5663,6 +5663,13 @@
       "source": "chain",
       "price": 53.09,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-03",
+      "mark": 4.44,
+      "source": "chain",
+      "price": 54.05,
+      "time": "09:36"
      }
     ]
    },
@@ -5818,9 +5825,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.35,
-    "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "16:37",
+    "lastMark": 8.36,
+    "lastMarkDate": "2026-12-03",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -5878,6 +5885,13 @@
       "source": "chain",
       "price": 666.26,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-03",
+      "mark": 8.36,
+      "source": "chain",
+      "price": 666.45,
+      "time": "09:36"
      }
     ]
    },
@@ -6061,9 +6075,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 3.45,
-    "lastMarkDate": "2026-12-02",
-    "lastMarkTime": "16:37",
+    "lastMark": 3.9,
+    "lastMarkDate": "2026-12-03",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -6100,6 +6114,13 @@
       "source": "chain",
       "price": 335.41,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-03",
+      "mark": 3.9,
+      "source": "chain",
+      "price": 344.04,
+      "time": "09:36"
      }
     ]
    }
@@ -6221,27 +6242,6 @@
      "target": 4.3,
      "cost": 215.0
     }
-   },
-   {
-    "date": "2026-12-01",
-    "ticker": "TSLA",
-    "action": "skip",
-    "reason": "RSI 60.9 below 70",
-    "time": "09:52"
-   },
-   {
-    "date": "2026-12-01",
-    "ticker": "TSLA",
-    "action": "skip",
-    "reason": "RSI 61.2 below 70",
-    "time": "10:07"
-   },
-   {
-    "date": "2026-12-01",
-    "ticker": "TSLA",
-    "action": "skip",
-    "reason": "RSI 61.7 below 70",
-    "time": "10:22"
    },
    {
     "date": "2026-12-01",
@@ -7072,6 +7072,27 @@
     "action": "skip",
     "reason": "RSI 54.4 below 70",
     "time": "16:22"
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "CRM",
+    "action": "skip",
+    "reason": "no strike pair passed (2027-01-15): 165/170: long leg open interest 296 < 1000; 160/165: long leg open interest 417 < 1000; 170/175: long leg open interest 547 < 1000",
+    "time": "09:36"
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "ADBE",
+    "action": "skip",
+    "reason": "RSI 34.2 above 30",
+    "time": "09:36"
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "SCHW",
+    "action": "skip",
+    "reason": "squeeze: bands inside Keltner",
+    "time": "09:36"
    }
   ]
  }

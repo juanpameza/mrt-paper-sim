@@ -5684,10 +5684,17 @@
    "action": "skip",
    "reason": "RSI 35.9 above 30",
    "time": "14:37"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "CRM",
+   "action": "skip",
+   "reason": "RSI 30.1 above 30",
+   "time": "14:52"
   }
  ],
  "lastBar": "2026-12-03",
- "lastRun": "2026-12-03T19:37:06",
+ "lastRun": "2026-12-03T19:52:18",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -5763,7 +5770,7 @@
   },
   "CRM": {
    "date": "2026-12-03",
-   "reason": "RSI 30.2 above 30"
+   "reason": "RSI 30.1 above 30"
   },
   "AAPL": {
    "date": "2026-11-13",
@@ -5914,7 +5921,7 @@
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-03T14:37-05:00",
+ "lastPoll": "2026-12-03T14:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -11169,9 +11176,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.46,
+    "lastMark": 4.43,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "14:37",
+    "lastMarkTime": "14:52",
     "markSource": "chain",
     "marks": [
      {
@@ -11232,10 +11239,10 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 4.46,
+      "mark": 4.43,
       "source": "chain",
-      "price": 53.93,
-      "time": "14:37"
+      "price": 53.85,
+      "time": "14:52"
      }
     ]
    },
@@ -11391,9 +11398,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.61,
+    "lastMark": 8.82,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "14:37",
+    "lastMarkTime": "14:52",
     "markSource": "chain",
     "marks": [
      {
@@ -11454,10 +11461,10 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 8.61,
+      "mark": 8.82,
       "source": "chain",
-      "price": 670.81,
-      "time": "14:37"
+      "price": 670.28,
+      "time": "14:52"
      }
     ]
    },
@@ -15606,6 +15613,13 @@
     "action": "skip",
     "reason": "RSI 35.9 above 30",
     "time": "14:37"
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "CRM",
+    "action": "skip",
+    "reason": "RSI 30.1 above 30",
+    "time": "14:52"
    }
   ],
   "lastSkip": {
@@ -15667,7 +15681,7 @@
    },
    "CRM": {
     "date": "2026-12-03",
-    "reason": "RSI 30.2 above 30"
+    "reason": "RSI 30.1 above 30"
    },
    "AAPL": {
     "date": "2026-11-13",

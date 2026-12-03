@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-03T19:22:06",
+ "generatedAt": "2026-12-03T19:37:06",
  "asof": "2026-12-03",
- "lastPoll": "2026-12-03T14:22-05:00",
+ "lastPoll": "2026-12-03T14:37-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -909,20 +909,6 @@
     "exit": 0.9,
     "pnl": -108.6
    }
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "MSFT",
-   "action": "skip",
-   "reason": "RSI 38.4 above 30",
-   "time": "15:37"
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "TGT",
-   "action": "skip",
-   "reason": "RSI 61.3 below 70",
-   "time": "15:37"
   },
   {
    "date": "2026-11-25",
@@ -2670,6 +2656,20 @@
    "action": "skip",
    "reason": "RSI 36.0 above 30",
    "time": "14:07"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "CRM",
+   "action": "skip",
+   "reason": "RSI 30.2 above 30",
+   "time": "14:37"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "ADBE",
+   "action": "skip",
+   "reason": "RSI 35.9 above 30",
+   "time": "14:37"
   }
  ],
  "shadow": {
@@ -5347,7 +5347,7 @@
   }
  },
  "signals": {
-  "equity": 2387.6,
+  "equity": 2595.0,
   "trades": {
    "s65edfe7368": {
     "id": "s65edfe7368",
@@ -5605,7 +5605,7 @@
     "openedAt": "10:52",
     "lastMark": 4.46,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "14:22",
+    "lastMarkTime": "14:37",
     "markSource": "chain",
     "marks": [
      {
@@ -5668,8 +5668,8 @@
       "date": "2026-12-03",
       "mark": 4.46,
       "source": "chain",
-      "price": 54.02,
-      "time": "14:22"
+      "price": 53.93,
+      "time": "14:37"
      }
     ]
    },
@@ -5825,9 +5825,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.95,
+    "lastMark": 8.61,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "14:22",
+    "lastMarkTime": "14:37",
     "markSource": "chain",
     "marks": [
      {
@@ -5888,10 +5888,10 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 8.95,
+      "mark": 8.61,
       "source": "chain",
-      "price": 671.48,
-      "time": "14:22"
+      "price": 670.81,
+      "time": "14:37"
      }
     ]
    },
@@ -6036,7 +6036,7 @@
     "stopPct": 50.0,
     "targetPct": 100.0,
     "entryFees": 1.3,
-    "status": "open",
+    "status": "closed",
     "book": "signals",
     "signal": {
      "price": 324.09,
@@ -6075,9 +6075,9 @@
     },
     "createdAt": "2026-11-25T18:07:11",
     "openedAt": "13:07",
-    "lastMark": 4.0,
+    "lastMark": 4.3,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "14:22",
+    "lastMarkTime": "14:37",
     "markSource": "chain",
     "marks": [
      {
@@ -6117,12 +6117,22 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 4.0,
+      "mark": 4.3,
       "source": "chain",
-      "price": 344.23,
-      "time": "14:22"
+      "price": 344.06,
+      "time": "14:37"
      }
-    ]
+    ],
+    "closed": "2026-12-03",
+    "exitPrice": 4.25,
+    "exitMark": 4.3,
+    "exitReason": "target",
+    "exitFees": 1.3,
+    "fees": 2.6,
+    "pnlGross": 210.0,
+    "pnl": 207.4,
+    "closedAt": "2026-12-03T19:37:06",
+    "closedTime": "14:37"
    }
   },
   "log": [
@@ -6253,20 +6263,6 @@
      "exit": 4.27,
      "pnl": 209.4
     }
-   },
-   {
-    "date": "2026-12-01",
-    "ticker": "TSLA",
-    "action": "skip",
-    "reason": "RSI 62.2 below 70",
-    "time": "15:37"
-   },
-   {
-    "date": "2026-12-01",
-    "ticker": "PLTR",
-    "action": "skip",
-    "reason": "RSI 57.2 below 70",
-    "time": "15:37"
    },
    {
     "date": "2026-12-01",
@@ -7093,6 +7089,31 @@
     "action": "skip",
     "reason": "RSI 36.0 above 30",
     "time": "14:07"
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "GLD",
+    "action": "exit",
+    "reason": "target",
+    "time": "14:37",
+    "detail": {
+     "exit": 4.25,
+     "pnl": 207.4
+    }
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "CRM",
+    "action": "skip",
+    "reason": "RSI 30.2 above 30",
+    "time": "14:37"
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "ADBE",
+    "action": "skip",
+    "reason": "RSI 35.9 above 30",
+    "time": "14:37"
    }
   ]
  }

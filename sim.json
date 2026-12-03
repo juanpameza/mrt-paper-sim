@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-03T20:07:08",
+ "generatedAt": "2026-12-03T20:22:08",
  "asof": "2026-12-03",
- "lastPoll": "2026-12-03T15:07-05:00",
+ "lastPoll": "2026-12-03T15:22-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -909,13 +909,6 @@
     "exit": 0.9,
     "pnl": -108.6
    }
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "META",
-   "action": "skip",
-   "reason": "RSI 44.0 above 30",
-   "time": "15:37"
   },
   {
    "date": "2026-11-25",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "RSI 35.5 above 30",
    "time": "15:07"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "ADBE",
+   "action": "skip",
+   "reason": "RSI 35.3 above 30",
+   "time": "15:22"
   }
  ],
  "shadow": {
@@ -5605,7 +5605,7 @@
     "openedAt": "10:52",
     "lastMark": 4.6,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "15:07",
+    "lastMarkTime": "15:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5668,8 +5668,8 @@
       "date": "2026-12-03",
       "mark": 4.6,
       "source": "chain",
-      "price": 53.78,
-      "time": "15:07"
+      "price": 53.87,
+      "time": "15:22"
      }
     ]
    },
@@ -5825,9 +5825,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.69,
+    "lastMark": 8.64,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "15:07",
+    "lastMarkTime": "15:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5888,10 +5888,10 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 8.69,
+      "mark": 8.64,
       "source": "chain",
-      "price": 670.87,
-      "time": "15:07"
+      "price": 672.06,
+      "time": "15:22"
      }
     ]
    },
@@ -6263,13 +6263,6 @@
      "exit": 4.27,
      "pnl": 209.4
     }
-   },
-   {
-    "date": "2026-12-01",
-    "ticker": "PLTR",
-    "action": "skip",
-    "reason": "RSI 56.7 below 70",
-    "time": "16:07"
    },
    {
     "date": "2026-12-02",
@@ -7114,6 +7107,13 @@
     "action": "skip",
     "reason": "RSI 35.5 above 30",
     "time": "15:07"
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "ADBE",
+    "action": "skip",
+    "reason": "RSI 35.3 above 30",
+    "time": "15:22"
    }
   ]
  }

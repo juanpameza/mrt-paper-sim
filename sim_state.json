@@ -5726,10 +5726,24 @@
    "action": "skip",
    "reason": "RSI 35.2 above 30",
    "time": "15:37"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "CRM",
+   "action": "skip",
+   "reason": "RSI 30.3 above 30",
+   "time": "15:52"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "ADBE",
+   "action": "skip",
+   "reason": "RSI 35.1 above 30",
+   "time": "15:52"
   }
  ],
  "lastBar": "2026-12-03",
- "lastRun": "2026-12-03T20:37:10",
+ "lastRun": "2026-12-03T20:52:06",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -5805,7 +5819,7 @@
   },
   "CRM": {
    "date": "2026-12-03",
-   "reason": "RSI 30.2 above 30"
+   "reason": "RSI 30.3 above 30"
   },
   "AAPL": {
    "date": "2026-11-13",
@@ -5921,7 +5935,7 @@
   },
   "ADBE": {
    "date": "2026-12-03",
-   "reason": "RSI 35.2 above 30"
+   "reason": "RSI 35.1 above 30"
   },
   "BABA": {
    "date": "2026-11-20",
@@ -5956,7 +5970,7 @@
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-03T15:37-05:00",
+ "lastPoll": "2026-12-03T15:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -11211,9 +11225,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.6,
+    "lastMark": 4.53,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
@@ -11274,10 +11288,10 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 4.6,
+      "mark": 4.53,
       "source": "chain",
-      "price": 53.83,
-      "time": "15:37"
+      "price": 53.92,
+      "time": "15:52"
      }
     ]
    },
@@ -11433,9 +11447,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 8.64,
+    "lastMark": 8.72,
     "lastMarkDate": "2026-12-03",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
@@ -11496,10 +11510,10 @@
      },
      {
       "date": "2026-12-03",
-      "mark": 8.64,
+      "mark": 8.72,
       "source": "chain",
-      "price": 671.99,
-      "time": "15:37"
+      "price": 670.96,
+      "time": "15:52"
      }
     ]
    },
@@ -15690,6 +15704,20 @@
     "action": "skip",
     "reason": "RSI 35.2 above 30",
     "time": "15:37"
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "CRM",
+    "action": "skip",
+    "reason": "RSI 30.3 above 30",
+    "time": "15:52"
+   },
+   {
+    "date": "2026-12-03",
+    "ticker": "ADBE",
+    "action": "skip",
+    "reason": "RSI 35.1 above 30",
+    "time": "15:52"
    }
   ],
   "lastSkip": {
@@ -15751,7 +15779,7 @@
    },
    "CRM": {
     "date": "2026-12-03",
-    "reason": "RSI 30.2 above 30"
+    "reason": "RSI 30.3 above 30"
    },
    "AAPL": {
     "date": "2026-11-13",
@@ -15763,7 +15791,7 @@
    },
    "ADBE": {
     "date": "2026-12-03",
-    "reason": "RSI 35.2 above 30"
+    "reason": "RSI 35.1 above 30"
    },
    "BABA": {
     "date": "2026-11-20",

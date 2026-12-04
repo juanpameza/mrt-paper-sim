@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-04T21:07:15",
+ "generatedAt": "2026-12-04T21:22:08",
  "asof": "2026-12-04",
- "lastPoll": "2026-12-04T16:07-05:00",
+ "lastPoll": "2026-12-04T16:22-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,20 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-01",
-   "ticker": "TSLA",
-   "action": "skip",
-   "reason": "RSI 62.3 below 70",
-   "time": "13:52"
-  },
-  {
-   "date": "2026-12-01",
-   "ticker": "TSLA",
-   "action": "skip",
-   "reason": "RSI 62.2 below 70",
-   "time": "14:07"
   },
   {
    "date": "2026-12-01",
@@ -2670,6 +2656,20 @@
    "action": "skip",
    "reason": "RSI 58.7 below 70",
    "time": "16:07"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "MSFT",
+   "action": "skip",
+   "reason": "position limit 174 < spread cost 493",
+   "time": "16:22"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "TGT",
+   "action": "skip",
+   "reason": "RSI 66.4 below 70",
+   "time": "16:22"
   }
  ],
  "shadow": {
@@ -3247,20 +3247,6 @@
     },
     {
      "date": "2026-11-20",
-     "ticker": "MS",
-     "action": "skip",
-     "reason": "no strike pair passed (2026-12-18): 165/170: long leg open interest 127 < 1000; 160/165: long leg bid/ask 1.85 wider than 1.20; 170/175: long leg open interest 359 < 1000",
-     "time": "16:22"
-    },
-    {
-     "date": "2026-11-20",
-     "ticker": "IWM",
-     "action": "skip",
-     "reason": "RSI 30.4 above 30",
-     "time": "16:22"
-    },
-    {
-     "date": "2026-11-20",
      "ticker": "JPM",
      "action": "skip",
      "reason": "RSI 30.7 above 30",
@@ -3815,6 +3801,20 @@
      "action": "skip",
      "reason": "RSI 58.7 below 70",
      "time": "16:07"
+    },
+    {
+     "date": "2026-12-04",
+     "ticker": "MSFT",
+     "action": "skip",
+     "reason": "position limit 203 < spread cost 493",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-12-04",
+     "ticker": "TGT",
+     "action": "skip",
+     "reason": "RSI 66.4 below 70",
+     "time": "16:22"
     }
    ]
   },
@@ -5603,9 +5603,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.4,
+    "lastMark": 4.12,
     "lastMarkDate": "2026-12-04",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5673,10 +5673,10 @@
      },
      {
       "date": "2026-12-04",
-      "mark": 4.4,
+      "mark": 4.12,
       "source": "chain",
-      "price": 54.08,
-      "time": "16:07"
+      "price": 54.06,
+      "time": "16:22"
      }
     ]
    },
@@ -5832,9 +5832,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.41,
+    "lastMark": 7.36,
     "lastMarkDate": "2026-12-04",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5902,10 +5902,10 @@
      },
      {
       "date": "2026-12-04",
-      "mark": 7.41,
+      "mark": 7.36,
       "source": "chain",
       "price": 654.41,
-      "time": "16:07"
+      "time": "16:22"
      }
     ]
    },
@@ -6205,17 +6205,17 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 4.09,
+    "lastMark": 4.27,
     "lastMarkDate": "2026-12-04",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
       "date": "2026-12-04",
-      "mark": 4.09,
+      "mark": 4.27,
       "source": "chain",
       "price": 450.0,
-      "time": "16:07"
+      "time": "16:22"
      }
     ]
    }
@@ -6348,13 +6348,6 @@
      "exit": 4.27,
      "pnl": 209.4
     }
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "SCHW",
-    "action": "skip",
-    "reason": "squeeze: bands inside Keltner",
-    "time": "09:36"
    },
    {
     "date": "2026-12-03",
@@ -7211,6 +7204,13 @@
     "action": "skip",
     "reason": "RSI 58.7 below 70",
     "time": "16:07"
+   },
+   {
+    "date": "2026-12-04",
+    "ticker": "TGT",
+    "action": "skip",
+    "reason": "RSI 66.4 below 70",
+    "time": "16:22"
    }
   ]
  }

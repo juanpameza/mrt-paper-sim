@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-04T15:07:06",
+ "generatedAt": "2026-12-04T15:22:17",
  "asof": "2026-12-04",
- "lastPoll": "2026-12-04T10:07-05:00",
+ "lastPoll": "2026-12-04T10:22-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -909,20 +909,6 @@
     "exit": 0.9,
     "pnl": -108.6
    }
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AVGO",
-   "action": "skip",
-   "reason": "RSI 40.2 above 30",
-   "time": "15:52"
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AMZN",
-   "action": "skip",
-   "reason": "RSI 42.3 above 30",
-   "time": "15:52"
   },
   {
    "date": "2026-11-25",
@@ -2670,6 +2656,20 @@
    "action": "skip",
    "reason": "RSI 69.2 below 70",
    "time": "10:07"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "MSFT",
+   "action": "skip",
+   "reason": "position limit 174 < spread cost 483",
+   "time": "10:22"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "TGT",
+   "action": "skip",
+   "reason": "RSI 69.7 below 70",
+   "time": "10:22"
   }
  ],
  "shadow": {
@@ -5603,9 +5603,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.93,
+    "lastMark": 4.51,
     "lastMarkDate": "2026-12-04",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5673,10 +5673,10 @@
      },
      {
       "date": "2026-12-04",
-      "mark": 4.93,
+      "mark": 4.51,
       "source": "chain",
-      "price": 53.12,
-      "time": "10:07"
+      "price": 53.25,
+      "time": "10:22"
      }
     ]
    },
@@ -5832,9 +5832,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.25,
+    "lastMark": 7.89,
     "lastMarkDate": "2026-12-04",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5902,10 +5902,10 @@
      },
      {
       "date": "2026-12-04",
-      "mark": 7.25,
+      "mark": 7.89,
       "source": "chain",
-      "price": 655.71,
-      "time": "10:07"
+      "price": 655.65,
+      "time": "10:22"
      }
     ]
    },
@@ -6205,17 +6205,17 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 4.63,
+    "lastMark": 5.0,
     "lastMarkDate": "2026-12-04",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:22",
     "markSource": "chain",
     "marks": [
      {
       "date": "2026-12-04",
-      "mark": 4.63,
+      "mark": 5.0,
       "source": "chain",
-      "price": 456.78,
-      "time": "10:07"
+      "price": 453.24,
+      "time": "10:22"
      }
     ]
    }
@@ -6348,13 +6348,6 @@
      "exit": 4.27,
      "pnl": 209.4
     }
-   },
-   {
-    "date": "2026-12-02",
-    "ticker": "COP",
-    "action": "skip",
-    "reason": "RSI 56.8 below 70",
-    "time": "11:22"
    },
    {
     "date": "2026-12-02",
@@ -7211,6 +7204,13 @@
     "action": "skip",
     "reason": "RSI 69.2 below 70",
     "time": "10:07"
+   },
+   {
+    "date": "2026-12-04",
+    "ticker": "TGT",
+    "action": "skip",
+    "reason": "RSI 69.7 below 70",
+    "time": "10:22"
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-04T18:52:05",
+ "generatedAt": "2026-12-04T19:07:10",
  "asof": "2026-12-04",
- "lastPoll": "2026-12-04T13:52-05:00",
+ "lastPoll": "2026-12-04T14:07-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,34 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-11-30",
-   "ticker": "TSLA",
-   "action": "skip",
-   "reason": "RSI 58.2 below 70",
-   "time": "11:52"
-  },
-  {
-   "date": "2026-11-30",
-   "ticker": "TSLA",
-   "action": "skip",
-   "reason": "RSI 58.5 below 70",
-   "time": "12:07"
-  },
-  {
-   "date": "2026-11-30",
-   "ticker": "WMT",
-   "action": "skip",
-   "reason": "RSI 58.3 below 70",
-   "time": "12:07"
-  },
-  {
-   "date": "2026-11-30",
-   "ticker": "TSLA",
-   "action": "skip",
-   "reason": "RSI 58.7 below 70",
-   "time": "12:22"
   },
   {
    "date": "2026-11-30",
@@ -2670,6 +2642,34 @@
    "action": "skip",
    "reason": "RSI 60.3 below 70",
    "time": "13:52"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "MSFT",
+   "action": "skip",
+   "reason": "position limit 174 < spread cost 488",
+   "time": "14:07"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "PG",
+   "action": "skip",
+   "reason": "RSI 69.6 below 70",
+   "time": "14:07"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "TGT",
+   "action": "skip",
+   "reason": "RSI 66.3 below 70",
+   "time": "14:07"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "SBUX",
+   "action": "skip",
+   "reason": "RSI 59.5 below 70",
+   "time": "14:07"
   }
  ],
  "shadow": {
@@ -5605,7 +5605,7 @@
     "openedAt": "10:52",
     "lastMark": 4.58,
     "lastMarkDate": "2026-12-04",
-    "lastMarkTime": "13:52",
+    "lastMarkTime": "14:07",
     "markSource": "chain",
     "marks": [
      {
@@ -5675,8 +5675,8 @@
       "date": "2026-12-04",
       "mark": 4.58,
       "source": "chain",
-      "price": 54.46,
-      "time": "13:52"
+      "price": 54.44,
+      "time": "14:07"
      }
     ]
    },
@@ -5832,9 +5832,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.84,
+    "lastMark": 7.79,
     "lastMarkDate": "2026-12-04",
-    "lastMarkTime": "13:52",
+    "lastMarkTime": "14:07",
     "markSource": "chain",
     "marks": [
      {
@@ -5902,10 +5902,10 @@
      },
      {
       "date": "2026-12-04",
-      "mark": 7.84,
+      "mark": 7.79,
       "source": "chain",
-      "price": 656.46,
-      "time": "13:52"
+      "price": 656.11,
+      "time": "14:07"
      }
     ]
    },
@@ -6205,17 +6205,17 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 4.0,
+    "lastMark": 4.03,
     "lastMarkDate": "2026-12-04",
-    "lastMarkTime": "13:52",
+    "lastMarkTime": "14:07",
     "markSource": "chain",
     "marks": [
      {
       "date": "2026-12-04",
-      "mark": 4.0,
+      "mark": 4.03,
       "source": "chain",
-      "price": 448.24,
-      "time": "13:52"
+      "price": 448.4,
+      "time": "14:07"
      }
     ]
    }
@@ -6348,27 +6348,6 @@
      "exit": 4.27,
      "pnl": 209.4
     }
-   },
-   {
-    "date": "2026-12-02",
-    "ticker": "COP",
-    "action": "skip",
-    "reason": "RSI 54.0 below 70",
-    "time": "14:07"
-   },
-   {
-    "date": "2026-12-02",
-    "ticker": "SBUX",
-    "action": "skip",
-    "reason": "RSI 62.8 below 70",
-    "time": "14:22"
-   },
-   {
-    "date": "2026-12-02",
-    "ticker": "PLTR",
-    "action": "skip",
-    "reason": "RSI 57.7 below 70",
-    "time": "14:22"
    },
    {
     "date": "2026-12-02",
@@ -7211,6 +7190,27 @@
     "action": "skip",
     "reason": "RSI 60.3 below 70",
     "time": "13:52"
+   },
+   {
+    "date": "2026-12-04",
+    "ticker": "PG",
+    "action": "skip",
+    "reason": "RSI 69.6 below 70",
+    "time": "14:07"
+   },
+   {
+    "date": "2026-12-04",
+    "ticker": "TGT",
+    "action": "skip",
+    "reason": "RSI 66.3 below 70",
+    "time": "14:07"
+   },
+   {
+    "date": "2026-12-04",
+    "ticker": "SBUX",
+    "action": "skip",
+    "reason": "RSI 59.5 below 70",
+    "time": "14:07"
    }
   ]
  }

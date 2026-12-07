@@ -6524,10 +6524,38 @@
    "action": "skip",
    "reason": "RSI 66.4 below 70",
    "time": "16:22"
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "PG",
+   "action": "skip",
+   "reason": "no strike pair passed (2027-01-15): 180/175: long leg open interest 285 < 1000; 175/170: long leg open interest 313 < 1000; 185/180: long leg open interest 5 < 1000",
+   "time": "09:36"
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "NVDA",
+   "action": "skip",
+   "reason": "RSI 30.8 above 30",
+   "time": "09:36"
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "ORCL",
+   "action": "skip",
+   "reason": "RSI 32.9 above 30",
+   "time": "09:36"
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "NUE",
+   "action": "skip",
+   "reason": "RSI 61.0 below 70",
+   "time": "09:36"
   }
  ],
- "lastBar": "2026-12-04",
- "lastRun": "2026-12-04T21:37:11",
+ "lastBar": "2026-12-07",
+ "lastRun": "2026-12-07T14:36:38",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -6546,8 +6574,8 @@
    "reason": "RSI 33.4 above 30"
   },
   "NUE": {
-   "date": "2026-12-04",
-   "reason": "RSI 62.0 below 70"
+   "date": "2026-12-07",
+   "reason": "RSI 61.0 below 70"
   },
   "FDX": {
    "date": "2026-11-25",
@@ -6586,8 +6614,8 @@
    "reason": "RSI 38.6 above 30"
   },
   "ORCL": {
-   "date": "2026-12-04",
-   "reason": "RSI 35.2 above 30"
+   "date": "2026-12-07",
+   "reason": "RSI 32.9 above 30"
   },
   "SPY": {
    "date": "2026-11-25",
@@ -6658,8 +6686,8 @@
    "reason": "no strike pair passed (2026-12-18): 550/560: long leg open interest 34 < 1000; 540/550: long leg open interest 30 < 1000; 560/570: long leg open interest 30 < 1000"
   },
   "PG": {
-   "date": "2026-12-04",
-   "reason": "RSI 69.4 below 70"
+   "date": "2026-12-07",
+   "reason": "no strike pair passed (2027-01-15): 180/175: long leg open interest 285 < 1000; 175/170: long leg open interest 313 < 1000; 185/180: long leg open interest 5 < 1000"
   },
   "MU": {
    "date": "2026-11-25",
@@ -6678,8 +6706,8 @@
    "reason": "RSI 35.2 above 30"
   },
   "NVDA": {
-   "date": "2026-11-20",
-   "reason": "ADX 50.6 above 40: trend too strong to fade"
+   "date": "2026-12-07",
+   "reason": "RSI 30.8 above 30"
   },
   "ABBV": {
    "date": "2026-11-25",
@@ -6754,7 +6782,7 @@
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-04T16:37-05:00",
+ "lastPoll": "2026-12-07T09:36-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -12121,9 +12149,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.12,
-    "lastMarkDate": "2026-12-04",
-    "lastMarkTime": "16:37",
+    "lastMark": 4.31,
+    "lastMarkDate": "2026-12-07",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -12195,6 +12223,13 @@
       "source": "chain",
       "price": 54.06,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-07",
+      "mark": 4.31,
+      "source": "chain",
+      "price": 53.15,
+      "time": "09:36"
      }
     ]
    },
@@ -12350,9 +12385,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.53,
-    "lastMarkDate": "2026-12-04",
-    "lastMarkTime": "16:37",
+    "lastMark": 7.05,
+    "lastMarkDate": "2026-12-07",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -12424,6 +12459,13 @@
       "source": "chain",
       "price": 654.41,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-07",
+      "mark": 7.05,
+      "source": "chain",
+      "price": 644.86,
+      "time": "09:36"
      }
     ]
    },
@@ -12723,9 +12765,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 4.27,
-    "lastMarkDate": "2026-12-04",
-    "lastMarkTime": "16:37",
+    "lastMark": 4.35,
+    "lastMarkDate": "2026-12-07",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -12734,6 +12776,13 @@
       "source": "chain",
       "price": 450.0,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-07",
+      "mark": 4.35,
+      "source": "chain",
+      "price": 458.69,
+      "time": "09:36"
      }
     ]
    }
@@ -17313,12 +17362,40 @@
     "action": "skip",
     "reason": "RSI 66.4 below 70",
     "time": "16:22"
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "PG",
+    "action": "skip",
+    "reason": "no strike pair passed (2027-01-15): 180/175: long leg open interest 285 < 1000; 175/170: long leg open interest 313 < 1000; 185/180: long leg open interest 5 < 1000",
+    "time": "09:36"
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "NVDA",
+    "action": "skip",
+    "reason": "RSI 30.8 above 30",
+    "time": "09:36"
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "ORCL",
+    "action": "skip",
+    "reason": "RSI 32.9 above 30",
+    "time": "09:36"
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "NUE",
+    "action": "skip",
+    "reason": "RSI 61.0 below 70",
+    "time": "09:36"
    }
   ],
   "lastSkip": {
    "NVDA": {
-    "date": "2026-11-20",
-    "reason": "ADX 50.6 above 40: trend too strong to fade"
+    "date": "2026-12-07",
+    "reason": "RSI 30.8 above 30"
    },
    "DIS": {
     "date": "2026-12-02",
@@ -17381,8 +17458,8 @@
     "reason": "RSI 60.6 below 70"
    },
    "PG": {
-    "date": "2026-12-04",
-    "reason": "RSI 69.4 below 70"
+    "date": "2026-12-07",
+    "reason": "no strike pair passed (2027-01-15): 180/175: long leg open interest 285 < 1000; 175/170: long leg open interest 313 < 1000; 185/180: long leg open interest 5 < 1000"
    },
    "ADBE": {
     "date": "2026-12-03",
@@ -17469,8 +17546,8 @@
     "reason": "RSI 38.6 above 30"
    },
    "ORCL": {
-    "date": "2026-12-04",
-    "reason": "RSI 35.2 above 30"
+    "date": "2026-12-07",
+    "reason": "RSI 32.9 above 30"
    },
    "BA": {
     "date": "2026-11-20",
@@ -17521,8 +17598,8 @@
     "reason": "RSI 58.6 below 70"
    },
    "NUE": {
-    "date": "2026-12-04",
-    "reason": "RSI 62.0 below 70"
+    "date": "2026-12-07",
+    "reason": "RSI 61.0 below 70"
    },
    "SBUX": {
     "date": "2026-12-04",

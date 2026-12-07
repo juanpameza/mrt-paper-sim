@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-07T18:37:04",
+ "generatedAt": "2026-12-07T18:52:00",
  "asof": "2026-12-07",
- "lastPoll": "2026-12-07T13:37-05:00",
+ "lastPoll": "2026-12-07T13:52-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,27 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-02",
-   "ticker": "NUE",
-   "action": "skip",
-   "reason": "RSI 51.7 below 70",
-   "time": "11:52"
-  },
-  {
-   "date": "2026-12-02",
-   "ticker": "SBUX",
-   "action": "skip",
-   "reason": "RSI 63.0 below 70",
-   "time": "12:07"
-  },
-  {
-   "date": "2026-12-02",
-   "ticker": "PLTR",
-   "action": "skip",
-   "reason": "RSI 57.7 below 70",
-   "time": "12:07"
   },
   {
    "date": "2026-12-02",
@@ -2670,6 +2649,27 @@
    "action": "skip",
    "reason": "RSI 33.2 above 30",
    "time": "13:37"
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "NVDA",
+   "action": "skip",
+   "reason": "RSI 31.4 above 30",
+   "time": "13:51"
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "ORCL",
+   "action": "skip",
+   "reason": "RSI 33.0 above 30",
+   "time": "13:51"
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "NUE",
+   "action": "skip",
+   "reason": "RSI 56.7 below 70",
+   "time": "13:51"
   }
  ],
  "shadow": {
@@ -5605,7 +5605,7 @@
     "openedAt": "10:52",
     "lastMark": 4.07,
     "lastMarkDate": "2026-12-07",
-    "lastMarkTime": "13:37",
+    "lastMarkTime": "13:51",
     "markSource": "chain",
     "marks": [
      {
@@ -5682,8 +5682,8 @@
       "date": "2026-12-07",
       "mark": 4.07,
       "source": "chain",
-      "price": 52.63,
-      "time": "13:37"
+      "price": 52.6,
+      "time": "13:51"
      }
     ]
    },
@@ -5839,9 +5839,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 6.62,
+    "lastMark": 6.67,
     "lastMarkDate": "2026-12-07",
-    "lastMarkTime": "13:37",
+    "lastMarkTime": "13:51",
     "markSource": "chain",
     "marks": [
      {
@@ -5916,10 +5916,10 @@
      },
      {
       "date": "2026-12-07",
-      "mark": 6.62,
+      "mark": 6.67,
       "source": "chain",
-      "price": 644.18,
-      "time": "13:37"
+      "price": 642.83,
+      "time": "13:51"
      }
     ]
    },
@@ -6219,9 +6219,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 4.44,
+    "lastMark": 4.45,
     "lastMarkDate": "2026-12-07",
-    "lastMarkTime": "13:37",
+    "lastMarkTime": "13:51",
     "markSource": "chain",
     "marks": [
      {
@@ -6233,10 +6233,10 @@
      },
      {
       "date": "2026-12-07",
-      "mark": 4.44,
+      "mark": 4.45,
       "source": "chain",
-      "price": 452.77,
-      "time": "13:37"
+      "price": 452.12,
+      "time": "13:51"
      }
     ]
    }
@@ -6380,27 +6380,6 @@
      "exit": 4.25,
      "pnl": 207.4
     }
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "CRM",
-    "action": "skip",
-    "reason": "RSI 30.9 above 30",
-    "time": "16:22"
-   },
-   {
-    "date": "2026-12-04",
-    "ticker": "MSFT",
-    "action": "skip",
-    "reason": "no strike pair passed (2027-01-15): 450/460: short leg bid/ask 3.10 wider than 1.96; 445/455: long leg bid/ask 4.05 wider than 2.88; 455/465: short leg bid/ask 3.50 wider than 1.73",
-    "time": "09:37"
-   },
-   {
-    "date": "2026-12-04",
-    "ticker": "PG",
-    "action": "skip",
-    "reason": "no strike pair passed (2027-01-15): 180/175: long leg open interest 223 < 1000; 175/170: long leg open interest 272 < 1000; 185/180: long leg open interest 5 < 1000",
-    "time": "09:37"
    },
    {
     "date": "2026-12-04",
@@ -7232,6 +7211,27 @@
     "action": "skip",
     "reason": "RSI 33.2 above 30",
     "time": "13:37"
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "NVDA",
+    "action": "skip",
+    "reason": "RSI 31.4 above 30",
+    "time": "13:51"
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "ORCL",
+    "action": "skip",
+    "reason": "RSI 33.0 above 30",
+    "time": "13:51"
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "NUE",
+    "action": "skip",
+    "reason": "RSI 56.7 below 70",
+    "time": "13:51"
    }
   ]
  }

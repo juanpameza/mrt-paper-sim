@@ -6552,10 +6552,31 @@
    "action": "skip",
    "reason": "RSI 61.0 below 70",
    "time": "09:36"
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "NVDA",
+   "action": "skip",
+   "reason": "RSI 31.3 above 30",
+   "time": "09:52"
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "ORCL",
+   "action": "skip",
+   "reason": "RSI 33.2 above 30",
+   "time": "09:52"
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "NUE",
+   "action": "skip",
+   "reason": "RSI 59.3 below 70",
+   "time": "09:52"
   }
  ],
  "lastBar": "2026-12-07",
- "lastRun": "2026-12-07T14:36:38",
+ "lastRun": "2026-12-07T14:52:09",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -6575,7 +6596,7 @@
   },
   "NUE": {
    "date": "2026-12-07",
-   "reason": "RSI 61.0 below 70"
+   "reason": "RSI 59.3 below 70"
   },
   "FDX": {
    "date": "2026-11-25",
@@ -6615,7 +6636,7 @@
   },
   "ORCL": {
    "date": "2026-12-07",
-   "reason": "RSI 32.9 above 30"
+   "reason": "RSI 33.2 above 30"
   },
   "SPY": {
    "date": "2026-11-25",
@@ -6707,7 +6728,7 @@
   },
   "NVDA": {
    "date": "2026-12-07",
-   "reason": "RSI 30.8 above 30"
+   "reason": "RSI 31.3 above 30"
   },
   "ABBV": {
    "date": "2026-11-25",
@@ -6782,7 +6803,7 @@
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-07T09:36-05:00",
+ "lastPoll": "2026-12-07T09:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -12151,7 +12172,7 @@
     "openedAt": "10:52",
     "lastMark": 4.31,
     "lastMarkDate": "2026-12-07",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:52",
     "markSource": "chain",
     "marks": [
      {
@@ -12228,8 +12249,8 @@
       "date": "2026-12-07",
       "mark": 4.31,
       "source": "chain",
-      "price": 53.15,
-      "time": "09:36"
+      "price": 53.22,
+      "time": "09:52"
      }
     ]
    },
@@ -12385,9 +12406,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.05,
+    "lastMark": 6.18,
     "lastMarkDate": "2026-12-07",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:52",
     "markSource": "chain",
     "marks": [
      {
@@ -12462,10 +12483,10 @@
      },
      {
       "date": "2026-12-07",
-      "mark": 7.05,
+      "mark": 6.18,
       "source": "chain",
-      "price": 644.86,
-      "time": "09:36"
+      "price": 645.0,
+      "time": "09:52"
      }
     ]
    },
@@ -12765,9 +12786,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 4.35,
+    "lastMark": 4.03,
     "lastMarkDate": "2026-12-07",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:52",
     "markSource": "chain",
     "marks": [
      {
@@ -12779,10 +12800,10 @@
      },
      {
       "date": "2026-12-07",
-      "mark": 4.35,
+      "mark": 4.03,
       "source": "chain",
-      "price": 458.69,
-      "time": "09:36"
+      "price": 455.33,
+      "time": "09:52"
      }
     ]
    }
@@ -17390,12 +17411,33 @@
     "action": "skip",
     "reason": "RSI 61.0 below 70",
     "time": "09:36"
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "NVDA",
+    "action": "skip",
+    "reason": "RSI 31.3 above 30",
+    "time": "09:52"
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "ORCL",
+    "action": "skip",
+    "reason": "RSI 33.2 above 30",
+    "time": "09:52"
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "NUE",
+    "action": "skip",
+    "reason": "RSI 59.3 below 70",
+    "time": "09:52"
    }
   ],
   "lastSkip": {
    "NVDA": {
     "date": "2026-12-07",
-    "reason": "RSI 30.8 above 30"
+    "reason": "RSI 31.3 above 30"
    },
    "DIS": {
     "date": "2026-12-02",
@@ -17547,7 +17589,7 @@
    },
    "ORCL": {
     "date": "2026-12-07",
-    "reason": "RSI 32.9 above 30"
+    "reason": "RSI 33.2 above 30"
    },
    "BA": {
     "date": "2026-11-20",
@@ -17599,7 +17641,7 @@
    },
    "NUE": {
     "date": "2026-12-07",
-    "reason": "RSI 61.0 below 70"
+    "reason": "RSI 59.3 below 70"
    },
    "SBUX": {
     "date": "2026-12-04",

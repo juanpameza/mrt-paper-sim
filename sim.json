@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-07T15:52:09",
+ "generatedAt": "2026-12-07T16:07:09",
  "asof": "2026-12-07",
- "lastPoll": "2026-12-07T10:52-05:00",
+ "lastPoll": "2026-12-07T11:07-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,20 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-02",
-   "ticker": "PLTR",
-   "action": "skip",
-   "reason": "RSI 57.8 below 70",
-   "time": "09:52"
-  },
-  {
-   "date": "2026-12-02",
-   "ticker": "PLTR",
-   "action": "skip",
-   "reason": "RSI 58.3 below 70",
-   "time": "10:07"
   },
   {
    "date": "2026-12-02",
@@ -2670,6 +2656,20 @@
    "action": "skip",
    "reason": "RSI 58.1 below 70",
    "time": "10:52"
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "NVDA",
+   "action": "skip",
+   "reason": "RSI 32.2 above 30",
+   "time": "11:07"
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "NUE",
+   "action": "skip",
+   "reason": "RSI 57.6 below 70",
+   "time": "11:07"
   }
  ],
  "shadow": {
@@ -5603,9 +5603,9 @@
     },
     "createdAt": "2026-11-20T15:52:10",
     "openedAt": "10:52",
-    "lastMark": 4.33,
+    "lastMark": 4.25,
     "lastMarkDate": "2026-12-07",
-    "lastMarkTime": "10:52",
+    "lastMarkTime": "11:07",
     "markSource": "chain",
     "marks": [
      {
@@ -5680,10 +5680,10 @@
      },
      {
       "date": "2026-12-07",
-      "mark": 4.33,
+      "mark": 4.25,
       "source": "chain",
       "price": 52.76,
-      "time": "10:52"
+      "time": "11:07"
      }
     ]
    },
@@ -5839,9 +5839,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.18,
+    "lastMark": 6.59,
     "lastMarkDate": "2026-12-07",
-    "lastMarkTime": "10:52",
+    "lastMarkTime": "11:07",
     "markSource": "chain",
     "marks": [
      {
@@ -5916,10 +5916,10 @@
      },
      {
       "date": "2026-12-07",
-      "mark": 7.18,
+      "mark": 6.59,
       "source": "chain",
-      "price": 644.21,
-      "time": "10:52"
+      "price": 644.57,
+      "time": "11:07"
      }
     ]
    },
@@ -6219,9 +6219,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 4.28,
+    "lastMark": 4.86,
     "lastMarkDate": "2026-12-07",
-    "lastMarkTime": "10:52",
+    "lastMarkTime": "11:07",
     "markSource": "chain",
     "marks": [
      {
@@ -6233,10 +6233,10 @@
      },
      {
       "date": "2026-12-07",
-      "mark": 4.28,
+      "mark": 4.86,
       "source": "chain",
-      "price": 454.21,
-      "time": "10:52"
+      "price": 453.18,
+      "time": "11:07"
      }
     ]
    }
@@ -6369,20 +6369,6 @@
      "exit": 4.27,
      "pnl": 209.4
     }
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "CRM",
-    "action": "skip",
-    "reason": "no strike pair passed (2027-01-15): 175/180: long leg open interest 313 < 1000; 170/175: long leg open interest 547 < 1000; 180/185: short leg open interest 485 < 1000",
-    "time": "12:52"
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "ADBE",
-    "action": "skip",
-    "reason": "RSI 36.0 above 30",
-    "time": "12:52"
    },
    {
     "date": "2026-12-03",
@@ -7232,6 +7218,20 @@
     "action": "skip",
     "reason": "RSI 58.1 below 70",
     "time": "10:52"
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "NVDA",
+    "action": "skip",
+    "reason": "RSI 32.2 above 30",
+    "time": "11:07"
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "NUE",
+    "action": "skip",
+    "reason": "RSI 57.6 below 70",
+    "time": "11:07"
    }
   ]
  }

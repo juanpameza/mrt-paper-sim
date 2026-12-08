@@ -6825,10 +6825,17 @@
    "action": "skip",
    "reason": "squeeze: bands inside Keltner",
    "time": "09:52"
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "UBER",
+   "action": "skip",
+   "reason": "RSI 33.0 above 30",
+   "time": "12:37"
   }
  ],
  "lastBar": "2026-12-08",
- "lastRun": "2026-12-08T17:22:06",
+ "lastRun": "2026-12-08T17:37:20",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -7047,15 +7054,15 @@
    "reason": "no strike pair passed (2026-12-18): 155/160: long leg open interest 359 < 1000; 150/155: long leg open interest 721 < 1000; 160/165: long leg bid/ask 0.75 wider than 0.51"
   },
   "UBER": {
-   "date": "2026-11-20",
-   "reason": "RSI 34.1 above 30"
+   "date": "2026-12-08",
+   "reason": "RSI 33.0 above 30"
   },
   "SCHW": {
    "date": "2026-12-08",
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-08T12:22-05:00",
+ "lastPoll": "2026-12-08T12:37-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -12675,9 +12682,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 6.68,
+    "lastMark": 6.9,
     "lastMarkDate": "2026-12-08",
-    "lastMarkTime": "12:22",
+    "lastMarkTime": "12:37",
     "markSource": "chain",
     "marks": [
      {
@@ -12759,10 +12766,10 @@
      },
      {
       "date": "2026-12-08",
-      "mark": 6.68,
+      "mark": 6.9,
       "source": "chain",
-      "price": 646.77,
-      "time": "12:22"
+      "price": 647.49,
+      "time": "12:37"
      }
     ]
    },
@@ -13062,9 +13069,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 5.5,
+    "lastMark": 5.63,
     "lastMarkDate": "2026-12-08",
-    "lastMarkTime": "12:22",
+    "lastMarkTime": "12:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13083,10 +13090,10 @@
      },
      {
       "date": "2026-12-08",
-      "mark": 5.5,
+      "mark": 5.63,
       "source": "chain",
-      "price": 470.37,
-      "time": "12:22"
+      "price": 470.87,
+      "time": "12:37"
      }
     ]
    }
@@ -17978,6 +17985,13 @@
     "action": "skip",
     "reason": "squeeze: bands inside Keltner",
     "time": "09:52"
+   },
+   {
+    "date": "2026-12-08",
+    "ticker": "UBER",
+    "action": "skip",
+    "reason": "RSI 33.0 above 30",
+    "time": "12:37"
    }
   ],
   "lastSkip": {
@@ -18154,8 +18168,8 @@
     "reason": "RSI 35.1 above 30"
    },
    "UBER": {
-    "date": "2026-11-20",
-    "reason": "RSI 34.1 above 30"
+    "date": "2026-12-08",
+    "reason": "RSI 33.0 above 30"
    },
    "WMT": {
     "date": "2026-11-30",

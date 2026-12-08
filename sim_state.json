@@ -6853,10 +6853,17 @@
    "action": "skip",
    "reason": "RSI 33.3 above 30",
    "time": "15:37"
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "UBER",
+   "action": "skip",
+   "reason": "RSI 33.4 above 30",
+   "time": "15:52"
   }
  ],
  "lastBar": "2026-12-08",
- "lastRun": "2026-12-08T20:37:04",
+ "lastRun": "2026-12-08T20:52:05",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -7076,14 +7083,14 @@
   },
   "UBER": {
    "date": "2026-12-08",
-   "reason": "RSI 33.3 above 30"
+   "reason": "RSI 33.4 above 30"
   },
   "SCHW": {
    "date": "2026-12-08",
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-08T15:37-05:00",
+ "lastPoll": "2026-12-08T15:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -12703,9 +12710,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.38,
+    "lastMark": 7.44,
     "lastMarkDate": "2026-12-08",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
@@ -12787,10 +12794,10 @@
      },
      {
       "date": "2026-12-08",
-      "mark": 7.38,
+      "mark": 7.44,
       "source": "chain",
-      "price": 649.94,
-      "time": "15:37"
+      "price": 649.79,
+      "time": "15:52"
      }
     ]
    },
@@ -13092,7 +13099,7 @@
     "openedAt": "09:52",
     "lastMark": 6.22,
     "lastMarkDate": "2026-12-08",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
@@ -13113,8 +13120,8 @@
       "date": "2026-12-08",
       "mark": 6.22,
       "source": "chain",
-      "price": 476.52,
-      "time": "15:37"
+      "price": 477.07,
+      "time": "15:52"
      }
     ]
    }
@@ -18034,6 +18041,13 @@
     "action": "skip",
     "reason": "RSI 33.3 above 30",
     "time": "15:37"
+   },
+   {
+    "date": "2026-12-08",
+    "ticker": "UBER",
+    "action": "skip",
+    "reason": "RSI 33.4 above 30",
+    "time": "15:52"
    }
   ],
   "lastSkip": {
@@ -18211,7 +18225,7 @@
    },
    "UBER": {
     "date": "2026-12-08",
-    "reason": "RSI 33.3 above 30"
+    "reason": "RSI 33.4 above 30"
    },
    "WMT": {
     "date": "2026-11-30",

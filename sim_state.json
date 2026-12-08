@@ -6863,7 +6863,7 @@
   }
  ],
  "lastBar": "2026-12-08",
- "lastRun": "2026-12-08T20:52:05",
+ "lastRun": "2026-12-08T21:07:07",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -7090,7 +7090,7 @@
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-08T15:52-05:00",
+ "lastPoll": "2026-12-08T16:07-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -9977,6 +9977,20 @@
      "action": "skip",
      "reason": "RSI 66.4 below 70",
      "time": "16:22"
+    },
+    {
+     "date": "2026-12-08",
+     "ticker": "UBER",
+     "action": "skip",
+     "reason": "RSI 33.4 above 30",
+     "time": "16:07"
+    },
+    {
+     "date": "2026-12-08",
+     "ticker": "SCHW",
+     "action": "skip",
+     "reason": "squeeze: bands inside Keltner",
+     "time": "16:07"
     }
    ],
    "lastSkip": {
@@ -10189,8 +10203,8 @@
      "reason": "no strike pair passed (2026-12-18): 155/160: long leg open interest 359 < 1000; 150/155: long leg open interest 721 < 1000; 160/165: long leg bid/ask 0.75 wider than 0.51"
     },
     "UBER": {
-     "date": "2026-11-20",
-     "reason": "RSI 34.1 above 30"
+     "date": "2026-12-08",
+     "reason": "RSI 33.4 above 30"
     },
     "GOOGL": {
      "date": "2026-11-25",
@@ -10201,7 +10215,7 @@
      "reason": "RSI 62.0 below 70"
     },
     "SCHW": {
-     "date": "2026-12-04",
+     "date": "2026-12-08",
      "reason": "squeeze: bands inside Keltner"
     }
    }
@@ -12086,6 +12100,13 @@
      "action": "skip",
      "reason": "no strike pair passed (2027-01-15): 130/125: debit 2.80 over 50% of width; 125/120: short leg bid/ask 0.17 wider than 0.17; 135/130: long leg open interest 647 < 1000",
      "time": "16:22"
+    },
+    {
+     "date": "2026-12-08",
+     "ticker": "MSFT",
+     "action": "skip",
+     "reason": "position limit 201 < spread cost 490",
+     "time": "16:07"
     }
    ],
    "lastSkip": {
@@ -12196,6 +12217,10 @@
     "UNH": {
      "date": "2026-11-30",
      "reason": "earnings 2027-01-12 before expiry 2027-01-15"
+    },
+    "MSFT": {
+     "date": "2026-12-08",
+     "reason": "position limit 201 < spread cost 490"
     }
    }
   }
@@ -12710,9 +12735,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.44,
+    "lastMark": 7.25,
     "lastMarkDate": "2026-12-08",
-    "lastMarkTime": "15:52",
+    "lastMarkTime": "16:07",
     "markSource": "chain",
     "marks": [
      {
@@ -12794,10 +12819,10 @@
      },
      {
       "date": "2026-12-08",
-      "mark": 7.44,
+      "mark": 7.25,
       "source": "chain",
-      "price": 649.79,
-      "time": "15:52"
+      "price": 649.73,
+      "time": "16:07"
      }
     ]
    },
@@ -13097,9 +13122,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 6.22,
+    "lastMark": 6.42,
     "lastMarkDate": "2026-12-08",
-    "lastMarkTime": "15:52",
+    "lastMarkTime": "16:07",
     "markSource": "chain",
     "marks": [
      {
@@ -13118,10 +13143,10 @@
      },
      {
       "date": "2026-12-08",
-      "mark": 6.22,
+      "mark": 6.42,
       "source": "chain",
-      "price": 477.07,
-      "time": "15:52"
+      "price": 476.88,
+      "time": "16:07"
      }
     ]
    }

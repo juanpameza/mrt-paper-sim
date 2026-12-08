@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-08T14:36:33",
+ "generatedAt": "2026-12-08T14:52:04",
  "asof": "2026-12-08",
- "lastPoll": "2026-12-08T09:36-05:00",
+ "lastPoll": "2026-12-08T09:52-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,13 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-02",
-   "ticker": "SBUX",
-   "action": "skip",
-   "reason": "RSI 63.1 below 70",
-   "time": "12:37"
   },
   {
    "date": "2026-12-02",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "RSI 56.9 below 70",
    "time": "14:07"
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "SCHW",
+   "action": "skip",
+   "reason": "squeeze: bands inside Keltner",
+   "time": "09:52"
   }
  ],
  "shadow": {
@@ -5856,9 +5856,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 6.71,
+    "lastMark": 6.85,
     "lastMarkDate": "2026-12-08",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:52",
     "markSource": "chain",
     "marks": [
      {
@@ -5940,10 +5940,10 @@
      },
      {
       "date": "2026-12-08",
-      "mark": 6.71,
+      "mark": 6.85,
       "source": "chain",
-      "price": 648.34,
-      "time": "09:36"
+      "price": 651.72,
+      "time": "09:52"
      }
     ]
    },
@@ -6243,9 +6243,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 5.23,
+    "lastMark": 5.81,
     "lastMarkDate": "2026-12-08",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:52",
     "markSource": "chain",
     "marks": [
      {
@@ -6264,10 +6264,10 @@
      },
      {
       "date": "2026-12-08",
-      "mark": 5.23,
+      "mark": 5.81,
       "source": "chain",
-      "price": 469.43,
-      "time": "09:36"
+      "price": 474.52,
+      "time": "09:52"
      }
     ]
    }
@@ -6423,13 +6423,6 @@
      "target": 9.2,
      "cost": 460.0
     }
-   },
-   {
-    "date": "2026-12-04",
-    "ticker": "TGT",
-    "action": "skip",
-    "reason": "RSI 69.2 below 70",
-    "time": "10:07"
    },
    {
     "date": "2026-12-04",
@@ -7274,6 +7267,13 @@
      "exit": 4.95,
      "pnl": 242.4
     }
+   },
+   {
+    "date": "2026-12-08",
+    "ticker": "SCHW",
+    "action": "skip",
+    "reason": "squeeze: bands inside Keltner",
+    "time": "09:52"
    }
   ]
  }

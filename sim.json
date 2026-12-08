@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-08T19:52:12",
+ "generatedAt": "2026-12-08T20:07:18",
  "asof": "2026-12-08",
- "lastPoll": "2026-12-08T14:52-05:00",
+ "lastPoll": "2026-12-08T15:07-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,13 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-02",
-   "ticker": "COP",
-   "action": "skip",
-   "reason": "RSI 55.9 below 70",
-   "time": "12:37"
   },
   {
    "date": "2026-12-02",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "RSI 33.0 above 30",
    "time": "12:37"
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "UBER",
+   "action": "skip",
+   "reason": "RSI 33.4 above 30",
+   "time": "15:07"
   }
  ],
  "shadow": {
@@ -5856,9 +5856,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 6.9,
+    "lastMark": 7.14,
     "lastMarkDate": "2026-12-08",
-    "lastMarkTime": "14:52",
+    "lastMarkTime": "15:07",
     "markSource": "chain",
     "marks": [
      {
@@ -5940,10 +5940,10 @@
      },
      {
       "date": "2026-12-08",
-      "mark": 6.9,
+      "mark": 7.14,
       "source": "chain",
-      "price": 649.01,
-      "time": "14:52"
+      "price": 650.1,
+      "time": "15:07"
      }
     ]
    },
@@ -6243,9 +6243,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 6.22,
+    "lastMark": 6.15,
     "lastMarkDate": "2026-12-08",
-    "lastMarkTime": "14:52",
+    "lastMarkTime": "15:07",
     "markSource": "chain",
     "marks": [
      {
@@ -6264,10 +6264,10 @@
      },
      {
       "date": "2026-12-08",
-      "mark": 6.22,
+      "mark": 6.15,
       "source": "chain",
-      "price": 476.77,
-      "time": "14:52"
+      "price": 477.3,
+      "time": "15:07"
      }
     ]
    }
@@ -6423,13 +6423,6 @@
      "target": 9.2,
      "cost": 460.0
     }
-   },
-   {
-    "date": "2026-12-04",
-    "ticker": "TGT",
-    "action": "skip",
-    "reason": "RSI 69.3 below 70",
-    "time": "10:37"
    },
    {
     "date": "2026-12-04",
@@ -7274,6 +7267,13 @@
     "action": "skip",
     "reason": "RSI 33.0 above 30",
     "time": "12:37"
+   },
+   {
+    "date": "2026-12-08",
+    "ticker": "UBER",
+    "action": "skip",
+    "reason": "RSI 33.4 above 30",
+    "time": "15:07"
    }
   ]
  }

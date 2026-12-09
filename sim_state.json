@@ -6958,10 +6958,24 @@
    "action": "skip",
    "reason": "RSI 33.7 above 30",
    "time": "15:07"
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "UBER",
+   "action": "skip",
+   "reason": "position limit 174 < spread cost 229",
+   "time": "15:22"
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "ADBE",
+   "action": "skip",
+   "reason": "RSI 32.9 above 30",
+   "time": "15:22"
   }
  ],
  "lastBar": "2026-12-09",
- "lastRun": "2026-12-09T20:07:15",
+ "lastRun": "2026-12-09T20:22:05",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -7153,7 +7167,7 @@
   },
   "ADBE": {
    "date": "2026-12-09",
-   "reason": "RSI 33.7 above 30"
+   "reason": "RSI 32.9 above 30"
   },
   "BABA": {
    "date": "2026-11-20",
@@ -7181,14 +7195,14 @@
   },
   "UBER": {
    "date": "2026-12-09",
-   "reason": "RSI 30.7 above 30"
+   "reason": "position limit 174 < spread cost 229"
   },
   "SCHW": {
    "date": "2026-12-09",
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-09T15:07-05:00",
+ "lastPoll": "2026-12-09T15:22-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -12842,7 +12856,7 @@
     "openedAt": "11:07",
     "lastMark": 7.2,
     "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "15:07",
+    "lastMarkTime": "15:22",
     "markSource": "chain",
     "marks": [
      {
@@ -12933,8 +12947,8 @@
       "date": "2026-12-09",
       "mark": 7.2,
       "source": "chain",
-      "price": 650.62,
-      "time": "15:07"
+      "price": 642.55,
+      "time": "15:22"
      }
     ]
    },
@@ -13234,9 +13248,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 4.93,
+    "lastMark": 4.65,
     "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "15:07",
+    "lastMarkTime": "15:22",
     "markSource": "chain",
     "marks": [
      {
@@ -13262,10 +13276,10 @@
      },
      {
       "date": "2026-12-09",
-      "mark": 4.93,
+      "mark": 4.65,
       "source": "chain",
-      "price": 456.29,
-      "time": "15:07"
+      "price": 453.9,
+      "time": "15:22"
      }
     ]
    },
@@ -13326,17 +13340,17 @@
     },
     "createdAt": "2026-12-09T17:37:07",
     "openedAt": "12:37",
-    "lastMark": 2.2,
+    "lastMark": 2.24,
     "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "15:07",
+    "lastMarkTime": "15:22",
     "markSource": "chain",
     "marks": [
      {
       "date": "2026-12-09",
-      "mark": 2.2,
+      "mark": 2.24,
       "source": "chain",
-      "price": 61.31,
-      "time": "15:07"
+      "price": 60.84,
+      "time": "15:22"
      }
     ]
    }
@@ -18359,6 +18373,20 @@
     "action": "skip",
     "reason": "RSI 33.7 above 30",
     "time": "15:07"
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "UBER",
+    "action": "skip",
+    "reason": "valid setup, already have a position",
+    "time": "15:22"
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "ADBE",
+    "action": "skip",
+    "reason": "RSI 32.9 above 30",
+    "time": "15:22"
    }
   ],
   "lastSkip": {
@@ -18432,7 +18460,7 @@
    },
    "ADBE": {
     "date": "2026-12-09",
-    "reason": "RSI 33.7 above 30"
+    "reason": "RSI 32.9 above 30"
    },
    "BABA": {
     "date": "2026-11-20",
@@ -18536,7 +18564,7 @@
    },
    "UBER": {
     "date": "2026-12-09",
-    "reason": "RSI 30.7 above 30"
+    "reason": "valid setup, already have a position"
    },
    "WMT": {
     "date": "2026-11-30",

@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-09T17:07:11",
+ "generatedAt": "2026-12-09T17:22:08",
  "asof": "2026-12-09",
- "lastPoll": "2026-12-09T12:07-05:00",
+ "lastPoll": "2026-12-09T12:22-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,13 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-02",
-   "ticker": "NUE",
-   "action": "skip",
-   "reason": "RSI 52.7 below 70",
-   "time": "12:52"
   },
   {
    "date": "2026-12-02",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "squeeze: bands inside Keltner",
    "time": "10:22"
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "UBER",
+   "action": "skip",
+   "reason": "RSI 30.2 above 30",
+   "time": "12:22"
   }
  ],
  "shadow": {
@@ -5856,9 +5856,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.42,
+    "lastMark": 7.36,
     "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "12:07",
+    "lastMarkTime": "12:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5947,10 +5947,10 @@
      },
      {
       "date": "2026-12-09",
-      "mark": 7.42,
+      "mark": 7.36,
       "source": "chain",
-      "price": 650.72,
-      "time": "12:07"
+      "price": 651.35,
+      "time": "12:22"
      }
     ]
    },
@@ -6250,9 +6250,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 4.93,
+    "lastMark": 5.09,
     "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "12:07",
+    "lastMarkTime": "12:22",
     "markSource": "chain",
     "marks": [
      {
@@ -6278,10 +6278,10 @@
      },
      {
       "date": "2026-12-09",
-      "mark": 4.93,
+      "mark": 5.09,
       "source": "chain",
-      "price": 457.64,
-      "time": "12:07"
+      "price": 457.8,
+      "time": "12:22"
      }
     ]
    }
@@ -6437,13 +6437,6 @@
      "target": 9.2,
      "cost": 460.0
     }
-   },
-   {
-    "date": "2026-12-04",
-    "ticker": "TGT",
-    "action": "skip",
-    "reason": "RSI 67.6 below 70",
-    "time": "11:22"
    },
    {
     "date": "2026-12-04",
@@ -7288,6 +7281,13 @@
     "action": "skip",
     "reason": "squeeze: bands inside Keltner",
     "time": "10:22"
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "UBER",
+    "action": "skip",
+    "reason": "RSI 30.2 above 30",
+    "time": "12:22"
    }
   ]
  }

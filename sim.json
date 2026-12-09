@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-09T20:37:08",
+ "generatedAt": "2026-12-09T20:52:05",
  "asof": "2026-12-09",
- "lastPoll": "2026-12-09T15:37-05:00",
+ "lastPoll": "2026-12-09T15:52-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,20 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-02",
-   "ticker": "COP",
-   "action": "skip",
-   "reason": "RSI 54.0 below 70",
-   "time": "14:07"
-  },
-  {
-   "date": "2026-12-02",
-   "ticker": "SBUX",
-   "action": "skip",
-   "reason": "RSI 62.8 below 70",
-   "time": "14:22"
   },
   {
    "date": "2026-12-02",
@@ -2670,6 +2656,20 @@
    "action": "skip",
    "reason": "RSI 33.2 above 30",
    "time": "15:37"
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "UBER",
+   "action": "skip",
+   "reason": "RSI 30.8 above 30",
+   "time": "15:52"
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "ADBE",
+   "action": "skip",
+   "reason": "RSI 32.5 above 30",
+   "time": "15:52"
   }
  ],
  "shadow": {
@@ -5856,9 +5856,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 6.34,
+    "lastMark": 6.89,
     "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
@@ -5947,10 +5947,10 @@
      },
      {
       "date": "2026-12-09",
-      "mark": 6.34,
+      "mark": 6.89,
       "source": "chain",
-      "price": 644.04,
-      "time": "15:37"
+      "price": 649.61,
+      "time": "15:52"
      }
     ]
    },
@@ -6250,9 +6250,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 4.34,
+    "lastMark": 4.47,
     "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
@@ -6278,10 +6278,10 @@
      },
      {
       "date": "2026-12-09",
-      "mark": 4.34,
+      "mark": 4.47,
       "source": "chain",
-      "price": 454.63,
-      "time": "15:37"
+      "price": 457.06,
+      "time": "15:52"
      }
     ]
    },
@@ -6342,17 +6342,17 @@
     },
     "createdAt": "2026-12-09T17:37:07",
     "openedAt": "12:37",
-    "lastMark": 2.18,
+    "lastMark": 2.21,
     "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
       "date": "2026-12-09",
-      "mark": 2.18,
+      "mark": 2.21,
       "source": "chain",
-      "price": 61.03,
-      "time": "15:37"
+      "price": 61.35,
+      "time": "15:52"
      }
     ]
    }
@@ -6508,20 +6508,6 @@
      "target": 9.2,
      "cost": 460.0
     }
-   },
-   {
-    "date": "2026-12-04",
-    "ticker": "TGT",
-    "action": "skip",
-    "reason": "RSI 67.3 below 70",
-    "time": "12:52"
-   },
-   {
-    "date": "2026-12-04",
-    "ticker": "NUE",
-    "action": "skip",
-    "reason": "RSI 60.5 below 70",
-    "time": "12:52"
    },
    {
     "date": "2026-12-04",
@@ -7371,6 +7357,20 @@
     "action": "skip",
     "reason": "RSI 33.2 above 30",
     "time": "15:37"
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "UBER",
+    "action": "skip",
+    "reason": "RSI 30.8 above 30",
+    "time": "15:52"
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "ADBE",
+    "action": "skip",
+    "reason": "RSI 32.5 above 30",
+    "time": "15:52"
    }
   ]
  }

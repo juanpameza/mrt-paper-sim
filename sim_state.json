@@ -6860,10 +6860,17 @@
    "action": "skip",
    "reason": "RSI 33.4 above 30",
    "time": "15:52"
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "SCHW",
+   "action": "skip",
+   "reason": "squeeze: bands inside Keltner",
+   "time": "10:22"
   }
  ],
  "lastBar": "2026-12-09",
- "lastRun": "2026-12-09T15:07:09",
+ "lastRun": "2026-12-09T15:22:13",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -7086,11 +7093,11 @@
    "reason": "RSI 33.4 above 30"
   },
   "SCHW": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-09T10:07-05:00",
+ "lastPoll": "2026-12-09T10:22-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -12742,9 +12749,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.59,
+    "lastMark": 7.68,
     "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:22",
     "markSource": "chain",
     "marks": [
      {
@@ -12833,10 +12840,10 @@
      },
      {
       "date": "2026-12-09",
-      "mark": 7.59,
+      "mark": 7.68,
       "source": "chain",
-      "price": 653.99,
-      "time": "10:07"
+      "price": 652.92,
+      "time": "10:22"
      }
     ]
    },
@@ -13136,9 +13143,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 5.8,
+    "lastMark": 4.73,
     "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "10:07",
+    "lastMarkTime": "10:22",
     "markSource": "chain",
     "marks": [
      {
@@ -13164,10 +13171,10 @@
      },
      {
       "date": "2026-12-09",
-      "mark": 5.8,
+      "mark": 4.73,
       "source": "chain",
-      "price": 464.21,
-      "time": "10:07"
+      "price": 461.38,
+      "time": "10:22"
      }
     ]
    }
@@ -18094,6 +18101,13 @@
     "action": "skip",
     "reason": "RSI 33.4 above 30",
     "time": "15:52"
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "SCHW",
+    "action": "skip",
+    "reason": "squeeze: bands inside Keltner",
+    "time": "10:22"
    }
   ],
   "lastSkip": {
@@ -18294,7 +18308,7 @@
     "reason": "RSI 68.5 below 70"
    },
    "SCHW": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "reason": "squeeze: bands inside Keltner"
    },
    "PLTR": {

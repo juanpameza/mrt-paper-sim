@@ -3990,10 +3990,45 @@
    "action": "skip",
    "reason": "RSI 52.9 below 70",
    "time": "13:52"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "ISRG",
+   "action": "skip",
+   "reason": "RSI 36.5 above 30",
+   "time": "14:07"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "FDX",
+   "action": "skip",
+   "reason": "RSI 39.3 above 30",
+   "time": "14:07"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "SBUX",
+   "action": "skip",
+   "reason": "RSI 42.3 above 30",
+   "time": "14:07"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "ABNB",
+   "action": "skip",
+   "reason": "RSI 54.7 below 70",
+   "time": "14:07"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "META",
+   "action": "skip",
+   "reason": "RSI 52.6 below 70",
+   "time": "14:07"
   }
  ],
  "lastBar": "2026-12-10",
- "lastRun": "2026-12-10T18:52:06",
+ "lastRun": "2026-12-10T19:07:05",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -4017,7 +4052,7 @@
   },
   "FDX": {
    "date": "2026-12-10",
-   "reason": "RSI 39.5 above 30"
+   "reason": "RSI 39.3 above 30"
   },
   "XLF": {
    "date": "2026-11-20",
@@ -4093,7 +4128,7 @@
   },
   "ISRG": {
    "date": "2026-12-10",
-   "reason": "RSI 36.4 above 30"
+   "reason": "RSI 36.5 above 30"
   },
   "NKE": {
    "date": "2026-11-23",
@@ -4133,7 +4168,7 @@
   },
   "ABNB": {
    "date": "2026-12-10",
-   "reason": "RSI 55.1 below 70"
+   "reason": "RSI 54.7 below 70"
   },
   "XOM": {
    "date": "2026-11-10",
@@ -4157,7 +4192,7 @@
   },
   "SBUX": {
    "date": "2026-12-10",
-   "reason": "RSI 41.7 above 30"
+   "reason": "RSI 42.3 above 30"
   },
   "AVGO": {
    "date": "2026-11-25",
@@ -4205,7 +4240,7 @@
   },
   "META": {
    "date": "2026-12-10",
-   "reason": "RSI 52.9 below 70"
+   "reason": "RSI 52.6 below 70"
   },
   "BA": {
    "date": "2026-11-20",
@@ -4220,7 +4255,7 @@
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-10T13:52-05:00",
+ "lastPoll": "2026-12-10T14:07-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -9900,9 +9935,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 5.65,
+    "lastMark": 5.98,
     "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "13:52",
+    "lastMarkTime": "14:07",
     "markSource": "chain",
     "marks": [
      {
@@ -9998,10 +10033,10 @@
      },
      {
       "date": "2026-12-10",
-      "mark": 5.65,
+      "mark": 5.98,
       "source": "chain",
-      "price": 635.78,
-      "time": "13:52"
+      "price": 634.95,
+      "time": "14:07"
      }
     ]
    },
@@ -10301,9 +10336,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 3.58,
+    "lastMark": 3.77,
     "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "13:52",
+    "lastMarkTime": "14:07",
     "markSource": "chain",
     "marks": [
      {
@@ -10336,10 +10371,10 @@
      },
      {
       "date": "2026-12-10",
-      "mark": 3.58,
+      "mark": 3.77,
       "source": "chain",
-      "price": 443.99,
-      "time": "13:52"
+      "price": 442.95,
+      "time": "14:07"
      }
     ]
    },
@@ -10400,9 +10435,9 @@
     },
     "createdAt": "2026-12-09T17:37:07",
     "openedAt": "12:37",
-    "lastMark": 2.24,
+    "lastMark": 2.17,
     "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "13:52",
+    "lastMarkTime": "14:07",
     "markSource": "chain",
     "marks": [
      {
@@ -10414,10 +10449,10 @@
      },
      {
       "date": "2026-12-10",
-      "mark": 2.24,
+      "mark": 2.17,
       "source": "chain",
-      "price": 60.94,
-      "time": "13:52"
+      "price": 60.89,
+      "time": "14:07"
      }
     ]
    }
@@ -15916,6 +15951,41 @@
     "action": "skip",
     "reason": "RSI 52.9 below 70",
     "time": "13:52"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "ISRG",
+    "action": "skip",
+    "reason": "RSI 36.5 above 30",
+    "time": "14:07"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "FDX",
+    "action": "skip",
+    "reason": "RSI 39.3 above 30",
+    "time": "14:07"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "SBUX",
+    "action": "skip",
+    "reason": "RSI 42.3 above 30",
+    "time": "14:07"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "ABNB",
+    "action": "skip",
+    "reason": "RSI 54.7 below 70",
+    "time": "14:07"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "META",
+    "action": "skip",
+    "reason": "RSI 52.6 below 70",
+    "time": "14:07"
    }
   ],
   "lastSkip": {
@@ -15929,7 +15999,7 @@
    },
    "ABNB": {
     "date": "2026-12-10",
-    "reason": "RSI 55.1 below 70"
+    "reason": "RSI 54.7 below 70"
    },
    "XLE": {
     "date": "2026-11-10",
@@ -16049,7 +16119,7 @@
    },
    "ISRG": {
     "date": "2026-12-10",
-    "reason": "RSI 36.4 above 30"
+    "reason": "RSI 36.5 above 30"
    },
    "MS": {
     "date": "2026-11-25",
@@ -16065,7 +16135,7 @@
    },
    "META": {
     "date": "2026-12-10",
-    "reason": "RSI 52.9 below 70"
+    "reason": "RSI 52.6 below 70"
    },
    "QQQ": {
     "date": "2026-11-25",
@@ -16109,7 +16179,7 @@
    },
    "FDX": {
     "date": "2026-12-10",
-    "reason": "RSI 39.5 above 30"
+    "reason": "RSI 39.3 above 30"
    },
    "HD": {
     "date": "2026-11-25",
@@ -16129,7 +16199,7 @@
    },
    "SBUX": {
     "date": "2026-12-10",
-    "reason": "RSI 41.7 above 30"
+    "reason": "RSI 42.3 above 30"
    }
   }
  }

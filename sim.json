@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-10T18:07:07",
+ "generatedAt": "2026-12-10T18:22:00",
  "asof": "2026-12-10",
- "lastPoll": "2026-12-10T13:07-05:00",
+ "lastPoll": "2026-12-10T13:22-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,27 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-03",
-   "ticker": "ADBE",
-   "action": "skip",
-   "reason": "RSI 36.2 above 30",
-   "time": "12:22"
-  },
-  {
-   "date": "2026-12-03",
-   "ticker": "CRM",
-   "action": "skip",
-   "reason": "no strike pair passed (2027-01-15): 175/180: long leg open interest 313 < 1000; 170/175: long leg open interest 547 < 1000; 180/185: long leg bid/ask 0.95 wider than 0.90",
-   "time": "12:37"
-  },
-  {
-   "date": "2026-12-03",
-   "ticker": "ADBE",
-   "action": "skip",
-   "reason": "RSI 36.1 above 30",
-   "time": "12:37"
   },
   {
    "date": "2026-12-03",
@@ -2670,6 +2649,27 @@
    "action": "skip",
    "reason": "RSI 52.9 below 70",
    "time": "13:07"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "PYPL",
+   "action": "skip",
+   "reason": "RSI 37.9 above 30",
+   "time": "13:22"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "FDX",
+   "action": "skip",
+   "reason": "RSI 39.0 above 30",
+   "time": "13:22"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "META",
+   "action": "skip",
+   "reason": "RSI 52.8 below 70",
+   "time": "13:22"
   }
  ],
  "shadow": {
@@ -5856,9 +5856,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 6.12,
+    "lastMark": 5.78,
     "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "13:07",
+    "lastMarkTime": "13:22",
     "markSource": "chain",
     "marks": [
      {
@@ -5954,10 +5954,10 @@
      },
      {
       "date": "2026-12-10",
-      "mark": 6.12,
+      "mark": 5.78,
       "source": "chain",
-      "price": 636.72,
-      "time": "13:07"
+      "price": 636.48,
+      "time": "13:22"
      }
     ]
    },
@@ -6257,9 +6257,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 3.89,
+    "lastMark": 3.73,
     "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "13:07",
+    "lastMarkTime": "13:22",
     "markSource": "chain",
     "marks": [
      {
@@ -6292,10 +6292,10 @@
      },
      {
       "date": "2026-12-10",
-      "mark": 3.89,
+      "mark": 3.73,
       "source": "chain",
-      "price": 445.03,
-      "time": "13:07"
+      "price": 445.11,
+      "time": "13:22"
      }
     ]
    },
@@ -6356,9 +6356,9 @@
     },
     "createdAt": "2026-12-09T17:37:07",
     "openedAt": "12:37",
-    "lastMark": 2.27,
+    "lastMark": 2.17,
     "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "13:07",
+    "lastMarkTime": "13:22",
     "markSource": "chain",
     "marks": [
      {
@@ -6370,10 +6370,10 @@
      },
      {
       "date": "2026-12-10",
-      "mark": 2.27,
+      "mark": 2.17,
       "source": "chain",
-      "price": 61.06,
-      "time": "13:07"
+      "price": 61.03,
+      "time": "13:22"
      }
     ]
    }
@@ -6529,27 +6529,6 @@
      "target": 9.2,
      "cost": 460.0
     }
-   },
-   {
-    "date": "2026-12-04",
-    "ticker": "TGT",
-    "action": "skip",
-    "reason": "RSI 66.5 below 70",
-    "time": "16:07"
-   },
-   {
-    "date": "2026-12-04",
-    "ticker": "ORCL",
-    "action": "skip",
-    "reason": "RSI 35.2 above 30",
-    "time": "16:07"
-   },
-   {
-    "date": "2026-12-04",
-    "ticker": "NUE",
-    "action": "skip",
-    "reason": "RSI 62.0 below 70",
-    "time": "16:07"
    },
    {
     "date": "2026-12-04",
@@ -7392,6 +7371,27 @@
     "action": "skip",
     "reason": "RSI 52.9 below 70",
     "time": "13:07"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "PYPL",
+    "action": "skip",
+    "reason": "RSI 37.9 above 30",
+    "time": "13:22"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "FDX",
+    "action": "skip",
+    "reason": "RSI 39.0 above 30",
+    "time": "13:22"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "META",
+    "action": "skip",
+    "reason": "RSI 52.8 below 70",
+    "time": "13:22"
    }
   ]
  }

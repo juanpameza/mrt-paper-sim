@@ -7014,10 +7014,24 @@
    "action": "skip",
    "reason": "RSI 33.0 above 30",
    "time": "16:07"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "ADBE",
+   "action": "skip",
+   "reason": "RSI 30.9 above 30",
+   "time": "09:36"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "UBER",
+   "action": "skip",
+   "reason": "RSI 34.3 above 30",
+   "time": "09:36"
   }
  ],
- "lastBar": "2026-12-09",
- "lastRun": "2026-12-09T21:37:17",
+ "lastBar": "2026-12-10",
+ "lastRun": "2026-12-10T14:36:33",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -7208,8 +7222,8 @@
    "reason": "RSI 54.4 below 70"
   },
   "ADBE": {
-   "date": "2026-12-09",
-   "reason": "RSI 33.0 above 30"
+   "date": "2026-12-10",
+   "reason": "RSI 30.9 above 30"
   },
   "BABA": {
    "date": "2026-11-20",
@@ -7236,15 +7250,15 @@
    "reason": "no strike pair passed (2026-12-18): 155/160: long leg open interest 359 < 1000; 150/155: long leg open interest 721 < 1000; 160/165: long leg bid/ask 0.75 wider than 0.51"
   },
   "UBER": {
-   "date": "2026-12-09",
-   "reason": "RSI 31.3 above 30"
+   "date": "2026-12-10",
+   "reason": "RSI 34.3 above 30"
   },
   "SCHW": {
    "date": "2026-12-09",
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-09T16:37-05:00",
+ "lastPoll": "2026-12-10T09:36-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -12924,9 +12938,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 7.56,
-    "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "16:37",
+    "lastMark": 6.7,
+    "lastMarkDate": "2026-12-10",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -13019,6 +13033,13 @@
       "source": "chain",
       "price": 653.69,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-10",
+      "mark": 6.7,
+      "source": "chain",
+      "price": 653.3,
+      "time": "09:36"
      }
     ]
    },
@@ -13318,9 +13339,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 4.9,
-    "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "16:37",
+    "lastMark": 4.63,
+    "lastMarkDate": "2026-12-10",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -13350,6 +13371,13 @@
       "source": "chain",
       "price": 457.89,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-10",
+      "mark": 4.63,
+      "source": "chain",
+      "price": 460.72,
+      "time": "09:36"
      }
     ]
    },
@@ -13410,9 +13438,9 @@
     },
     "createdAt": "2026-12-09T17:37:07",
     "openedAt": "12:37",
-    "lastMark": 2.27,
-    "lastMarkDate": "2026-12-09",
-    "lastMarkTime": "16:37",
+    "lastMark": 2.37,
+    "lastMarkDate": "2026-12-10",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -13421,6 +13449,13 @@
       "source": "chain",
       "price": 61.57,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-10",
+      "mark": 2.37,
+      "source": "chain",
+      "price": 62.12,
+      "time": "09:36"
      }
     ]
    }
@@ -18499,6 +18534,20 @@
     "action": "skip",
     "reason": "RSI 33.0 above 30",
     "time": "16:07"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "ADBE",
+    "action": "skip",
+    "reason": "RSI 30.9 above 30",
+    "time": "09:36"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "UBER",
+    "action": "skip",
+    "reason": "RSI 34.3 above 30",
+    "time": "09:36"
    }
   ],
   "lastSkip": {
@@ -18571,8 +18620,8 @@
     "reason": "no strike pair passed (2027-01-15): 180/175: long leg open interest 285 < 1000; 175/170: long leg open interest 313 < 1000; 185/180: long leg open interest 5 < 1000"
    },
    "ADBE": {
-    "date": "2026-12-09",
-    "reason": "RSI 33.0 above 30"
+    "date": "2026-12-10",
+    "reason": "RSI 30.9 above 30"
    },
    "BABA": {
     "date": "2026-11-20",
@@ -18675,8 +18724,8 @@
     "reason": "RSI 35.1 above 30"
    },
    "UBER": {
-    "date": "2026-12-09",
-    "reason": "RSI 31.3 above 30"
+    "date": "2026-12-10",
+    "reason": "RSI 34.3 above 30"
    },
    "WMT": {
     "date": "2026-11-30",

@@ -4221,10 +4221,38 @@
    "action": "skip",
    "reason": "RSI 54.9 below 70",
    "time": "15:37"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "ADBE",
+   "action": "skip",
+   "reason": "RSI 30.4 above 30",
+   "time": "15:52"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "ISRG",
+   "action": "skip",
+   "reason": "RSI 36.4 above 30",
+   "time": "15:52"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "PYPL",
+   "action": "skip",
+   "reason": "RSI 38.3 above 30",
+   "time": "15:52"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "FDX",
+   "action": "skip",
+   "reason": "RSI 38.8 above 30",
+   "time": "15:52"
   }
  ],
  "lastBar": "2026-12-10",
- "lastRun": "2026-12-10T20:37:05",
+ "lastRun": "2026-12-10T20:52:03",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -4248,7 +4276,7 @@
   },
   "FDX": {
    "date": "2026-12-10",
-   "reason": "RSI 39.3 above 30"
+   "reason": "RSI 38.8 above 30"
   },
   "XLF": {
    "date": "2026-11-20",
@@ -4256,7 +4284,7 @@
   },
   "PYPL": {
    "date": "2026-12-10",
-   "reason": "RSI 38.5 above 30"
+   "reason": "RSI 38.3 above 30"
   },
   "TSLA": {
    "date": "2026-12-02",
@@ -4324,7 +4352,7 @@
   },
   "ISRG": {
    "date": "2026-12-10",
-   "reason": "RSI 36.5 above 30"
+   "reason": "RSI 36.4 above 30"
   },
   "NKE": {
    "date": "2026-11-23",
@@ -4416,7 +4444,7 @@
   },
   "ADBE": {
    "date": "2026-12-10",
-   "reason": "earnings date unknown"
+   "reason": "RSI 30.4 above 30"
   },
   "BABA": {
    "date": "2026-11-20",
@@ -4451,7 +4479,7 @@
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-10T15:37-05:00",
+ "lastPoll": "2026-12-10T15:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -10131,9 +10159,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 5.56,
+    "lastMark": 5.67,
     "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
@@ -10229,10 +10257,10 @@
      },
      {
       "date": "2026-12-10",
-      "mark": 5.56,
+      "mark": 5.67,
       "source": "chain",
-      "price": 635.57,
-      "time": "15:37"
+      "price": 634.51,
+      "time": "15:52"
      }
     ]
    },
@@ -10532,9 +10560,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 3.75,
+    "lastMark": 3.49,
     "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
@@ -10567,10 +10595,10 @@
      },
      {
       "date": "2026-12-10",
-      "mark": 3.75,
+      "mark": 3.49,
       "source": "chain",
-      "price": 441.97,
-      "time": "15:37"
+      "price": 442.15,
+      "time": "15:52"
      }
     ]
    },
@@ -10631,9 +10659,9 @@
     },
     "createdAt": "2026-12-09T17:37:07",
     "openedAt": "12:37",
-    "lastMark": 2.11,
+    "lastMark": 2.07,
     "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "15:37",
+    "lastMarkTime": "15:52",
     "markSource": "chain",
     "marks": [
      {
@@ -10645,10 +10673,10 @@
      },
      {
       "date": "2026-12-10",
-      "mark": 2.11,
+      "mark": 2.07,
       "source": "chain",
-      "price": 60.67,
-      "time": "15:37"
+      "price": 60.57,
+      "time": "15:52"
      }
     ]
    }
@@ -16378,6 +16406,34 @@
     "action": "skip",
     "reason": "RSI 54.9 below 70",
     "time": "15:37"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "ADBE",
+    "action": "skip",
+    "reason": "RSI 30.4 above 30",
+    "time": "15:52"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "ISRG",
+    "action": "skip",
+    "reason": "RSI 36.4 above 30",
+    "time": "15:52"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "PYPL",
+    "action": "skip",
+    "reason": "RSI 38.3 above 30",
+    "time": "15:52"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "FDX",
+    "action": "skip",
+    "reason": "RSI 38.8 above 30",
+    "time": "15:52"
    }
   ],
   "lastSkip": {
@@ -16403,7 +16459,7 @@
    },
    "PYPL": {
     "date": "2026-12-10",
-    "reason": "RSI 38.5 above 30"
+    "reason": "RSI 38.3 above 30"
    },
    "MU": {
     "date": "2026-11-25",
@@ -16451,7 +16507,7 @@
    },
    "ADBE": {
     "date": "2026-12-10",
-    "reason": "earnings date unknown"
+    "reason": "RSI 30.4 above 30"
    },
    "BABA": {
     "date": "2026-11-20",
@@ -16511,7 +16567,7 @@
    },
    "ISRG": {
     "date": "2026-12-10",
-    "reason": "RSI 36.5 above 30"
+    "reason": "RSI 36.4 above 30"
    },
    "MS": {
     "date": "2026-11-25",
@@ -16571,7 +16627,7 @@
    },
    "FDX": {
     "date": "2026-12-10",
-    "reason": "RSI 39.3 above 30"
+    "reason": "RSI 38.8 above 30"
    },
    "HD": {
     "date": "2026-11-25",

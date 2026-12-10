@@ -7028,10 +7028,17 @@
    "action": "skip",
    "reason": "RSI 34.3 above 30",
    "time": "09:36"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "ADBE",
+   "action": "skip",
+   "reason": "RSI 31.1 above 30",
+   "time": "09:52"
   }
  ],
  "lastBar": "2026-12-10",
- "lastRun": "2026-12-10T14:36:33",
+ "lastRun": "2026-12-10T14:52:08",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -7223,7 +7230,7 @@
   },
   "ADBE": {
    "date": "2026-12-10",
-   "reason": "RSI 30.9 above 30"
+   "reason": "RSI 31.1 above 30"
   },
   "BABA": {
    "date": "2026-11-20",
@@ -7258,7 +7265,7 @@
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-10T09:36-05:00",
+ "lastPoll": "2026-12-10T09:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -12938,9 +12945,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 6.7,
+    "lastMark": 8.79,
     "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:52",
     "markSource": "chain",
     "marks": [
      {
@@ -13036,10 +13043,10 @@
      },
      {
       "date": "2026-12-10",
-      "mark": 6.7,
+      "mark": 8.79,
       "source": "chain",
-      "price": 653.3,
-      "time": "09:36"
+      "price": 656.28,
+      "time": "09:52"
      }
     ]
    },
@@ -13339,9 +13346,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 4.63,
+    "lastMark": 5.3,
     "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:52",
     "markSource": "chain",
     "marks": [
      {
@@ -13374,10 +13381,10 @@
      },
      {
       "date": "2026-12-10",
-      "mark": 4.63,
+      "mark": 5.3,
       "source": "chain",
-      "price": 460.72,
-      "time": "09:36"
+      "price": 459.81,
+      "time": "09:52"
      }
     ]
    },
@@ -13438,9 +13445,9 @@
     },
     "createdAt": "2026-12-09T17:37:07",
     "openedAt": "12:37",
-    "lastMark": 2.37,
+    "lastMark": 2.33,
     "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:52",
     "markSource": "chain",
     "marks": [
      {
@@ -13452,10 +13459,10 @@
      },
      {
       "date": "2026-12-10",
-      "mark": 2.37,
+      "mark": 2.33,
       "source": "chain",
-      "price": 62.12,
-      "time": "09:36"
+      "price": 61.8,
+      "time": "09:52"
      }
     ]
    }
@@ -18548,6 +18555,13 @@
     "action": "skip",
     "reason": "RSI 34.3 above 30",
     "time": "09:36"
+   },
+   {
+    "date": "2026-12-10",
+    "ticker": "ADBE",
+    "action": "skip",
+    "reason": "RSI 31.1 above 30",
+    "time": "09:52"
    }
   ],
   "lastSkip": {
@@ -18621,7 +18635,7 @@
    },
    "ADBE": {
     "date": "2026-12-10",
-    "reason": "RSI 30.9 above 30"
+    "reason": "RSI 31.1 above 30"
    },
    "BABA": {
     "date": "2026-11-20",

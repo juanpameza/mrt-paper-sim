@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-10T21:37:05",
- "asof": "2026-12-10",
- "lastPoll": "2026-12-10T16:37-05:00",
+ "generatedAt": "2026-12-11T14:37:06",
+ "asof": "2026-12-11",
+ "lastPoll": "2026-12-11T09:37-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,62 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-04",
-   "ticker": "PG",
-   "action": "skip",
-   "reason": "RSI 69.6 below 70",
-   "time": "12:37"
-  },
-  {
-   "date": "2026-12-04",
-   "ticker": "TGT",
-   "action": "skip",
-   "reason": "RSI 67.4 below 70",
-   "time": "12:37"
-  },
-  {
-   "date": "2026-12-04",
-   "ticker": "SBUX",
-   "action": "skip",
-   "reason": "RSI 60.7 below 70",
-   "time": "12:37"
-  },
-  {
-   "date": "2026-12-04",
-   "ticker": "NUE",
-   "action": "skip",
-   "reason": "RSI 60.0 below 70",
-   "time": "12:37"
-  },
-  {
-   "date": "2026-12-04",
-   "ticker": "MSFT",
-   "action": "skip",
-   "reason": "position limit 174 < spread cost 500",
-   "time": "12:52"
-  },
-  {
-   "date": "2026-12-04",
-   "ticker": "PG",
-   "action": "skip",
-   "reason": "no strike pair passed (2027-01-15): 180/175: long leg open interest 223 < 1000; 175/170: long leg open interest 272 < 1000; 185/180: long leg open interest 5 < 1000",
-   "time": "12:52"
-  },
-  {
-   "date": "2026-12-04",
-   "ticker": "TGT",
-   "action": "skip",
-   "reason": "RSI 67.3 below 70",
-   "time": "12:52"
-  },
-  {
-   "date": "2026-12-04",
-   "ticker": "NUE",
-   "action": "skip",
-   "reason": "RSI 60.5 below 70",
-   "time": "12:52"
   },
   {
    "date": "2026-12-04",
@@ -2670,6 +2614,62 @@
    "action": "skip",
    "reason": "position limit 174 < spread cost 208",
    "time": "16:22"
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "ADBE",
+   "action": "skip",
+   "reason": "earnings date unknown",
+   "time": "09:37"
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "UBER",
+   "action": "skip",
+   "reason": "RSI 30.9 above 30",
+   "time": "09:37"
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "CVX",
+   "action": "skip",
+   "reason": "RSI 31.2 above 30",
+   "time": "09:37"
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "XOM",
+   "action": "skip",
+   "reason": "RSI 31.4 above 30",
+   "time": "09:37"
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "COP",
+   "action": "skip",
+   "reason": "RSI 33.2 above 30",
+   "time": "09:37"
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "XLE",
+   "action": "skip",
+   "reason": "RSI 33.3 above 30",
+   "time": "09:37"
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "FDX",
+   "action": "skip",
+   "reason": "RSI 38.5 above 30",
+   "time": "09:37"
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "AAPL",
+   "action": "skip",
+   "reason": "RSI 43.1 above 30",
+   "time": "09:37"
   }
  ],
  "shadow": {
@@ -5856,9 +5856,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 5.27,
-    "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "16:37",
+    "lastMark": 5.5,
+    "lastMarkDate": "2026-12-11",
+    "lastMarkTime": "09:37",
     "markSource": "chain",
     "marks": [
      {
@@ -5958,6 +5958,13 @@
       "source": "chain",
       "price": 632.6,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-11",
+      "mark": 5.5,
+      "source": "chain",
+      "price": 633.75,
+      "time": "09:37"
      }
     ]
    },
@@ -6257,9 +6264,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 3.45,
-    "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "16:37",
+    "lastMark": 2.7,
+    "lastMarkDate": "2026-12-11",
+    "lastMarkTime": "09:37",
     "markSource": "chain",
     "marks": [
      {
@@ -6296,6 +6303,13 @@
       "source": "chain",
       "price": 441.6,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-11",
+      "mark": 2.7,
+      "source": "chain",
+      "price": 440.2,
+      "time": "09:37"
      }
     ]
    },
@@ -6356,9 +6370,9 @@
     },
     "createdAt": "2026-12-09T17:37:07",
     "openedAt": "12:37",
-    "lastMark": 2.03,
-    "lastMarkDate": "2026-12-10",
-    "lastMarkTime": "16:37",
+    "lastMark": 2.08,
+    "lastMarkDate": "2026-12-11",
+    "lastMarkTime": "09:37",
     "markSource": "chain",
     "marks": [
      {
@@ -6374,6 +6388,13 @@
       "source": "chain",
       "price": 60.55,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-11",
+      "mark": 2.08,
+      "source": "chain",
+      "price": 60.9,
+      "time": "09:37"
      }
     ]
    }
@@ -6552,62 +6573,6 @@
      "target": 4.48,
      "cost": 224.0
     }
-   },
-   {
-    "date": "2026-12-09",
-    "ticker": "UBER",
-    "action": "skip",
-    "reason": "RSI 31.3 above 30",
-    "time": "13:22"
-   },
-   {
-    "date": "2026-12-09",
-    "ticker": "UBER",
-    "action": "skip",
-    "reason": "RSI 31.7 above 30",
-    "time": "13:37"
-   },
-   {
-    "date": "2026-12-09",
-    "ticker": "UBER",
-    "action": "skip",
-    "reason": "RSI 31.9 above 30",
-    "time": "13:52"
-   },
-   {
-    "date": "2026-12-09",
-    "ticker": "UBER",
-    "action": "skip",
-    "reason": "RSI 30.5 above 30",
-    "time": "14:07"
-   },
-   {
-    "date": "2026-12-09",
-    "ticker": "UBER",
-    "action": "skip",
-    "reason": "RSI 30.2 above 30",
-    "time": "14:22"
-   },
-   {
-    "date": "2026-12-09",
-    "ticker": "UBER",
-    "action": "skip",
-    "reason": "RSI 30.5 above 30",
-    "time": "14:37"
-   },
-   {
-    "date": "2026-12-09",
-    "ticker": "ADBE",
-    "action": "skip",
-    "reason": "RSI 33.3 above 30",
-    "time": "14:37"
-   },
-   {
-    "date": "2026-12-09",
-    "ticker": "UBER",
-    "action": "skip",
-    "reason": "RSI 30.7 above 30",
-    "time": "15:07"
    },
    {
     "date": "2026-12-09",
@@ -7392,6 +7357,62 @@
     "action": "skip",
     "reason": "RSI 55.0 below 70",
     "time": "16:07"
+   },
+   {
+    "date": "2026-12-11",
+    "ticker": "ADBE",
+    "action": "skip",
+    "reason": "earnings date unknown",
+    "time": "09:37"
+   },
+   {
+    "date": "2026-12-11",
+    "ticker": "UBER",
+    "action": "skip",
+    "reason": "RSI 30.9 above 30",
+    "time": "09:37"
+   },
+   {
+    "date": "2026-12-11",
+    "ticker": "CVX",
+    "action": "skip",
+    "reason": "RSI 31.2 above 30",
+    "time": "09:37"
+   },
+   {
+    "date": "2026-12-11",
+    "ticker": "XOM",
+    "action": "skip",
+    "reason": "RSI 31.4 above 30",
+    "time": "09:37"
+   },
+   {
+    "date": "2026-12-11",
+    "ticker": "COP",
+    "action": "skip",
+    "reason": "RSI 33.2 above 30",
+    "time": "09:37"
+   },
+   {
+    "date": "2026-12-11",
+    "ticker": "XLE",
+    "action": "skip",
+    "reason": "RSI 33.3 above 30",
+    "time": "09:37"
+   },
+   {
+    "date": "2026-12-11",
+    "ticker": "FDX",
+    "action": "skip",
+    "reason": "RSI 38.5 above 30",
+    "time": "09:37"
+   },
+   {
+    "date": "2026-12-11",
+    "ticker": "AAPL",
+    "action": "skip",
+    "reason": "RSI 43.1 above 30",
+    "time": "09:37"
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-11T21:22:10",
+ "generatedAt": "2026-12-11T21:37:02",
  "asof": "2026-12-11",
- "lastPoll": "2026-12-11T16:22-05:00",
+ "lastPoll": "2026-12-11T16:37-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -3218,7 +3218,20 @@
       "quotes": "live"
      },
      "createdAt": "2026-12-11T21:22:09",
-     "openedAt": "16:22"
+     "openedAt": "16:22",
+     "lastMark": 1.96,
+     "lastMarkDate": "2026-12-11",
+     "lastMarkTime": "16:37",
+     "markSource": "chain",
+     "marks": [
+      {
+       "date": "2026-12-11",
+       "mark": 1.96,
+       "source": "chain",
+       "price": 60.37,
+       "time": "16:37"
+      }
+     ]
     }
    },
    "log": [
@@ -5926,9 +5939,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 6.24,
+    "lastMark": 6.4,
     "lastMarkDate": "2026-12-11",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -6031,10 +6044,10 @@
      },
      {
       "date": "2026-12-11",
-      "mark": 6.24,
+      "mark": 6.4,
       "source": "chain",
       "price": 640.57,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },
@@ -6334,9 +6347,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 3.28,
+    "lastMark": 3.14,
     "lastMarkDate": "2026-12-11",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -6376,10 +6389,10 @@
      },
      {
       "date": "2026-12-11",
-      "mark": 3.28,
+      "mark": 3.14,
       "source": "chain",
       "price": 439.91,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },
@@ -6442,7 +6455,7 @@
     "openedAt": "12:37",
     "lastMark": 1.96,
     "lastMarkDate": "2026-12-11",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -6464,7 +6477,7 @@
       "mark": 1.96,
       "source": "chain",
       "price": 60.37,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    }

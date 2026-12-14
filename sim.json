@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-14T21:07:16",
+ "generatedAt": "2026-12-14T21:22:09",
  "asof": "2026-12-14",
- "lastPoll": "2026-12-14T16:07-05:00",
+ "lastPoll": "2026-12-14T16:22-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,34 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-14",
-   "ticker": "AVGO",
-   "action": "skip",
-   "reason": "RSI 60.7 below 70",
-   "time": "11:07"
-  },
-  {
-   "date": "2026-12-14",
-   "ticker": "AAPL",
-   "action": "skip",
-   "reason": "RSI 39.4 above 30",
-   "time": "11:07"
-  },
-  {
-   "date": "2026-12-14",
-   "ticker": "META",
-   "action": "skip",
-   "reason": "RSI 59.5 below 70",
-   "time": "11:07"
-  },
-  {
-   "date": "2026-12-14",
-   "ticker": "WMT",
-   "action": "skip",
-   "reason": "RSI 40.9 above 30",
-   "time": "11:07"
   },
   {
    "date": "2026-12-14",
@@ -2670,6 +2642,34 @@
    "action": "skip",
    "reason": "RSI 50.1 below 70",
    "time": "16:07"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "CVX",
+   "action": "skip",
+   "reason": "no strike pair passed (2027-01-15): 195/200: debit 2.66 over 50% of width; 190/195: debit 3.32 over 50% of width; 200/205: no 5-wide pair",
+   "time": "16:22"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "MSFT",
+   "action": "skip",
+   "reason": "position limit 174 < spread cost 475",
+   "time": "16:22"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "XOM",
+   "action": "skip",
+   "reason": "no strike pair passed (2027-01-15): 150/155: debit 2.55 over 50% of width; 145/150: long leg bid/ask 1.55 wider than 0.93; 155/160: debit 1.68 under 35% of width",
+   "time": "16:22"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "BA",
+   "action": "skip",
+   "reason": "no strike pair passed (2027-01-15): 150/155: short leg open interest 670 < 1000; 145/150: long leg open interest 710 < 1000; 155/160: long leg open interest 670 < 1000",
+   "time": "16:22"
   }
  ],
  "shadow": {
@@ -3219,9 +3219,9 @@
      },
      "createdAt": "2026-12-11T21:22:09",
      "openedAt": "16:22",
-     "lastMark": 1.98,
+     "lastMark": 1.91,
      "lastMarkDate": "2026-12-14",
-     "lastMarkTime": "16:07",
+     "lastMarkTime": "16:22",
      "markSource": "chain",
      "marks": [
       {
@@ -3233,10 +3233,10 @@
       },
       {
        "date": "2026-12-14",
-       "mark": 1.98,
+       "mark": 1.91,
        "source": "chain",
-       "price": 60.24,
-       "time": "16:07"
+       "price": 60.23,
+       "time": "16:22"
       }
      ]
     }
@@ -3333,34 +3333,6 @@
       "exit": 0.84,
       "pnl": -98.6
      }
-    },
-    {
-     "date": "2026-11-25",
-     "ticker": "GS",
-     "action": "skip",
-     "reason": "RSI 34.7 above 30",
-     "time": "16:22"
-    },
-    {
-     "date": "2026-11-25",
-     "ticker": "MS",
-     "action": "skip",
-     "reason": "RSI 35.2 above 30",
-     "time": "16:22"
-    },
-    {
-     "date": "2026-11-25",
-     "ticker": "JPM",
-     "action": "skip",
-     "reason": "RSI 37.0 above 30",
-     "time": "16:22"
-    },
-    {
-     "date": "2026-11-25",
-     "ticker": "TGT",
-     "action": "skip",
-     "reason": "RSI 62.7 below 70",
-     "time": "16:22"
     },
     {
      "date": "2026-11-25",
@@ -3905,6 +3877,34 @@
      "action": "skip",
      "reason": "RSI 50.1 below 70",
      "time": "16:07"
+    },
+    {
+     "date": "2026-12-14",
+     "ticker": "CVX",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 195/200: debit 2.66 over 50% of width; 190/195: debit 3.32 over 50% of width; 200/205: no 5-wide pair",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-12-14",
+     "ticker": "MSFT",
+     "action": "skip",
+     "reason": "deployment cap: 407 left, spread costs 475",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-12-14",
+     "ticker": "XOM",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 150/155: debit 2.55 over 50% of width; 145/150: long leg bid/ask 1.55 wider than 0.93; 155/160: debit 1.68 under 35% of width",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-12-14",
+     "ticker": "BA",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 150/155: short leg open interest 670 < 1000; 145/150: long leg open interest 710 < 1000; 155/160: long leg open interest 670 < 1000",
+     "time": "16:22"
     }
    ]
   },
@@ -4818,13 +4818,6 @@
     },
     {
      "date": "2026-11-23",
-     "ticker": "QQQ",
-     "action": "skip",
-     "reason": "deployment cap: 419 left, spread costs 500",
-     "time": "16:07"
-    },
-    {
-     "date": "2026-11-23",
      "ticker": "NVDA",
      "action": "skip",
      "reason": "ADX 49.3 above 40: trend too strong to fade",
@@ -5432,6 +5425,13 @@
      "action": "skip",
      "reason": "no strike pair passed (2027-01-15): 175/170: long leg open interest 379 < 1000; 170/165: long leg bid/ask 0.33 wider than 0.22; 180/175: long leg open interest 314 < 1000",
      "time": "16:07"
+    },
+    {
+     "date": "2026-12-14",
+     "ticker": "PG",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 175/170: long leg open interest 379 < 1000; 170/165: long leg bid/ask 0.55 wider than 0.22; 180/175: long leg open interest 314 < 1000",
+     "time": "16:22"
     }
    ]
   }
@@ -5946,9 +5946,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 5.58,
+    "lastMark": 5.25,
     "lastMarkDate": "2026-12-14",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -6058,10 +6058,10 @@
      },
      {
       "date": "2026-12-14",
-      "mark": 5.58,
+      "mark": 5.25,
       "source": "chain",
       "price": 631.8,
-      "time": "16:07"
+      "time": "16:22"
      }
     ]
    },
@@ -6484,9 +6484,9 @@
     },
     "createdAt": "2026-12-09T17:37:07",
     "openedAt": "12:37",
-    "lastMark": 1.98,
+    "lastMark": 1.91,
     "lastMarkDate": "2026-12-14",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -6512,10 +6512,10 @@
      },
      {
       "date": "2026-12-14",
-      "mark": 1.98,
+      "mark": 1.91,
       "source": "chain",
-      "price": 60.24,
-      "time": "16:07"
+      "price": 60.23,
+      "time": "16:22"
      }
     ]
    },
@@ -6657,17 +6657,17 @@
     },
     "createdAt": "2026-12-14T15:37:04",
     "openedAt": "10:37",
-    "lastMark": 1.65,
+    "lastMark": 1.63,
     "lastMarkDate": "2026-12-14",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
       "date": "2026-12-14",
-      "mark": 1.65,
+      "mark": 1.63,
       "source": "chain",
-      "price": 151.21,
-      "time": "16:07"
+      "price": 151.23,
+      "time": "16:22"
      }
     ]
    }
@@ -6881,13 +6881,6 @@
      "target": 3.76,
      "cost": 188.0
     }
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "FDX",
-    "action": "skip",
-    "reason": "RSI 35.7 above 30",
-    "time": "13:37"
    },
    {
     "date": "2026-12-14",
@@ -7732,6 +7725,13 @@
     "action": "skip",
     "reason": "RSI 50.1 below 70",
     "time": "16:07"
+   },
+   {
+    "date": "2026-12-14",
+    "ticker": "CVX",
+    "action": "skip",
+    "reason": "no strike pair passed (2027-01-15): 195/200: debit 2.66 over 50% of width; 190/195: debit 3.32 over 50% of width; 200/205: no 5-wide pair",
+    "time": "16:22"
    }
   ]
  }

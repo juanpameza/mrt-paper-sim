@@ -6076,10 +6076,80 @@
    "action": "skip",
    "reason": "RSI 57.1 below 70",
    "time": "09:36"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "BA",
+   "action": "skip",
+   "reason": "RSI 30.5 above 30",
+   "time": "09:51"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "CVX",
+   "action": "skip",
+   "reason": "RSI 32.0 above 30",
+   "time": "09:51"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "XOM",
+   "action": "skip",
+   "reason": "RSI 32.0 above 30",
+   "time": "09:51"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "COP",
+   "action": "skip",
+   "reason": "RSI 34.3 above 30",
+   "time": "09:51"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "META",
+   "action": "skip",
+   "reason": "RSI 63.1 below 70",
+   "time": "09:51"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "AVGO",
+   "action": "skip",
+   "reason": "RSI 60.7 below 70",
+   "time": "09:51"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "AAPL",
+   "action": "skip",
+   "reason": "RSI 41.1 above 30",
+   "time": "09:51"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "UAL",
+   "action": "skip",
+   "reason": "squeeze: bands inside Keltner",
+   "time": "09:51"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "MU",
+   "action": "skip",
+   "reason": "RSI 55.3 below 70",
+   "time": "09:51"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "NFLX",
+   "action": "skip",
+   "reason": "RSI 47.3 below 70",
+   "time": "09:51"
   }
  ],
  "lastBar": "2026-12-14",
- "lastRun": "2026-12-14T14:36:35",
+ "lastRun": "2026-12-14T14:52:00",
  "lastSkip": {
   "WMT": {
    "date": "2026-11-30",
@@ -6159,7 +6229,7 @@
   },
   "AAPL": {
    "date": "2026-12-14",
-   "reason": "RSI 40.2 above 30"
+   "reason": "RSI 41.1 above 30"
   },
   "GE": {
    "date": "2026-12-11",
@@ -6167,7 +6237,7 @@
   },
   "UAL": {
    "date": "2026-12-14",
-   "reason": "RSI 57.1 below 70"
+   "reason": "squeeze: bands inside Keltner"
   },
   "DIS": {
    "date": "2026-12-02",
@@ -6214,8 +6284,8 @@
    "reason": "no strike pair passed (2027-01-15): 180/175: long leg open interest 285 < 1000; 175/170: long leg open interest 313 < 1000; 185/180: long leg open interest 5 < 1000"
   },
   "MU": {
-   "date": "2026-11-25",
-   "reason": "RSI 35.7 above 30"
+   "date": "2026-12-14",
+   "reason": "RSI 55.3 below 70"
   },
   "ABNB": {
    "date": "2026-12-10",
@@ -6223,7 +6293,7 @@
   },
   "XOM": {
    "date": "2026-12-14",
-   "reason": "RSI 32.4 above 30"
+   "reason": "RSI 32.0 above 30"
   },
   "MS": {
    "date": "2026-11-25",
@@ -6246,8 +6316,8 @@
    "reason": "RSI 39.1 above 30"
   },
   "AVGO": {
-   "date": "2026-11-25",
-   "reason": "RSI 40.7 above 30"
+   "date": "2026-12-14",
+   "reason": "RSI 60.7 below 70"
   },
   "MRK": {
    "date": "2026-11-20",
@@ -6263,11 +6333,11 @@
   },
   "CVX": {
    "date": "2026-12-14",
-   "reason": "RSI 32.7 above 30"
+   "reason": "RSI 32.0 above 30"
   },
   "COP": {
    "date": "2026-12-14",
-   "reason": "RSI 35.6 above 30"
+   "reason": "RSI 34.3 above 30"
   },
   "ADBE": {
    "date": "2026-12-11",
@@ -6286,16 +6356,16 @@
    "reason": "RSI 32.2 above 30"
   },
   "NFLX": {
-   "date": "2026-12-11",
-   "reason": "RSI 52.5 below 70"
+   "date": "2026-12-14",
+   "reason": "RSI 47.3 below 70"
   },
   "META": {
-   "date": "2026-12-11",
-   "reason": "RSI 62.5 below 70"
+   "date": "2026-12-14",
+   "reason": "RSI 63.1 below 70"
   },
   "BA": {
    "date": "2026-12-14",
-   "reason": "position limit 174 < spread cost 231"
+   "reason": "RSI 30.5 above 30"
   },
   "UBER": {
    "date": "2026-12-11",
@@ -6306,7 +6376,7 @@
    "reason": "squeeze: bands inside Keltner"
   }
  },
- "lastPoll": "2026-12-14T09:36-05:00",
+ "lastPoll": "2026-12-14T09:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -6854,9 +6924,9 @@
      },
      "createdAt": "2026-12-11T21:22:09",
      "openedAt": "16:22",
-     "lastMark": 2.0,
+     "lastMark": 2.23,
      "lastMarkDate": "2026-12-14",
-     "lastMarkTime": "09:36",
+     "lastMarkTime": "09:51",
      "markSource": "chain",
      "marks": [
       {
@@ -6868,10 +6938,10 @@
       },
       {
        "date": "2026-12-14",
-       "mark": 2.0,
+       "mark": 2.23,
        "source": "chain",
-       "price": 61.43,
-       "time": "09:36"
+       "price": 61.56,
+       "time": "09:51"
       }
      ]
     }
@@ -12265,9 +12335,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 6.55,
+    "lastMark": 6.98,
     "lastMarkDate": "2026-12-14",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:51",
     "markSource": "chain",
     "marks": [
      {
@@ -12377,10 +12447,10 @@
      },
      {
       "date": "2026-12-14",
-      "mark": 6.55,
+      "mark": 6.98,
       "source": "chain",
-      "price": 646.29,
-      "time": "09:36"
+      "price": 649.41,
+      "time": "09:51"
      }
     ]
    },
@@ -12680,9 +12750,9 @@
     },
     "createdAt": "2026-12-04T14:52:04",
     "openedAt": "09:52",
-    "lastMark": 3.35,
+    "lastMark": 3.8,
     "lastMarkDate": "2026-12-14",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:51",
     "markSource": "chain",
     "marks": [
      {
@@ -12729,10 +12799,10 @@
      },
      {
       "date": "2026-12-14",
-      "mark": 3.35,
+      "mark": 3.8,
       "source": "chain",
-      "price": 439.25,
-      "time": "09:36"
+      "price": 440.39,
+      "time": "09:51"
      }
     ]
    },
@@ -12793,9 +12863,9 @@
     },
     "createdAt": "2026-12-09T17:37:07",
     "openedAt": "12:37",
-    "lastMark": 2.0,
+    "lastMark": 2.23,
     "lastMarkDate": "2026-12-14",
-    "lastMarkTime": "09:36",
+    "lastMarkTime": "09:51",
     "markSource": "chain",
     "marks": [
      {
@@ -12821,10 +12891,10 @@
      },
      {
       "date": "2026-12-14",
-      "mark": 2.0,
+      "mark": 2.23,
       "source": "chain",
-      "price": 61.43,
-      "time": "09:36"
+      "price": 61.56,
+      "time": "09:51"
      }
     ]
    },
@@ -12884,7 +12954,20 @@
      "quotes": "last trade"
     },
     "createdAt": "2026-12-14T14:36:35",
-    "openedAt": "09:36"
+    "openedAt": "09:36",
+    "lastMark": 1.7,
+    "lastMarkDate": "2026-12-14",
+    "lastMarkTime": "09:51",
+    "markSource": "chain",
+    "marks": [
+     {
+      "date": "2026-12-14",
+      "mark": 1.7,
+      "source": "chain",
+      "price": 152.32,
+      "time": "09:51"
+     }
+    ]
    }
   },
   "log": [
@@ -16986,6 +17069,76 @@
     "action": "skip",
     "reason": "RSI 57.1 below 70",
     "time": "09:36"
+   },
+   {
+    "date": "2026-12-14",
+    "ticker": "BA",
+    "action": "skip",
+    "reason": "RSI 30.5 above 30",
+    "time": "09:51"
+   },
+   {
+    "date": "2026-12-14",
+    "ticker": "CVX",
+    "action": "skip",
+    "reason": "RSI 32.0 above 30",
+    "time": "09:51"
+   },
+   {
+    "date": "2026-12-14",
+    "ticker": "XOM",
+    "action": "skip",
+    "reason": "RSI 32.0 above 30",
+    "time": "09:51"
+   },
+   {
+    "date": "2026-12-14",
+    "ticker": "COP",
+    "action": "skip",
+    "reason": "RSI 34.3 above 30",
+    "time": "09:51"
+   },
+   {
+    "date": "2026-12-14",
+    "ticker": "META",
+    "action": "skip",
+    "reason": "RSI 63.1 below 70",
+    "time": "09:51"
+   },
+   {
+    "date": "2026-12-14",
+    "ticker": "AVGO",
+    "action": "skip",
+    "reason": "RSI 60.7 below 70",
+    "time": "09:51"
+   },
+   {
+    "date": "2026-12-14",
+    "ticker": "AAPL",
+    "action": "skip",
+    "reason": "RSI 41.1 above 30",
+    "time": "09:51"
+   },
+   {
+    "date": "2026-12-14",
+    "ticker": "UAL",
+    "action": "skip",
+    "reason": "squeeze: bands inside Keltner",
+    "time": "09:51"
+   },
+   {
+    "date": "2026-12-14",
+    "ticker": "MU",
+    "action": "skip",
+    "reason": "RSI 55.3 below 70",
+    "time": "09:51"
+   },
+   {
+    "date": "2026-12-14",
+    "ticker": "NFLX",
+    "action": "skip",
+    "reason": "RSI 47.3 below 70",
+    "time": "09:51"
    }
   ],
   "lastSkip": {
@@ -17007,15 +17160,15 @@
    },
    "UAL": {
     "date": "2026-12-14",
-    "reason": "RSI 57.1 below 70"
+    "reason": "squeeze: bands inside Keltner"
    },
    "PYPL": {
     "date": "2026-12-10",
     "reason": "RSI 38.4 above 30"
    },
    "MU": {
-    "date": "2026-11-25",
-    "reason": "RSI 35.7 above 30"
+    "date": "2026-12-14",
+    "reason": "RSI 55.3 below 70"
    },
    "NEM": {
     "date": "2026-11-20",
@@ -17023,7 +17176,7 @@
    },
    "XOM": {
     "date": "2026-12-14",
-    "reason": "RSI 32.4 above 30"
+    "reason": "RSI 32.0 above 30"
    },
    "AMZN": {
     "date": "2026-11-25",
@@ -17031,7 +17184,7 @@
    },
    "CVX": {
     "date": "2026-12-14",
-    "reason": "RSI 32.7 above 30"
+    "reason": "RSI 32.0 above 30"
    },
    "TGT": {
     "date": "2026-12-04",
@@ -17043,7 +17196,7 @@
    },
    "COP": {
     "date": "2026-12-14",
-    "reason": "RSI 35.6 above 30"
+    "reason": "RSI 34.3 above 30"
    },
    "CRM": {
     "date": "2026-12-03",
@@ -17051,7 +17204,7 @@
    },
    "AAPL": {
     "date": "2026-12-14",
-    "reason": "RSI 40.2 above 30"
+    "reason": "RSI 41.1 above 30"
    },
    "PG": {
     "date": "2026-12-07",
@@ -17070,8 +17223,8 @@
     "reason": "squeeze: bands inside Keltner"
    },
    "AVGO": {
-    "date": "2026-11-25",
-    "reason": "RSI 40.7 above 30"
+    "date": "2026-12-14",
+    "reason": "RSI 60.7 below 70"
    },
    "GLD": {
     "date": "2026-11-25",
@@ -17110,8 +17263,8 @@
     "reason": "RSI 37.0 above 30"
    },
    "NFLX": {
-    "date": "2026-12-11",
-    "reason": "RSI 52.5 below 70"
+    "date": "2026-12-14",
+    "reason": "RSI 47.3 below 70"
    },
    "MRK": {
     "date": "2026-11-20",
@@ -17134,8 +17287,8 @@
     "reason": "RSI 34.7 above 30"
    },
    "META": {
-    "date": "2026-12-11",
-    "reason": "RSI 62.5 below 70"
+    "date": "2026-12-14",
+    "reason": "RSI 63.1 below 70"
    },
    "QQQ": {
     "date": "2026-11-25",
@@ -17146,8 +17299,8 @@
     "reason": "RSI 32.8 above 30"
    },
    "BA": {
-    "date": "2026-11-20",
-    "reason": "valid setup, already have a position"
+    "date": "2026-12-14",
+    "reason": "RSI 30.5 above 30"
    },
    "TSLA": {
     "date": "2026-12-02",

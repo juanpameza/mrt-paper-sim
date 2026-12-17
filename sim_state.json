@@ -4938,7 +4938,7 @@
   }
  ],
  "lastBar": "2026-12-17",
- "lastRun": "2026-12-17T21:22:08",
+ "lastRun": "2026-12-17T21:37:12",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -5165,7 +5165,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-17T16:22-05:00",
+ "lastPoll": "2026-12-17T16:37-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -5817,7 +5817,7 @@
      "openedAt": "16:07",
      "lastMark": 3.02,
      "lastMarkDate": "2026-12-17",
-     "lastMarkTime": "16:22",
+     "lastMarkTime": "16:37",
      "markSource": "chain",
      "marks": [
       {
@@ -5839,7 +5839,7 @@
        "mark": 3.02,
        "source": "chain",
        "price": 196.74,
-       "time": "16:22"
+       "time": "16:37"
       }
      ]
     },
@@ -5902,7 +5902,7 @@
      "openedAt": "16:07",
      "lastMark": 2.51,
      "lastMarkDate": "2026-12-17",
-     "lastMarkTime": "16:22",
+     "lastMarkTime": "16:37",
      "markSource": "chain",
      "marks": [
       {
@@ -5924,7 +5924,7 @@
        "mark": 2.51,
        "source": "chain",
        "price": 54.25,
-       "time": "16:22"
+       "time": "16:37"
       }
      ]
     }
@@ -10377,7 +10377,7 @@
      "openedAt": "16:07",
      "lastMark": 2.51,
      "lastMarkDate": "2026-12-17",
-     "lastMarkTime": "16:22",
+     "lastMarkTime": "16:37",
      "markSource": "chain",
      "marks": [
       {
@@ -10392,7 +10392,7 @@
        "mark": 2.51,
        "source": "chain",
        "price": 54.25,
-       "time": "16:22"
+       "time": "16:37"
       }
      ]
     },
@@ -10453,17 +10453,17 @@
      },
      "createdAt": "2026-12-17T21:07:20",
      "openedAt": "16:07",
-     "lastMark": 1.89,
+     "lastMark": 1.82,
      "lastMarkDate": "2026-12-17",
-     "lastMarkTime": "16:22",
+     "lastMarkTime": "16:37",
      "markSource": "chain",
      "marks": [
       {
        "date": "2026-12-17",
-       "mark": 1.89,
+       "mark": 1.82,
        "source": "chain",
        "price": 58.69,
-       "time": "16:22"
+       "time": "16:37"
       }
      ]
     }
@@ -11836,6 +11836,34 @@
      "action": "skip",
      "reason": "valid setup, already have a position",
      "time": "16:22"
+    },
+    {
+     "date": "2026-12-17",
+     "ticker": "UBER",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 57.5/62.5: long leg open interest 164 < 1000; 55/60: long leg open interest 871 < 1000; 60/65: debit 1.52 under 35% of width",
+     "time": "16:37"
+    },
+    {
+     "date": "2026-12-17",
+     "ticker": "XOM",
+     "action": "skip",
+     "reason": "position limit 201 < spread cost 227",
+     "time": "16:37"
+    },
+    {
+     "date": "2026-12-17",
+     "ticker": "MSFT",
+     "action": "skip",
+     "reason": "deployment cap: 227 left, spread costs 475",
+     "time": "16:37"
+    },
+    {
+     "date": "2026-12-17",
+     "ticker": "COP",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 125/130: debit 2.64 over 50% of width; 120/125: long leg bid/ask 1.00 wider than 0.88; 130/135: short leg bid/ask 0.20 wider than 0.15",
+     "time": "16:37"
     }
    ],
    "lastSkip": {
@@ -11949,7 +11977,7 @@
     },
     "MSFT": {
      "date": "2026-12-17",
-     "reason": "deployment cap: 227 left, spread costs 500"
+     "reason": "deployment cap: 227 left, spread costs 475"
     },
     "JPM": {
      "date": "2026-12-17",
@@ -11957,7 +11985,7 @@
     },
     "UBER": {
      "date": "2026-12-17",
-     "reason": "no strike pair passed (2027-01-15): 57.5/62.5: long leg open interest 164 < 1000; 55/60: long leg open interest 871 < 1000; 60/65: debit 1.48 under 35% of width"
+     "reason": "no strike pair passed (2027-01-15): 57.5/62.5: long leg open interest 164 < 1000; 55/60: long leg open interest 871 < 1000; 60/65: debit 1.52 under 35% of width"
     },
     "ADBE": {
      "date": "2026-12-17",
@@ -11965,7 +11993,7 @@
     },
     "XOM": {
      "date": "2026-12-17",
-     "reason": "position limit 201 < spread cost 225"
+     "reason": "position limit 201 < spread cost 227"
     },
     "CVX": {
      "date": "2026-12-17",
@@ -11973,7 +12001,7 @@
     },
     "COP": {
      "date": "2026-12-17",
-     "reason": "no strike pair passed (2027-01-15): 125/130: debit 2.64 over 50% of width; 120/125: long leg bid/ask 1.00 wider than 0.88; 130/135: debit 1.57 under 35% of width"
+     "reason": "no strike pair passed (2027-01-15): 125/130: debit 2.64 over 50% of width; 120/125: long leg bid/ask 1.00 wider than 0.88; 130/135: short leg bid/ask 0.20 wider than 0.15"
     },
     "XLE": {
      "date": "2026-12-17",
@@ -11983,7 +12011,7 @@
   }
  },
  "signals": {
-  "equity": 1817.8,
+  "equity": 2313.2,
   "trades": {
    "s65edfe7368": {
     "id": "s65edfe7368",
@@ -12453,7 +12481,7 @@
     "stopPct": 50.0,
     "targetPct": 100.0,
     "entryFees": 1.3,
-    "status": "open",
+    "status": "closed",
     "book": "signals",
     "signal": {
      "price": 627.17,
@@ -12492,9 +12520,9 @@
     },
     "createdAt": "2026-11-20T16:07:04",
     "openedAt": "11:07",
-    "lastMark": 9.69,
+    "lastMark": 10.0,
     "lastMarkDate": "2026-12-17",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -12625,12 +12653,22 @@
      },
      {
       "date": "2026-12-17",
-      "mark": 9.69,
+      "mark": 10.0,
       "source": "chain",
       "price": 667.39,
-      "time": "16:22"
+      "time": "16:37"
      }
-    ]
+    ],
+    "closed": "2026-12-17",
+    "exitPrice": 9.95,
+    "exitMark": 10.0,
+    "exitReason": "target",
+    "exitFees": 1.3,
+    "fees": 2.6,
+    "pnlGross": 498.0,
+    "pnl": 495.4,
+    "closedAt": "2026-12-17T21:37:12",
+    "closedTime": "16:37"
    },
    "s9d4eff4628": {
     "id": "s9d4eff4628",
@@ -13419,7 +13457,7 @@
     "openedAt": "09:52",
     "lastMark": 3.02,
     "lastMarkDate": "2026-12-17",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13441,7 +13479,7 @@
       "mark": 3.02,
       "source": "chain",
       "price": 196.74,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },
@@ -13504,7 +13542,7 @@
     "openedAt": "11:07",
     "lastMark": 2.51,
     "lastMarkDate": "2026-12-17",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13526,7 +13564,7 @@
       "mark": 2.51,
       "source": "chain",
       "price": 54.25,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },
@@ -13587,9 +13625,9 @@
     },
     "createdAt": "2026-12-15T17:07:14",
     "openedAt": "12:07",
-    "lastMark": 3.15,
+    "lastMark": 3.11,
     "lastMarkDate": "2026-12-17",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13608,10 +13646,10 @@
      },
      {
       "date": "2026-12-17",
-      "mark": 3.15,
+      "mark": 3.11,
       "source": "chain",
       "price": 58.69,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },
@@ -13672,9 +13710,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 5.98,
+    "lastMark": 5.9,
     "lastMarkDate": "2026-12-17",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13693,10 +13731,10 @@
      },
      {
       "date": "2026-12-17",
-      "mark": 5.98,
+      "mark": 5.9,
       "source": "chain",
       "price": 439.2,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },
@@ -13838,9 +13876,9 @@
     },
     "createdAt": "2026-12-16T15:37:15",
     "openedAt": "10:37",
-    "lastMark": 3.02,
+    "lastMark": 3.18,
     "lastMarkDate": "2026-12-17",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13852,10 +13890,10 @@
      },
      {
       "date": "2026-12-17",
-      "mark": 3.02,
+      "mark": 3.18,
       "source": "chain",
       "price": 150.13,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    }
@@ -18625,6 +18663,17 @@
     "action": "skip",
     "reason": "RSI 38.1 above 30",
     "time": "16:22"
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "QQQ",
+    "action": "exit",
+    "reason": "target",
+    "time": "16:37",
+    "detail": {
+     "exit": 9.95,
+     "pnl": 495.4
+    }
    }
   ],
   "lastSkip": {

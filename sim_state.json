@@ -6968,7 +6968,7 @@
   }
  ],
  "lastBar": "2026-12-21",
- "lastRun": "2026-12-21T21:07:11",
+ "lastRun": "2026-12-21T21:22:06",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -7195,7 +7195,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-21T16:07-05:00",
+ "lastPoll": "2026-12-21T16:22-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -7845,9 +7845,9 @@
      },
      "createdAt": "2026-12-15T21:07:16",
      "openedAt": "16:07",
-     "lastMark": 3.67,
+     "lastMark": 3.62,
      "lastMarkDate": "2026-12-21",
-     "lastMarkTime": "16:07",
+     "lastMarkTime": "16:22",
      "markSource": "chain",
      "marks": [
       {
@@ -7880,10 +7880,10 @@
       },
       {
        "date": "2026-12-21",
-       "mark": 3.67,
+       "mark": 3.62,
        "source": "chain",
-       "price": 204.25,
-       "time": "16:07"
+       "price": 204.29,
+       "time": "16:22"
       }
      ]
     },
@@ -7944,9 +7944,9 @@
      },
      "createdAt": "2026-12-15T21:07:16",
      "openedAt": "16:07",
-     "lastMark": 3.08,
+     "lastMark": 3.17,
      "lastMarkDate": "2026-12-21",
-     "lastMarkTime": "16:07",
+     "lastMarkTime": "16:22",
      "markSource": "chain",
      "marks": [
       {
@@ -7979,10 +7979,10 @@
       },
       {
        "date": "2026-12-21",
-       "mark": 3.08,
+       "mark": 3.17,
        "source": "chain",
        "price": 54.94,
-       "time": "16:07"
+       "time": "16:22"
       }
      ]
     }
@@ -12552,9 +12552,9 @@
      },
      "createdAt": "2026-12-16T21:07:16",
      "openedAt": "16:07",
-     "lastMark": 3.08,
+     "lastMark": 3.17,
      "lastMarkDate": "2026-12-21",
-     "lastMarkTime": "16:07",
+     "lastMarkTime": "16:22",
      "markSource": "chain",
      "marks": [
       {
@@ -12580,10 +12580,10 @@
       },
       {
        "date": "2026-12-21",
-       "mark": 3.08,
+       "mark": 3.17,
        "source": "chain",
        "price": 54.94,
-       "time": "16:07"
+       "time": "16:22"
       }
      ]
     },
@@ -12644,9 +12644,9 @@
      },
      "createdAt": "2026-12-17T21:07:20",
      "openedAt": "16:07",
-     "lastMark": 2.97,
+     "lastMark": 2.79,
      "lastMarkDate": "2026-12-21",
-     "lastMarkTime": "16:07",
+     "lastMarkTime": "16:22",
      "markSource": "chain",
      "marks": [
       {
@@ -12665,10 +12665,10 @@
       },
       {
        "date": "2026-12-21",
-       "mark": 2.97,
+       "mark": 2.79,
        "source": "chain",
        "price": 60.54,
-       "time": "16:07"
+       "time": "16:22"
       }
      ]
     },
@@ -12729,9 +12729,9 @@
      },
      "createdAt": "2026-12-18T21:07:08",
      "openedAt": "16:07",
-     "lastMark": 2.4,
+     "lastMark": 2.34,
      "lastMarkDate": "2026-12-21",
-     "lastMarkTime": "16:07",
+     "lastMarkTime": "16:22",
      "markSource": "chain",
      "marks": [
       {
@@ -12743,10 +12743,10 @@
       },
       {
        "date": "2026-12-21",
-       "mark": 2.4,
+       "mark": 2.34,
        "source": "chain",
-       "price": 155.93,
-       "time": "16:07"
+       "price": 155.9,
+       "time": "16:22"
       }
      ]
     }
@@ -14348,6 +14348,41 @@
      "action": "skip",
      "reason": "no strike pair passed (2027-01-15): 130/135: debit 2.71 over 50% of width; 125/130: debit 3.82 over 50% of width; 135/140: short leg bid/ask 0.20 wider than 0.15",
      "time": "16:07"
+    },
+    {
+     "date": "2026-12-21",
+     "ticker": "UBER",
+     "action": "skip",
+     "reason": "deployment cap: 27 left, spread costs 184",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-12-21",
+     "ticker": "MSFT",
+     "action": "skip",
+     "reason": "deployment cap: 27 left, spread costs 485",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-12-21",
+     "ticker": "CVX",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 200/205: no 5-wide pair; 195/200: debit 3.67 over 50% of width; 210/215: no 5-wide pair",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-12-21",
+     "ticker": "BA",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 160/165: long leg bid/ask 0.65 wider than 0.59; 155/160: long leg open interest 948 < 1000; 165/170: long leg bid/ask 0.50 wider than 0.35",
+     "time": "16:22"
+    },
+    {
+     "date": "2026-12-21",
+     "ticker": "COP",
+     "action": "skip",
+     "reason": "no strike pair passed (2027-01-15): 130/135: long leg bid/ask 0.65 wider than 0.53; 125/130: long leg bid/ask 1.15 wider than 0.90; 135/140: long leg bid/ask 0.27 wider than 0.26",
+     "time": "16:22"
     }
    ],
    "lastSkip": {
@@ -14381,7 +14416,7 @@
     },
     "BA": {
      "date": "2026-12-21",
-     "reason": "no strike pair passed (2027-01-15): 160/165: long leg bid/ask 1.25 wider than 0.57; 155/160: long leg open interest 948 < 1000; 165/170: short leg bid/ask 0.20 wider than 0.20"
+     "reason": "no strike pair passed (2027-01-15): 160/165: long leg bid/ask 0.65 wider than 0.59; 155/160: long leg open interest 948 < 1000; 165/170: long leg bid/ask 0.50 wider than 0.35"
     },
     "ISRG": {
      "date": "2026-11-10",
@@ -14461,7 +14496,7 @@
     },
     "MSFT": {
      "date": "2026-12-21",
-     "reason": "deployment cap: 27 left, spread costs 450"
+     "reason": "deployment cap: 27 left, spread costs 485"
     },
     "JPM": {
      "date": "2026-12-21",
@@ -14469,7 +14504,7 @@
     },
     "UBER": {
      "date": "2026-12-21",
-     "reason": "deployment cap: 27 left, spread costs 197"
+     "reason": "deployment cap: 27 left, spread costs 184"
     },
     "ADBE": {
      "date": "2026-12-18",
@@ -14481,11 +14516,11 @@
     },
     "CVX": {
      "date": "2026-12-21",
-     "reason": "no strike pair passed (2027-01-15): 200/205: no 5-wide pair; 195/200: debit 3.72 over 50% of width; 210/215: no 5-wide pair"
+     "reason": "no strike pair passed (2027-01-15): 200/205: no 5-wide pair; 195/200: debit 3.67 over 50% of width; 210/215: no 5-wide pair"
     },
     "COP": {
      "date": "2026-12-21",
-     "reason": "no strike pair passed (2027-01-15): 130/135: debit 2.71 over 50% of width; 125/130: debit 3.82 over 50% of width; 135/140: short leg bid/ask 0.20 wider than 0.15"
+     "reason": "no strike pair passed (2027-01-15): 130/135: long leg bid/ask 0.65 wider than 0.53; 125/130: long leg bid/ask 1.15 wider than 0.90; 135/140: long leg bid/ask 0.27 wider than 0.26"
     },
     "XLE": {
      "date": "2026-12-21",
@@ -15939,9 +15974,9 @@
     },
     "createdAt": "2026-12-15T14:52:08",
     "openedAt": "09:52",
-    "lastMark": 3.67,
+    "lastMark": 3.62,
     "lastMarkDate": "2026-12-21",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -15974,10 +16009,10 @@
      },
      {
       "date": "2026-12-21",
-      "mark": 3.67,
+      "mark": 3.62,
       "source": "chain",
-      "price": 204.25,
-      "time": "16:07"
+      "price": 204.29,
+      "time": "16:22"
      }
     ]
    },
@@ -16038,9 +16073,9 @@
     },
     "createdAt": "2026-12-15T16:07:10",
     "openedAt": "11:07",
-    "lastMark": 3.08,
+    "lastMark": 3.17,
     "lastMarkDate": "2026-12-21",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -16073,10 +16108,10 @@
      },
      {
       "date": "2026-12-21",
-      "mark": 3.08,
+      "mark": 3.17,
       "source": "chain",
       "price": 54.94,
-      "time": "16:07"
+      "time": "16:22"
      }
     ]
    },
@@ -16137,9 +16172,9 @@
     },
     "createdAt": "2026-12-15T17:07:14",
     "openedAt": "12:07",
-    "lastMark": 4.16,
+    "lastMark": 3.78,
     "lastMarkDate": "2026-12-21",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -16172,10 +16207,10 @@
      },
      {
       "date": "2026-12-21",
-      "mark": 4.16,
+      "mark": 3.78,
       "source": "chain",
       "price": 60.54,
-      "time": "16:07"
+      "time": "16:22"
      }
     ]
    },
@@ -16236,9 +16271,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.04,
+    "lastMark": 7.67,
     "lastMarkDate": "2026-12-21",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -16271,10 +16306,10 @@
      },
      {
       "date": "2026-12-21",
-      "mark": 8.04,
+      "mark": 7.67,
       "source": "chain",
       "price": 458.76,
-      "time": "16:07"
+      "time": "16:22"
      }
     ]
    },
@@ -16416,9 +16451,9 @@
     },
     "createdAt": "2026-12-16T15:37:15",
     "openedAt": "10:37",
-    "lastMark": 4.02,
+    "lastMark": 4.67,
     "lastMarkDate": "2026-12-21",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -16444,10 +16479,10 @@
      },
      {
       "date": "2026-12-21",
-      "mark": 4.02,
+      "mark": 4.67,
       "source": "chain",
-      "price": 155.93,
-      "time": "16:07"
+      "price": 155.9,
+      "time": "16:22"
      }
     ]
    }

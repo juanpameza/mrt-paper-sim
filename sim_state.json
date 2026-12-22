@@ -3993,7 +3993,7 @@
   }
  ],
  "lastBar": "2026-12-22",
- "lastRun": "2026-12-22T21:22:09",
+ "lastRun": "2026-12-22T21:37:09",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -4220,7 +4220,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-22T16:22-05:00",
+ "lastPoll": "2026-12-22T16:37-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -4988,7 +4988,7 @@
      "openedAt": "16:07",
      "lastMark": 3.33,
      "lastMarkDate": "2026-12-22",
-     "lastMarkTime": "16:22",
+     "lastMarkTime": "16:37",
      "markSource": "chain",
      "marks": [
       {
@@ -5031,7 +5031,7 @@
        "mark": 3.33,
        "source": "chain",
        "price": 55.25,
-       "time": "16:22"
+       "time": "16:37"
       }
      ]
     }
@@ -9635,7 +9635,7 @@
      "openedAt": "16:07",
      "lastMark": 3.33,
      "lastMarkDate": "2026-12-22",
-     "lastMarkTime": "16:22",
+     "lastMarkTime": "16:37",
      "markSource": "chain",
      "marks": [
       {
@@ -9671,7 +9671,7 @@
        "mark": 3.33,
        "source": "chain",
        "price": 55.25,
-       "time": "16:22"
+       "time": "16:37"
       }
      ]
     },
@@ -9732,9 +9732,9 @@
      },
      "createdAt": "2026-12-17T21:07:20",
      "openedAt": "16:07",
-     "lastMark": 3.22,
+     "lastMark": 3.25,
      "lastMarkDate": "2026-12-22",
-     "lastMarkTime": "16:22",
+     "lastMarkTime": "16:37",
      "markSource": "chain",
      "marks": [
       {
@@ -9760,10 +9760,10 @@
       },
       {
        "date": "2026-12-22",
-       "mark": 3.22,
+       "mark": 3.25,
        "source": "chain",
        "price": 61.45,
-       "time": "16:22"
+       "time": "16:37"
       }
      ]
     },
@@ -9826,7 +9826,7 @@
      "openedAt": "16:07",
      "lastMark": 2.88,
      "lastMarkDate": "2026-12-22",
-     "lastMarkTime": "16:22",
+     "lastMarkTime": "16:37",
      "markSource": "chain",
      "marks": [
       {
@@ -9848,7 +9848,7 @@
        "mark": 2.88,
        "source": "chain",
        "price": 158.67,
-       "time": "16:22"
+       "time": "16:37"
       }
      ]
     }
@@ -11597,6 +11597,13 @@
      "action": "skip",
      "reason": "no strike pair passed (2027-01-15): 200/205: no 5-wide pair; 195/200: debit 3.98 over 50% of width; 210/215: no 5-wide pair",
      "time": "16:22"
+    },
+    {
+     "date": "2026-12-22",
+     "ticker": "MSFT",
+     "action": "skip",
+     "reason": "deployment cap: 27 left, spread costs 452",
+     "time": "16:37"
     }
    ],
    "lastSkip": {
@@ -11710,7 +11717,7 @@
     },
     "MSFT": {
      "date": "2026-12-22",
-     "reason": "deployment cap: 27 left, spread costs 475"
+     "reason": "deployment cap: 27 left, spread costs 452"
     },
     "JPM": {
      "date": "2026-12-22",
@@ -13190,7 +13197,7 @@
     "openedAt": "09:52",
     "lastMark": 3.93,
     "lastMarkDate": "2026-12-22",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13233,7 +13240,7 @@
       "mark": 3.93,
       "source": "chain",
       "price": 208.29,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },
@@ -13296,7 +13303,7 @@
     "openedAt": "11:07",
     "lastMark": 3.33,
     "lastMarkDate": "2026-12-22",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13339,7 +13346,7 @@
       "mark": 3.33,
       "source": "chain",
       "price": 55.25,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },
@@ -13402,7 +13409,7 @@
     "openedAt": "12:07",
     "lastMark": 4.34,
     "lastMarkDate": "2026-12-22",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13445,7 +13452,7 @@
       "mark": 4.34,
       "source": "chain",
       "price": 61.45,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },
@@ -13508,7 +13515,7 @@
     "openedAt": "13:07",
     "lastMark": 8.6,
     "lastMarkDate": "2026-12-22",
-    "lastMarkTime": "16:22",
+    "lastMarkTime": "16:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13551,7 +13558,7 @@
       "mark": 8.6,
       "source": "chain",
       "price": 458.91,
-      "time": "16:22"
+      "time": "16:37"
      }
     ]
    },

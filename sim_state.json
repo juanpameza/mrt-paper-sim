@@ -4361,10 +4361,38 @@
    "action": "skip",
    "reason": "RSI 61.0 below 70",
    "time": "13:22"
+  },
+  {
+   "date": "2026-12-23",
+   "ticker": "PLTR",
+   "action": "skip",
+   "reason": "RSI 69.2 below 70",
+   "time": "13:37"
+  },
+  {
+   "date": "2026-12-23",
+   "ticker": "AMZN",
+   "action": "skip",
+   "reason": "RSI 62.2 below 70",
+   "time": "13:37"
+  },
+  {
+   "date": "2026-12-23",
+   "ticker": "GE",
+   "action": "skip",
+   "reason": "RSI 61.7 below 70",
+   "time": "13:37"
+  },
+  {
+   "date": "2026-12-23",
+   "ticker": "NFLX",
+   "action": "skip",
+   "reason": "RSI 61.3 below 70",
+   "time": "13:37"
   }
  ],
  "lastBar": "2026-12-23",
- "lastRun": "2026-12-23T18:22:10",
+ "lastRun": "2026-12-23T18:37:22",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -4408,7 +4436,7 @@
   },
   "PLTR": {
    "date": "2026-12-23",
-   "reason": "RSI 69.1 below 70"
+   "reason": "RSI 69.2 below 70"
   },
   "JPM": {
    "date": "2026-12-16",
@@ -4448,7 +4476,7 @@
   },
   "GE": {
    "date": "2026-12-23",
-   "reason": "RSI 61.4 below 70"
+   "reason": "RSI 61.7 below 70"
   },
   "UAL": {
    "date": "2026-12-14",
@@ -4472,7 +4500,7 @@
   },
   "AMZN": {
    "date": "2026-12-23",
-   "reason": "RSI 62.0 below 70"
+   "reason": "RSI 62.2 below 70"
   },
   "IWM": {
    "date": "2026-12-15",
@@ -4572,7 +4600,7 @@
   },
   "NFLX": {
    "date": "2026-12-23",
-   "reason": "RSI 61.0 below 70"
+   "reason": "RSI 61.3 below 70"
   },
   "META": {
    "date": "2026-12-23",
@@ -4591,7 +4619,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-23T13:22-05:00",
+ "lastPoll": "2026-12-23T13:37-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -5359,7 +5387,7 @@
      "openedAt": "16:07",
      "lastMark": 3.47,
      "lastMarkDate": "2026-12-23",
-     "lastMarkTime": "13:22",
+     "lastMarkTime": "13:37",
      "markSource": "chain",
      "marks": [
       {
@@ -5408,8 +5436,8 @@
        "date": "2026-12-23",
        "mark": 3.47,
        "source": "chain",
-       "price": 55.47,
-       "time": "13:22"
+       "price": 55.51,
+       "time": "13:37"
       }
      ]
     }
@@ -10013,7 +10041,7 @@
      "openedAt": "16:07",
      "lastMark": 3.47,
      "lastMarkDate": "2026-12-23",
-     "lastMarkTime": "13:22",
+     "lastMarkTime": "13:37",
      "markSource": "chain",
      "marks": [
       {
@@ -10055,8 +10083,8 @@
        "date": "2026-12-23",
        "mark": 3.47,
        "source": "chain",
-       "price": 55.47,
-       "time": "13:22"
+       "price": 55.51,
+       "time": "13:37"
       }
      ]
     },
@@ -10117,9 +10145,9 @@
      },
      "createdAt": "2026-12-17T21:07:20",
      "openedAt": "16:07",
-     "lastMark": 3.47,
+     "lastMark": 3.45,
      "lastMarkDate": "2026-12-23",
-     "lastMarkTime": "13:22",
+     "lastMarkTime": "13:37",
      "markSource": "chain",
      "marks": [
       {
@@ -10152,10 +10180,10 @@
       },
       {
        "date": "2026-12-23",
-       "mark": 3.47,
+       "mark": 3.45,
        "source": "chain",
-       "price": 61.58,
-       "time": "13:22"
+       "price": 61.6,
+       "time": "13:37"
       }
      ]
     },
@@ -10216,9 +10244,9 @@
      },
      "createdAt": "2026-12-18T21:07:08",
      "openedAt": "16:07",
-     "lastMark": 3.05,
+     "lastMark": 2.86,
      "lastMarkDate": "2026-12-23",
-     "lastMarkTime": "13:22",
+     "lastMarkTime": "13:37",
      "markSource": "chain",
      "marks": [
       {
@@ -10244,10 +10272,10 @@
       },
       {
        "date": "2026-12-23",
-       "mark": 3.05,
+       "mark": 2.86,
        "source": "chain",
-       "price": 159.17,
-       "time": "13:22"
+       "price": 159.23,
+       "time": "13:37"
       }
      ]
     }
@@ -13594,9 +13622,9 @@
     },
     "createdAt": "2026-12-15T14:52:08",
     "openedAt": "09:52",
-    "lastMark": 4.32,
+    "lastMark": 4.18,
     "lastMarkDate": "2026-12-23",
-    "lastMarkTime": "13:22",
+    "lastMarkTime": "13:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13643,10 +13671,10 @@
      },
      {
       "date": "2026-12-23",
-      "mark": 4.32,
+      "mark": 4.18,
       "source": "chain",
-      "price": 208.62,
-      "time": "13:22"
+      "price": 208.58,
+      "time": "13:37"
      }
     ]
    },
@@ -13709,7 +13737,7 @@
     "openedAt": "11:07",
     "lastMark": 3.47,
     "lastMarkDate": "2026-12-23",
-    "lastMarkTime": "13:22",
+    "lastMarkTime": "13:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13758,8 +13786,8 @@
       "date": "2026-12-23",
       "mark": 3.47,
       "source": "chain",
-      "price": 55.47,
-      "time": "13:22"
+      "price": 55.51,
+      "time": "13:37"
      }
     ]
    },
@@ -13820,9 +13848,9 @@
     },
     "createdAt": "2026-12-15T17:07:14",
     "openedAt": "12:07",
-    "lastMark": 4.44,
+    "lastMark": 4.32,
     "lastMarkDate": "2026-12-23",
-    "lastMarkTime": "13:22",
+    "lastMarkTime": "13:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13869,10 +13897,10 @@
      },
      {
       "date": "2026-12-23",
-      "mark": 4.44,
+      "mark": 4.32,
       "source": "chain",
-      "price": 61.58,
-      "time": "13:22"
+      "price": 61.6,
+      "time": "13:37"
      }
     ]
    },
@@ -13933,9 +13961,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.4,
+    "lastMark": 8.54,
     "lastMarkDate": "2026-12-23",
-    "lastMarkTime": "13:22",
+    "lastMarkTime": "13:37",
     "markSource": "chain",
     "marks": [
      {
@@ -13982,10 +14010,10 @@
      },
      {
       "date": "2026-12-23",
-      "mark": 8.4,
+      "mark": 8.54,
       "source": "chain",
-      "price": 458.66,
-      "time": "13:22"
+      "price": 458.23,
+      "time": "13:37"
      }
     ]
    },
@@ -18547,6 +18575,34 @@
     "action": "skip",
     "reason": "RSI 61.0 below 70",
     "time": "13:22"
+   },
+   {
+    "date": "2026-12-23",
+    "ticker": "PLTR",
+    "action": "skip",
+    "reason": "RSI 69.2 below 70",
+    "time": "13:37"
+   },
+   {
+    "date": "2026-12-23",
+    "ticker": "AMZN",
+    "action": "skip",
+    "reason": "RSI 62.2 below 70",
+    "time": "13:37"
+   },
+   {
+    "date": "2026-12-23",
+    "ticker": "GE",
+    "action": "skip",
+    "reason": "RSI 61.7 below 70",
+    "time": "13:37"
+   },
+   {
+    "date": "2026-12-23",
+    "ticker": "NFLX",
+    "action": "skip",
+    "reason": "RSI 61.3 below 70",
+    "time": "13:37"
    }
   ],
   "lastSkip": {
@@ -18588,7 +18644,7 @@
    },
    "AMZN": {
     "date": "2026-12-23",
-    "reason": "RSI 62.0 below 70"
+    "reason": "RSI 62.2 below 70"
    },
    "CVX": {
     "date": "2026-12-16",
@@ -18600,7 +18656,7 @@
    },
    "GE": {
     "date": "2026-12-23",
-    "reason": "RSI 61.4 below 70"
+    "reason": "RSI 61.7 below 70"
    },
    "COP": {
     "date": "2026-12-16",
@@ -18672,7 +18728,7 @@
    },
    "NFLX": {
     "date": "2026-12-23",
-    "reason": "RSI 61.0 below 70"
+    "reason": "RSI 61.3 below 70"
    },
    "MRK": {
     "date": "2026-11-20",
@@ -18752,7 +18808,7 @@
    },
    "PLTR": {
     "date": "2026-12-23",
-    "reason": "RSI 69.1 below 70"
+    "reason": "RSI 69.2 below 70"
    },
    "NUE": {
     "date": "2026-12-07",

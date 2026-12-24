@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T16:07:21",
+ "generatedAt": "2026-12-24T16:22:15",
  "asof": "2026-12-24",
- "lastPoll": "2026-12-24T11:07-05:00",
+ "lastPoll": "2026-12-24T11:22-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,48 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "AVGO",
-   "action": "skip",
-   "reason": "RSI 68.2 below 70",
-   "time": "14:37"
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "META",
-   "action": "skip",
-   "reason": "RSI 66.5 below 70",
-   "time": "14:37"
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "NKE",
-   "action": "skip",
-   "reason": "RSI 38.0 above 30",
-   "time": "14:37"
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "AMZN",
-   "action": "skip",
-   "reason": "squeeze: bands inside Keltner",
-   "time": "14:37"
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "ORCL",
-   "action": "skip",
-   "reason": "RSI 59.7 below 70",
-   "time": "14:37"
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "NFLX",
-   "action": "skip",
-   "reason": "RSI 56.4 below 70",
-   "time": "14:37"
   },
   {
    "date": "2026-12-21",
@@ -2670,6 +2628,48 @@
    "action": "skip",
    "reason": "RSI 54.6 below 70",
    "time": "11:07"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "DIS",
+   "action": "skip",
+   "reason": "ADX 40.1 above 40: trend too strong to fade",
+   "time": "11:22"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "V",
+   "action": "skip",
+   "reason": "RSI 66.0 below 70",
+   "time": "11:22"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "NFLX",
+   "action": "skip",
+   "reason": "RSI 64.4 below 70",
+   "time": "11:22"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "GE",
+   "action": "skip",
+   "reason": "RSI 64.0 below 70",
+   "time": "11:22"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "AMZN",
+   "action": "skip",
+   "reason": "RSI 63.6 below 70",
+   "time": "11:22"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "HOOD",
+   "action": "skip",
+   "reason": "RSI 54.9 below 70",
+   "time": "11:22"
   }
  ],
  "shadow": {
@@ -5333,9 +5333,9 @@
      },
      "createdAt": "2026-12-18T21:07:08",
      "openedAt": "16:07",
-     "lastMark": 3.27,
+     "lastMark": 3.25,
      "lastMarkDate": "2026-12-24",
-     "lastMarkTime": "11:07",
+     "lastMarkTime": "11:22",
      "markSource": "chain",
      "marks": [
       {
@@ -5368,10 +5368,10 @@
       },
       {
        "date": "2026-12-24",
-       "mark": 3.27,
+       "mark": 3.25,
        "source": "chain",
-       "price": 159.75,
-       "time": "11:07"
+       "price": 159.57,
+       "time": "11:22"
       }
      ]
     }
@@ -7604,9 +7604,9 @@
     },
     "createdAt": "2026-12-15T14:52:08",
     "openedAt": "09:52",
-    "lastMark": 4.35,
+    "lastMark": 4.39,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "11:07",
+    "lastMarkTime": "11:22",
     "markSource": "chain",
     "marks": [
      {
@@ -7660,10 +7660,10 @@
      },
      {
       "date": "2026-12-24",
-      "mark": 4.35,
+      "mark": 4.39,
       "source": "chain",
-      "price": 209.74,
-      "time": "11:07"
+      "price": 209.57,
+      "time": "11:22"
      }
     ]
    },
@@ -7854,9 +7854,9 @@
     },
     "createdAt": "2026-12-15T17:07:14",
     "openedAt": "12:07",
-    "lastMark": 4.57,
+    "lastMark": 4.64,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "11:07",
+    "lastMarkTime": "11:22",
     "markSource": "chain",
     "marks": [
      {
@@ -7910,10 +7910,10 @@
      },
      {
       "date": "2026-12-24",
-      "mark": 4.57,
+      "mark": 4.64,
       "source": "chain",
-      "price": 62.08,
-      "time": "11:07"
+      "price": 62.05,
+      "time": "11:22"
      }
     ]
    },
@@ -7974,9 +7974,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.57,
+    "lastMark": 8.75,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "11:07",
+    "lastMarkTime": "11:22",
     "markSource": "chain",
     "marks": [
      {
@@ -8030,10 +8030,10 @@
      },
      {
       "date": "2026-12-24",
-      "mark": 8.57,
+      "mark": 8.75,
       "source": "chain",
-      "price": 464.03,
-      "time": "11:07"
+      "price": 463.64,
+      "time": "11:22"
      }
     ]
    },
@@ -8598,48 +8598,6 @@
      "exit": 4.95,
      "pnl": 242.4
     }
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "PLTR",
-    "action": "skip",
-    "reason": "RSI 68.9 below 70",
-    "time": "10:52"
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "META",
-    "action": "skip",
-    "reason": "RSI 67.2 below 70",
-    "time": "10:52"
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "NFLX",
-    "action": "skip",
-    "reason": "RSI 61.6 below 70",
-    "time": "10:52"
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "AMZN",
-    "action": "skip",
-    "reason": "RSI 61.5 below 70",
-    "time": "10:52"
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "META",
-    "action": "skip",
-    "reason": "RSI 67.0 below 70",
-    "time": "11:07"
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "AMZN",
-    "action": "skip",
-    "reason": "RSI 61.3 below 70",
-    "time": "11:07"
    },
    {
     "date": "2026-12-23",
@@ -9449,6 +9407,48 @@
     "action": "skip",
     "reason": "RSI 54.6 below 70",
     "time": "11:07"
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "DIS",
+    "action": "skip",
+    "reason": "ADX 40.1 above 40: trend too strong to fade",
+    "time": "11:22"
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "V",
+    "action": "skip",
+    "reason": "RSI 66.0 below 70",
+    "time": "11:22"
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "NFLX",
+    "action": "skip",
+    "reason": "RSI 64.4 below 70",
+    "time": "11:22"
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "GE",
+    "action": "skip",
+    "reason": "RSI 64.0 below 70",
+    "time": "11:22"
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "AMZN",
+    "action": "skip",
+    "reason": "RSI 63.6 below 70",
+    "time": "11:22"
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "HOOD",
+    "action": "skip",
+    "reason": "RSI 54.9 below 70",
+    "time": "11:22"
    }
   ]
  }

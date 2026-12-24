@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T18:37:06",
+ "generatedAt": "2026-12-24T18:52:09",
  "asof": "2026-12-24",
- "lastPoll": "2026-12-24T13:37-05:00",
+ "lastPoll": "2026-12-24T13:52-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,20 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "ORCL",
-   "action": "skip",
-   "reason": "RSI 59.7 below 70",
-   "time": "16:07"
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "AMD",
-   "action": "skip",
-   "reason": "RSI 56.2 below 70",
-   "time": "16:07"
   },
   {
    "date": "2026-12-22",
@@ -2670,6 +2656,20 @@
    "action": "skip",
    "reason": "RSI 63.6 below 70",
    "time": "13:22"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "DIS",
+   "action": "skip",
+   "reason": "ADX 40.1 above 40: trend too strong to fade",
+   "time": "13:52"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "V",
+   "action": "skip",
+   "reason": "RSI 66.6 below 70",
+   "time": "13:52"
   }
  ],
  "shadow": {
@@ -5335,7 +5335,7 @@
      "openedAt": "16:07",
      "lastMark": 3.12,
      "lastMarkDate": "2026-12-24",
-     "lastMarkTime": "13:37",
+     "lastMarkTime": "13:52",
      "markSource": "chain",
      "marks": [
       {
@@ -5370,8 +5370,8 @@
        "date": "2026-12-24",
        "mark": 3.12,
        "source": "chain",
-       "price": 160.04,
-       "time": "13:37"
+       "price": 160.16,
+       "time": "13:52"
       }
      ]
     }
@@ -7606,7 +7606,7 @@
     "openedAt": "09:52",
     "lastMark": 4.24,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "13:37",
+    "lastMarkTime": "13:52",
     "markSource": "chain",
     "marks": [
      {
@@ -7662,8 +7662,8 @@
       "date": "2026-12-24",
       "mark": 4.24,
       "source": "chain",
-      "price": 209.91,
-      "time": "13:37"
+      "price": 209.73,
+      "time": "13:52"
      }
     ]
    },
@@ -7986,7 +7986,7 @@
     "openedAt": "13:07",
     "lastMark": 8.98,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "13:37",
+    "lastMarkTime": "13:52",
     "markSource": "chain",
     "marks": [
      {
@@ -8043,7 +8043,7 @@
       "mark": 8.98,
       "source": "chain",
       "price": 466.63,
-      "time": "13:37"
+      "time": "13:52"
      }
     ]
    },
@@ -8608,20 +8608,6 @@
      "exit": 4.95,
      "pnl": 242.4
     }
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "META",
-    "action": "skip",
-    "reason": "RSI 68.0 below 70",
-    "time": "14:07"
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "AMZN",
-    "action": "skip",
-    "reason": "RSI 62.5 below 70",
-    "time": "14:07"
    },
    {
     "date": "2026-12-23",
@@ -9470,6 +9456,20 @@
      "exit": 4.95,
      "pnl": 244.4
     }
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "DIS",
+    "action": "skip",
+    "reason": "ADX 40.1 above 40: trend too strong to fade",
+    "time": "13:52"
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "V",
+    "action": "skip",
+    "reason": "RSI 66.6 below 70",
+    "time": "13:52"
    }
   ]
  }

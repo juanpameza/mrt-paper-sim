@@ -5257,10 +5257,24 @@
    "action": "skip",
    "reason": "RSI 63.6 below 70",
    "time": "13:22"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "DIS",
+   "action": "skip",
+   "reason": "ADX 40.1 above 40: trend too strong to fade",
+   "time": "13:52"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "V",
+   "action": "skip",
+   "reason": "RSI 66.6 below 70",
+   "time": "13:52"
   }
  ],
  "lastBar": "2026-12-24",
- "lastRun": "2026-12-24T18:37:06",
+ "lastRun": "2026-12-24T18:52:09",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -5352,7 +5366,7 @@
   },
   "DIS": {
    "date": "2026-12-24",
-   "reason": "RSI 69.7 below 70"
+   "reason": "ADX 40.1 above 40: trend too strong to fade"
   },
   "CVS": {
    "date": "2026-12-17",
@@ -5380,7 +5394,7 @@
   },
   "V": {
    "date": "2026-12-24",
-   "reason": "RSI 66.2 below 70"
+   "reason": "RSI 66.6 below 70"
   },
   "GS": {
    "date": "2026-11-25",
@@ -5487,7 +5501,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-24T13:37-05:00",
+ "lastPoll": "2026-12-24T13:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -11211,7 +11225,7 @@
      "openedAt": "16:07",
      "lastMark": 3.12,
      "lastMarkDate": "2026-12-24",
-     "lastMarkTime": "13:37",
+     "lastMarkTime": "13:52",
      "markSource": "chain",
      "marks": [
       {
@@ -11246,8 +11260,8 @@
        "date": "2026-12-24",
        "mark": 3.12,
        "source": "chain",
-       "price": 160.04,
-       "time": "13:37"
+       "price": 160.16,
+       "time": "13:52"
       }
      ]
     }
@@ -14744,7 +14758,7 @@
     "openedAt": "09:52",
     "lastMark": 4.24,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "13:37",
+    "lastMarkTime": "13:52",
     "markSource": "chain",
     "marks": [
      {
@@ -14800,8 +14814,8 @@
       "date": "2026-12-24",
       "mark": 4.24,
       "source": "chain",
-      "price": 209.91,
-      "time": "13:37"
+      "price": 209.73,
+      "time": "13:52"
      }
     ]
    },
@@ -15124,7 +15138,7 @@
     "openedAt": "13:07",
     "lastMark": 8.98,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "13:37",
+    "lastMarkTime": "13:52",
     "markSource": "chain",
     "marks": [
      {
@@ -15181,7 +15195,7 @@
       "mark": 8.98,
       "source": "chain",
       "price": 466.63,
-      "time": "13:37"
+      "time": "13:52"
      }
     ]
    },
@@ -20661,6 +20675,20 @@
      "exit": 4.95,
      "pnl": 244.4
     }
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "DIS",
+    "action": "skip",
+    "reason": "ADX 40.1 above 40: trend too strong to fade",
+    "time": "13:52"
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "V",
+    "action": "skip",
+    "reason": "RSI 66.6 below 70",
+    "time": "13:52"
    }
   ],
   "lastSkip": {
@@ -20670,7 +20698,7 @@
    },
    "DIS": {
     "date": "2026-12-24",
-    "reason": "RSI 69.7 below 70"
+    "reason": "ADX 40.1 above 40: trend too strong to fade"
    },
    "ABNB": {
     "date": "2026-12-10",
@@ -20882,7 +20910,7 @@
    },
    "V": {
     "date": "2026-12-24",
-    "reason": "RSI 66.2 below 70"
+    "reason": "RSI 66.6 below 70"
    }
   }
  }

@@ -5260,7 +5260,7 @@
   }
  ],
  "lastBar": "2026-12-24",
- "lastRun": "2026-12-24T18:22:13",
+ "lastRun": "2026-12-24T18:37:06",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -5487,7 +5487,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-24T13:22-05:00",
+ "lastPoll": "2026-12-24T13:37-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -11211,7 +11211,7 @@
      "openedAt": "16:07",
      "lastMark": 3.12,
      "lastMarkDate": "2026-12-24",
-     "lastMarkTime": "13:22",
+     "lastMarkTime": "13:37",
      "markSource": "chain",
      "marks": [
       {
@@ -11247,7 +11247,7 @@
        "mark": 3.12,
        "source": "chain",
        "price": 160.04,
-       "time": "13:22"
+       "time": "13:37"
       }
      ]
     }
@@ -13298,7 +13298,7 @@
   }
  },
  "signals": {
-  "equity": 2742.0,
+  "equity": 2986.4,
   "trades": {
    "s65edfe7368": {
     "id": "s65edfe7368",
@@ -14744,7 +14744,7 @@
     "openedAt": "09:52",
     "lastMark": 4.24,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "13:22",
+    "lastMarkTime": "13:37",
     "markSource": "chain",
     "marks": [
      {
@@ -14801,7 +14801,7 @@
       "mark": 4.24,
       "source": "chain",
       "price": 209.91,
-      "time": "13:22"
+      "time": "13:37"
      }
     ]
    },
@@ -14953,7 +14953,7 @@
     "stopPct": 50.0,
     "targetPct": 100.0,
     "entryFees": 1.3,
-    "status": "open",
+    "status": "closed",
     "book": "signals",
     "signal": {
      "price": 57.28,
@@ -14992,9 +14992,9 @@
     },
     "createdAt": "2026-12-15T17:07:14",
     "openedAt": "12:07",
-    "lastMark": 4.54,
+    "lastMark": 5.0,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "13:22",
+    "lastMarkTime": "13:37",
     "markSource": "chain",
     "marks": [
      {
@@ -15048,12 +15048,22 @@
      },
      {
       "date": "2026-12-24",
-      "mark": 4.54,
+      "mark": 5.0,
       "source": "chain",
       "price": 62.12,
-      "time": "13:22"
+      "time": "13:37"
      }
-    ]
+    ],
+    "closed": "2026-12-24",
+    "exitPrice": 4.95,
+    "exitMark": 5.0,
+    "exitReason": "target",
+    "exitFees": 1.3,
+    "fees": 2.6,
+    "pnlGross": 247.0,
+    "pnl": 244.4,
+    "closedAt": "2026-12-24T18:37:06",
+    "closedTime": "13:37"
    },
    "sec5e32f10e": {
     "id": "sec5e32f10e",
@@ -15114,7 +15124,7 @@
     "openedAt": "13:07",
     "lastMark": 8.98,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "13:22",
+    "lastMarkTime": "13:37",
     "markSource": "chain",
     "marks": [
      {
@@ -15171,7 +15181,7 @@
       "mark": 8.98,
       "source": "chain",
       "price": 466.63,
-      "time": "13:22"
+      "time": "13:37"
      }
     ]
    },
@@ -20640,6 +20650,17 @@
     "action": "skip",
     "reason": "RSI 63.6 below 70",
     "time": "13:22"
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "XLE",
+    "action": "exit",
+    "reason": "target",
+    "time": "13:37",
+    "detail": {
+     "exit": 4.95,
+     "pnl": 244.4
+    }
    }
   ],
   "lastSkip": {

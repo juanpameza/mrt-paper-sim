@@ -5274,7 +5274,7 @@
   }
  ],
  "lastBar": "2026-12-24",
- "lastRun": "2026-12-24T20:52:03",
+ "lastRun": "2026-12-24T21:07:14",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -5501,7 +5501,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-24T15:52-05:00",
+ "lastPoll": "2026-12-24T16:07-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -9897,6 +9897,48 @@
       "exit": 3.79,
       "pnl": 186.4
      }
+    },
+    {
+     "date": "2026-12-24",
+     "ticker": "DIS",
+     "action": "skip",
+     "reason": "ADX 40.1 above 40: trend too strong to fade",
+     "time": "16:07"
+    },
+    {
+     "date": "2026-12-24",
+     "ticker": "V",
+     "action": "skip",
+     "reason": "RSI 66.6 below 70",
+     "time": "16:07"
+    },
+    {
+     "date": "2026-12-24",
+     "ticker": "NFLX",
+     "action": "skip",
+     "reason": "RSI 64.2 below 70",
+     "time": "16:07"
+    },
+    {
+     "date": "2026-12-24",
+     "ticker": "AMZN",
+     "action": "skip",
+     "reason": "RSI 63.7 below 70",
+     "time": "16:07"
+    },
+    {
+     "date": "2026-12-24",
+     "ticker": "GE",
+     "action": "skip",
+     "reason": "RSI 63.6 below 70",
+     "time": "16:07"
+    },
+    {
+     "date": "2026-12-24",
+     "ticker": "HOOD",
+     "action": "skip",
+     "reason": "RSI 55.1 below 70",
+     "time": "16:07"
     }
    ],
    "lastSkip": {
@@ -9933,8 +9975,8 @@
      "reason": "RSI 35.2 above 30"
     },
     "GE": {
-     "date": "2026-12-23",
-     "reason": "RSI 62.0 below 70"
+     "date": "2026-12-24",
+     "reason": "RSI 63.6 below 70"
     },
     "UAL": {
      "date": "2026-12-14",
@@ -9949,12 +9991,12 @@
      "reason": "no strike pair passed (2026-12-18): 550/560: long leg open interest 34 < 1000; 540/550: long leg open interest 30 < 1000; 560/570: long leg open interest 30 < 1000"
     },
     "V": {
-     "date": "2026-11-05",
-     "reason": "RSI 63.2 below 70"
+     "date": "2026-12-24",
+     "reason": "RSI 66.6 below 70"
     },
     "DIS": {
-     "date": "2026-12-02",
-     "reason": "ADX 45.4 above 40: trend too strong to fade"
+     "date": "2026-12-24",
+     "reason": "ADX 40.1 above 40: trend too strong to fade"
     },
     "HD": {
      "date": "2026-12-17",
@@ -10001,8 +10043,8 @@
      "reason": "no strike pair passed (2027-01-15): 56/61: long leg open interest 39 < 1000; 55/60: long leg bid/ask 0.68 wider than 0.29; 57.5/62.5: long leg bid/ask 0.26 wider than 0.15"
     },
     "AMZN": {
-     "date": "2026-12-23",
-     "reason": "RSI 63.0 below 70"
+     "date": "2026-12-24",
+     "reason": "RSI 63.7 below 70"
     },
     "ABNB": {
      "date": "2026-12-10",
@@ -10069,8 +10111,8 @@
      "reason": "valid setup, already have a position"
     },
     "HOOD": {
-     "date": "2026-11-20",
-     "reason": "valid setup, already traded today"
+     "date": "2026-12-24",
+     "reason": "RSI 55.1 below 70"
     },
     "CVX": {
      "date": "2026-12-16",
@@ -10093,8 +10135,8 @@
      "reason": "RSI 31.7 above 30"
     },
     "NFLX": {
-     "date": "2026-12-23",
-     "reason": "RSI 61.7 below 70"
+     "date": "2026-12-24",
+     "reason": "RSI 64.2 below 70"
     },
     "UNH": {
      "date": "2026-12-16",
@@ -11225,7 +11267,7 @@
      "openedAt": "16:07",
      "lastMark": 3.12,
      "lastMarkDate": "2026-12-24",
-     "lastMarkTime": "15:52",
+     "lastMarkTime": "16:07",
      "markSource": "chain",
      "marks": [
       {
@@ -11261,7 +11303,7 @@
        "mark": 3.12,
        "source": "chain",
        "price": 160.16,
-       "time": "15:52"
+       "time": "16:07"
       }
      ]
     }
@@ -14758,7 +14800,7 @@
     "openedAt": "09:52",
     "lastMark": 4.24,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "15:52",
+    "lastMarkTime": "16:07",
     "markSource": "chain",
     "marks": [
      {
@@ -14815,7 +14857,7 @@
       "mark": 4.24,
       "source": "chain",
       "price": 209.73,
-      "time": "15:52"
+      "time": "16:07"
      }
     ]
    },
@@ -15138,7 +15180,7 @@
     "openedAt": "13:07",
     "lastMark": 8.98,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "15:52",
+    "lastMarkTime": "16:07",
     "markSource": "chain",
     "marks": [
      {
@@ -15195,7 +15237,7 @@
       "mark": 8.98,
       "source": "chain",
       "price": 466.63,
-      "time": "15:52"
+      "time": "16:07"
      }
     ]
    },

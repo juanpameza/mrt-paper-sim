@@ -5236,10 +5236,31 @@
    "action": "skip",
    "reason": "RSI 55.1 below 70",
    "time": "13:07"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "DIS",
+   "action": "skip",
+   "reason": "RSI 69.7 below 70",
+   "time": "13:22"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "V",
+   "action": "skip",
+   "reason": "RSI 66.2 below 70",
+   "time": "13:22"
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "GE",
+   "action": "skip",
+   "reason": "RSI 63.6 below 70",
+   "time": "13:22"
   }
  ],
  "lastBar": "2026-12-24",
- "lastRun": "2026-12-24T18:07:18",
+ "lastRun": "2026-12-24T18:22:13",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -5323,7 +5344,7 @@
   },
   "GE": {
    "date": "2026-12-24",
-   "reason": "RSI 63.7 below 70"
+   "reason": "RSI 63.6 below 70"
   },
   "UAL": {
    "date": "2026-12-14",
@@ -5331,7 +5352,7 @@
   },
   "DIS": {
    "date": "2026-12-24",
-   "reason": "RSI 69.9 below 70"
+   "reason": "RSI 69.7 below 70"
   },
   "CVS": {
    "date": "2026-12-17",
@@ -5359,7 +5380,7 @@
   },
   "V": {
    "date": "2026-12-24",
-   "reason": "RSI 66.6 below 70"
+   "reason": "RSI 66.2 below 70"
   },
   "GS": {
    "date": "2026-11-25",
@@ -5466,7 +5487,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-24T13:07-05:00",
+ "lastPoll": "2026-12-24T13:22-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -11188,9 +11209,9 @@
      },
      "createdAt": "2026-12-18T21:07:08",
      "openedAt": "16:07",
-     "lastMark": 3.19,
+     "lastMark": 3.12,
      "lastMarkDate": "2026-12-24",
-     "lastMarkTime": "13:07",
+     "lastMarkTime": "13:22",
      "markSource": "chain",
      "marks": [
       {
@@ -11223,10 +11244,10 @@
       },
       {
        "date": "2026-12-24",
-       "mark": 3.19,
+       "mark": 3.12,
        "source": "chain",
-       "price": 160.18,
-       "time": "13:07"
+       "price": 160.04,
+       "time": "13:22"
       }
      ]
     }
@@ -14723,7 +14744,7 @@
     "openedAt": "09:52",
     "lastMark": 4.24,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "13:07",
+    "lastMarkTime": "13:22",
     "markSource": "chain",
     "marks": [
      {
@@ -14779,8 +14800,8 @@
       "date": "2026-12-24",
       "mark": 4.24,
       "source": "chain",
-      "price": 209.81,
-      "time": "13:07"
+      "price": 209.91,
+      "time": "13:22"
      }
     ]
    },
@@ -14971,9 +14992,9 @@
     },
     "createdAt": "2026-12-15T17:07:14",
     "openedAt": "12:07",
-    "lastMark": 4.55,
+    "lastMark": 4.54,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "13:07",
+    "lastMarkTime": "13:22",
     "markSource": "chain",
     "marks": [
      {
@@ -15027,10 +15048,10 @@
      },
      {
       "date": "2026-12-24",
-      "mark": 4.55,
+      "mark": 4.54,
       "source": "chain",
-      "price": 62.08,
-      "time": "13:07"
+      "price": 62.12,
+      "time": "13:22"
      }
     ]
    },
@@ -15091,9 +15112,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.88,
+    "lastMark": 8.98,
     "lastMarkDate": "2026-12-24",
-    "lastMarkTime": "13:07",
+    "lastMarkTime": "13:22",
     "markSource": "chain",
     "marks": [
      {
@@ -15147,10 +15168,10 @@
      },
      {
       "date": "2026-12-24",
-      "mark": 8.88,
+      "mark": 8.98,
       "source": "chain",
       "price": 466.63,
-      "time": "13:07"
+      "time": "13:22"
      }
     ]
    },
@@ -20598,6 +20619,27 @@
     "action": "skip",
     "reason": "RSI 55.1 below 70",
     "time": "13:07"
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "DIS",
+    "action": "skip",
+    "reason": "RSI 69.7 below 70",
+    "time": "13:22"
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "V",
+    "action": "skip",
+    "reason": "RSI 66.2 below 70",
+    "time": "13:22"
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "GE",
+    "action": "skip",
+    "reason": "RSI 63.6 below 70",
+    "time": "13:22"
    }
   ],
   "lastSkip": {
@@ -20607,7 +20649,7 @@
    },
    "DIS": {
     "date": "2026-12-24",
-    "reason": "RSI 69.9 below 70"
+    "reason": "RSI 69.7 below 70"
    },
    "ABNB": {
     "date": "2026-12-10",
@@ -20651,7 +20693,7 @@
    },
    "GE": {
     "date": "2026-12-24",
-    "reason": "RSI 63.7 below 70"
+    "reason": "RSI 63.6 below 70"
    },
    "COP": {
     "date": "2026-12-16",
@@ -20819,7 +20861,7 @@
    },
    "V": {
     "date": "2026-12-24",
-    "reason": "RSI 66.6 below 70"
+    "reason": "RSI 66.2 below 70"
    }
   }
  }

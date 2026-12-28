@@ -5516,10 +5516,31 @@
    "action": "skip",
    "reason": "RSI 60.9 below 70",
    "time": "13:07"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "V",
+   "action": "skip",
+   "reason": "RSI 66.7 below 70",
+   "time": "13:22"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "GE",
+   "action": "skip",
+   "reason": "RSI 63.4 below 70",
+   "time": "13:22"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "NFLX",
+   "action": "skip",
+   "reason": "RSI 61.1 below 70",
+   "time": "13:22"
   }
  ],
  "lastBar": "2026-12-28",
- "lastRun": "2026-12-28T18:07:07",
+ "lastRun": "2026-12-28T18:22:14",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -5603,7 +5624,7 @@
   },
   "GE": {
    "date": "2026-12-28",
-   "reason": "RSI 63.2 below 70"
+   "reason": "RSI 63.4 below 70"
   },
   "UAL": {
    "date": "2026-12-14",
@@ -5639,7 +5660,7 @@
   },
   "V": {
    "date": "2026-12-28",
-   "reason": "RSI 66.8 below 70"
+   "reason": "RSI 66.7 below 70"
   },
   "GS": {
    "date": "2026-11-25",
@@ -5727,7 +5748,7 @@
   },
   "NFLX": {
    "date": "2026-12-28",
-   "reason": "RSI 60.9 below 70"
+   "reason": "RSI 61.1 below 70"
   },
   "META": {
    "date": "2026-12-23",
@@ -5746,7 +5767,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-28T13:07-05:00",
+ "lastPoll": "2026-12-28T13:22-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -11510,9 +11531,9 @@
      },
      "createdAt": "2026-12-18T21:07:08",
      "openedAt": "16:07",
-     "lastMark": 3.46,
+     "lastMark": 3.43,
      "lastMarkDate": "2026-12-28",
-     "lastMarkTime": "13:07",
+     "lastMarkTime": "13:22",
      "markSource": "chain",
      "marks": [
       {
@@ -11552,10 +11573,10 @@
       },
       {
        "date": "2026-12-28",
-       "mark": 3.46,
+       "mark": 3.43,
        "source": "chain",
-       "price": 161.09,
-       "time": "13:07"
+       "price": 161.06,
+       "time": "13:22"
       }
      ]
     }
@@ -15050,9 +15071,9 @@
     },
     "createdAt": "2026-12-15T14:52:08",
     "openedAt": "09:52",
-    "lastMark": 4.59,
+    "lastMark": 4.58,
     "lastMarkDate": "2026-12-28",
-    "lastMarkTime": "13:07",
+    "lastMarkTime": "13:22",
     "markSource": "chain",
     "marks": [
      {
@@ -15113,10 +15134,10 @@
      },
      {
       "date": "2026-12-28",
-      "mark": 4.59,
+      "mark": 4.58,
       "source": "chain",
       "price": 212.46,
-      "time": "13:07"
+      "time": "13:22"
      }
     ]
    },
@@ -15437,9 +15458,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 9.18,
+    "lastMark": 9.2,
     "lastMarkDate": "2026-12-28",
-    "lastMarkTime": "13:07",
+    "lastMarkTime": "13:22",
     "markSource": "chain",
     "marks": [
      {
@@ -15500,10 +15521,10 @@
      },
      {
       "date": "2026-12-28",
-      "mark": 9.18,
+      "mark": 9.2,
       "source": "chain",
-      "price": 464.52,
-      "time": "13:07"
+      "price": 465.14,
+      "time": "13:22"
      }
     ]
    },
@@ -21242,6 +21263,27 @@
     "action": "skip",
     "reason": "RSI 60.9 below 70",
     "time": "13:07"
+   },
+   {
+    "date": "2026-12-28",
+    "ticker": "V",
+    "action": "skip",
+    "reason": "RSI 66.7 below 70",
+    "time": "13:22"
+   },
+   {
+    "date": "2026-12-28",
+    "ticker": "GE",
+    "action": "skip",
+    "reason": "RSI 63.4 below 70",
+    "time": "13:22"
+   },
+   {
+    "date": "2026-12-28",
+    "ticker": "NFLX",
+    "action": "skip",
+    "reason": "RSI 61.1 below 70",
+    "time": "13:22"
    }
   ],
   "lastSkip": {
@@ -21295,7 +21337,7 @@
    },
    "GE": {
     "date": "2026-12-28",
-    "reason": "RSI 63.2 below 70"
+    "reason": "RSI 63.4 below 70"
    },
    "COP": {
     "date": "2026-12-16",
@@ -21367,7 +21409,7 @@
    },
    "NFLX": {
     "date": "2026-12-28",
-    "reason": "RSI 60.9 below 70"
+    "reason": "RSI 61.1 below 70"
    },
    "MRK": {
     "date": "2026-11-20",
@@ -21463,7 +21505,7 @@
    },
    "V": {
     "date": "2026-12-28",
-    "reason": "RSI 66.8 below 70"
+    "reason": "RSI 66.7 below 70"
    }
   }
  }

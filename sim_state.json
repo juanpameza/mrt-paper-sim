@@ -5446,10 +5446,31 @@
    "action": "skip",
    "reason": "RSI 60.6 below 70",
    "time": "12:07"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "V",
+   "action": "skip",
+   "reason": "RSI 66.9 below 70",
+   "time": "12:22"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "GE",
+   "action": "skip",
+   "reason": "RSI 63.5 below 70",
+   "time": "12:22"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "NFLX",
+   "action": "skip",
+   "reason": "RSI 60.7 below 70",
+   "time": "12:22"
   }
  ],
  "lastBar": "2026-12-28",
- "lastRun": "2026-12-28T17:07:09",
+ "lastRun": "2026-12-28T17:22:12",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -5533,7 +5554,7 @@
   },
   "GE": {
    "date": "2026-12-28",
-   "reason": "RSI 63.2 below 70"
+   "reason": "RSI 63.5 below 70"
   },
   "UAL": {
    "date": "2026-12-14",
@@ -5569,7 +5590,7 @@
   },
   "V": {
    "date": "2026-12-28",
-   "reason": "RSI 66.7 below 70"
+   "reason": "RSI 66.9 below 70"
   },
   "GS": {
    "date": "2026-11-25",
@@ -5657,7 +5678,7 @@
   },
   "NFLX": {
    "date": "2026-12-28",
-   "reason": "RSI 60.6 below 70"
+   "reason": "RSI 60.7 below 70"
   },
   "META": {
    "date": "2026-12-23",
@@ -5676,7 +5697,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-28T12:07-05:00",
+ "lastPoll": "2026-12-28T12:22-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -11440,9 +11461,9 @@
      },
      "createdAt": "2026-12-18T21:07:08",
      "openedAt": "16:07",
-     "lastMark": 3.42,
+     "lastMark": 3.47,
      "lastMarkDate": "2026-12-28",
-     "lastMarkTime": "12:07",
+     "lastMarkTime": "12:22",
      "markSource": "chain",
      "marks": [
       {
@@ -11482,10 +11503,10 @@
       },
       {
        "date": "2026-12-28",
-       "mark": 3.42,
+       "mark": 3.47,
        "source": "chain",
-       "price": 161.09,
-       "time": "12:07"
+       "price": 161.04,
+       "time": "12:22"
       }
      ]
     }
@@ -14980,9 +15001,9 @@
     },
     "createdAt": "2026-12-15T14:52:08",
     "openedAt": "09:52",
-    "lastMark": 4.6,
+    "lastMark": 4.54,
     "lastMarkDate": "2026-12-28",
-    "lastMarkTime": "12:07",
+    "lastMarkTime": "12:22",
     "markSource": "chain",
     "marks": [
      {
@@ -15043,10 +15064,10 @@
      },
      {
       "date": "2026-12-28",
-      "mark": 4.6,
+      "mark": 4.54,
       "source": "chain",
-      "price": 212.19,
-      "time": "12:07"
+      "price": 212.12,
+      "time": "12:22"
      }
     ]
    },
@@ -15367,9 +15388,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 9.1,
+    "lastMark": 9.43,
     "lastMarkDate": "2026-12-28",
-    "lastMarkTime": "12:07",
+    "lastMarkTime": "12:22",
     "markSource": "chain",
     "marks": [
      {
@@ -15430,10 +15451,10 @@
      },
      {
       "date": "2026-12-28",
-      "mark": 9.1,
+      "mark": 9.43,
       "source": "chain",
-      "price": 465.64,
-      "time": "12:07"
+      "price": 465.71,
+      "time": "12:22"
      }
     ]
    },
@@ -21102,6 +21123,27 @@
     "action": "skip",
     "reason": "RSI 60.6 below 70",
     "time": "12:07"
+   },
+   {
+    "date": "2026-12-28",
+    "ticker": "V",
+    "action": "skip",
+    "reason": "RSI 66.9 below 70",
+    "time": "12:22"
+   },
+   {
+    "date": "2026-12-28",
+    "ticker": "GE",
+    "action": "skip",
+    "reason": "RSI 63.5 below 70",
+    "time": "12:22"
+   },
+   {
+    "date": "2026-12-28",
+    "ticker": "NFLX",
+    "action": "skip",
+    "reason": "RSI 60.7 below 70",
+    "time": "12:22"
    }
   ],
   "lastSkip": {
@@ -21155,7 +21197,7 @@
    },
    "GE": {
     "date": "2026-12-28",
-    "reason": "RSI 63.2 below 70"
+    "reason": "RSI 63.5 below 70"
    },
    "COP": {
     "date": "2026-12-16",
@@ -21227,7 +21269,7 @@
    },
    "NFLX": {
     "date": "2026-12-28",
-    "reason": "RSI 60.6 below 70"
+    "reason": "RSI 60.7 below 70"
    },
    "MRK": {
     "date": "2026-11-20",
@@ -21323,7 +21365,7 @@
    },
    "V": {
     "date": "2026-12-28",
-    "reason": "RSI 66.7 below 70"
+    "reason": "RSI 66.9 below 70"
    }
   }
  }

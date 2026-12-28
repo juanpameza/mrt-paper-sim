@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-28T21:07:15",
+ "generatedAt": "2026-12-28T21:22:25",
  "asof": "2026-12-28",
- "lastPoll": "2026-12-28T16:07-05:00",
+ "lastPoll": "2026-12-28T16:22-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,13 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-23",
-   "ticker": "META",
-   "action": "skip",
-   "reason": "RSI 67.8 below 70",
-   "time": "09:36"
   },
   {
    "date": "2026-12-23",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "RSI 59.8 below 70",
    "time": "16:07"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "V",
+   "action": "skip",
+   "reason": "RSI 66.2 below 70",
+   "time": "16:22"
   }
  ],
  "shadow": {
@@ -3641,13 +3641,6 @@
      }
     },
     {
-     "date": "2026-12-15",
-     "ticker": "BA",
-     "action": "skip",
-     "reason": "no strike pair passed (2027-01-15): 150/155: short leg open interest 670 < 1000; 145/150: long leg open interest 723 < 1000; 155/160: long leg open interest 670 < 1000",
-     "time": "16:37"
-    },
-    {
      "date": "2026-12-16",
      "ticker": "UBER",
      "action": "exit",
@@ -4232,6 +4225,13 @@
      "action": "skip",
      "reason": "RSI 59.8 below 70",
      "time": "16:07"
+    },
+    {
+     "date": "2026-12-28",
+     "ticker": "V",
+     "action": "skip",
+     "reason": "RSI 66.2 below 70",
+     "time": "16:22"
     }
    ]
   },
@@ -5333,9 +5333,9 @@
      },
      "createdAt": "2026-12-18T21:07:08",
      "openedAt": "16:07",
-     "lastMark": 3.45,
+     "lastMark": 3.48,
      "lastMarkDate": "2026-12-28",
-     "lastMarkTime": "16:07",
+     "lastMarkTime": "16:22",
      "markSource": "chain",
      "marks": [
       {
@@ -5375,10 +5375,10 @@
       },
       {
        "date": "2026-12-28",
-       "mark": 3.45,
+       "mark": 3.48,
        "source": "chain",
        "price": 161.4,
-       "time": "16:07"
+       "time": "16:22"
       }
      ]
     }
@@ -7611,9 +7611,9 @@
     },
     "createdAt": "2026-12-15T14:52:08",
     "openedAt": "09:52",
-    "lastMark": 4.57,
+    "lastMark": 4.19,
     "lastMarkDate": "2026-12-28",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -7674,10 +7674,10 @@
      },
      {
       "date": "2026-12-28",
-      "mark": 4.57,
+      "mark": 4.19,
       "source": "chain",
-      "price": 213.22,
-      "time": "16:07"
+      "price": 213.21,
+      "time": "16:22"
      }
     ]
    },
@@ -7998,9 +7998,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 9.0,
+    "lastMark": 8.95,
     "lastMarkDate": "2026-12-28",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -8061,10 +8061,10 @@
      },
      {
       "date": "2026-12-28",
-      "mark": 9.0,
+      "mark": 8.95,
       "source": "chain",
       "price": 463.73,
-      "time": "16:07"
+      "time": "16:22"
      }
     ]
    },
@@ -8640,13 +8640,6 @@
      "exit": 3.79,
      "pnl": 186.4
     }
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "GE",
-    "action": "skip",
-    "reason": "RSI 63.6 below 70",
-    "time": "10:52"
    },
    {
     "date": "2026-12-24",
@@ -9491,6 +9484,13 @@
     "action": "skip",
     "reason": "RSI 59.8 below 70",
     "time": "16:07"
+   },
+   {
+    "date": "2026-12-28",
+    "ticker": "V",
+    "action": "skip",
+    "reason": "RSI 66.2 below 70",
+    "time": "16:22"
    }
   ]
  }

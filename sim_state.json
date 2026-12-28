@@ -5404,10 +5404,17 @@
    "action": "skip",
    "reason": "RSI 66.9 below 70",
    "time": "11:22"
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "NFLX",
+   "action": "skip",
+   "reason": "RSI 59.7 below 70",
+   "time": "11:37"
   }
  ],
  "lastBar": "2026-12-28",
- "lastRun": "2026-12-28T16:22:13",
+ "lastRun": "2026-12-28T16:37:16",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -5615,7 +5622,7 @@
   },
   "NFLX": {
    "date": "2026-12-28",
-   "reason": "RSI 59.4 below 70"
+   "reason": "RSI 59.7 below 70"
   },
   "META": {
    "date": "2026-12-23",
@@ -5634,7 +5641,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-28T11:22-05:00",
+ "lastPoll": "2026-12-28T11:37-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -11398,9 +11405,9 @@
      },
      "createdAt": "2026-12-18T21:07:08",
      "openedAt": "16:07",
-     "lastMark": 3.35,
+     "lastMark": 3.51,
      "lastMarkDate": "2026-12-28",
-     "lastMarkTime": "11:22",
+     "lastMarkTime": "11:37",
      "markSource": "chain",
      "marks": [
       {
@@ -11440,10 +11447,10 @@
       },
       {
        "date": "2026-12-28",
-       "mark": 3.35,
+       "mark": 3.51,
        "source": "chain",
-       "price": 161.38,
-       "time": "11:22"
+       "price": 161.18,
+       "time": "11:37"
       }
      ]
     }
@@ -14938,9 +14945,9 @@
     },
     "createdAt": "2026-12-15T14:52:08",
     "openedAt": "09:52",
-    "lastMark": 4.47,
+    "lastMark": 4.1,
     "lastMarkDate": "2026-12-28",
-    "lastMarkTime": "11:22",
+    "lastMarkTime": "11:37",
     "markSource": "chain",
     "marks": [
      {
@@ -15001,10 +15008,10 @@
      },
      {
       "date": "2026-12-28",
-      "mark": 4.47,
+      "mark": 4.1,
       "source": "chain",
-      "price": 211.99,
-      "time": "11:22"
+      "price": 212.07,
+      "time": "11:37"
      }
     ]
    },
@@ -15325,9 +15332,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.7,
+    "lastMark": 8.72,
     "lastMarkDate": "2026-12-28",
-    "lastMarkTime": "11:22",
+    "lastMarkTime": "11:37",
     "markSource": "chain",
     "marks": [
      {
@@ -15388,10 +15395,10 @@
      },
      {
       "date": "2026-12-28",
-      "mark": 8.7,
+      "mark": 8.72,
       "source": "chain",
-      "price": 463.89,
-      "time": "11:22"
+      "price": 464.62,
+      "time": "11:37"
      }
     ]
    },
@@ -21018,6 +21025,13 @@
     "action": "skip",
     "reason": "RSI 66.9 below 70",
     "time": "11:22"
+   },
+   {
+    "date": "2026-12-28",
+    "ticker": "NFLX",
+    "action": "skip",
+    "reason": "RSI 59.7 below 70",
+    "time": "11:37"
    }
   ],
   "lastSkip": {
@@ -21143,7 +21157,7 @@
    },
    "NFLX": {
     "date": "2026-12-28",
-    "reason": "RSI 59.4 below 70"
+    "reason": "RSI 59.7 below 70"
    },
    "MRK": {
     "date": "2026-11-20",

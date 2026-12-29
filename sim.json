@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T18:07:12",
+ "generatedAt": "2026-12-29T18:22:12",
  "asof": "2026-12-29",
- "lastPoll": "2026-12-29T13:07-05:00",
+ "lastPoll": "2026-12-29T13:22-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -6195,7 +6195,7 @@
   }
  },
  "signals": {
-  "equity": 2986.4,
+  "equity": 3228.8,
   "trades": {
    "s65edfe7368": {
     "id": "s65edfe7368",
@@ -7600,7 +7600,7 @@
     "stopPct": 50.0,
     "targetPct": 100.0,
     "entryFees": 1.3,
-    "status": "open",
+    "status": "closed",
     "book": "signals",
     "signal": {
      "price": 196.25,
@@ -7639,9 +7639,9 @@
     },
     "createdAt": "2026-12-15T14:52:08",
     "openedAt": "09:52",
-    "lastMark": 4.53,
+    "lastMark": 5.0,
     "lastMarkDate": "2026-12-29",
-    "lastMarkTime": "13:07",
+    "lastMarkTime": "13:22",
     "markSource": "chain",
     "marks": [
      {
@@ -7709,12 +7709,22 @@
      },
      {
       "date": "2026-12-29",
-      "mark": 4.53,
+      "mark": 5.0,
       "source": "chain",
-      "price": 215.07,
-      "time": "13:07"
+      "price": 215.04,
+      "time": "13:22"
      }
-    ]
+    ],
+    "closed": "2026-12-29",
+    "exitPrice": 4.95,
+    "exitMark": 5.0,
+    "exitReason": "target",
+    "exitFees": 1.3,
+    "fees": 2.6,
+    "pnlGross": 245.0,
+    "pnl": 242.4,
+    "closedAt": "2026-12-29T18:22:12",
+    "closedTime": "13:22"
    },
    "s97e22ce71a": {
     "id": "s97e22ce71a",
@@ -8033,9 +8043,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.96,
+    "lastMark": 8.74,
     "lastMarkDate": "2026-12-29",
-    "lastMarkTime": "13:07",
+    "lastMarkTime": "13:22",
     "markSource": "chain",
     "marks": [
      {
@@ -8103,10 +8113,10 @@
      },
      {
       "date": "2026-12-29",
-      "mark": 8.96,
+      "mark": 8.74,
       "source": "chain",
-      "price": 460.14,
-      "time": "13:07"
+      "price": 459.83,
+      "time": "13:22"
      }
     ]
    },
@@ -9533,6 +9543,17 @@
     "action": "skip",
     "reason": "RSI 66.2 below 70",
     "time": "16:22"
+   },
+   {
+    "date": "2026-12-29",
+    "ticker": "CVX",
+    "action": "exit",
+    "reason": "target",
+    "time": "13:22",
+    "detail": {
+     "exit": 4.95,
+     "pnl": 242.4
+    }
    }
   ]
  }

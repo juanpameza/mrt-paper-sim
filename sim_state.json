@@ -5775,10 +5775,17 @@
    "action": "skip",
    "reason": "RSI 34.6 above 30",
    "time": "16:07"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "BABA",
+   "action": "skip",
+   "reason": "RSI 34.7 above 30",
+   "time": "16:22"
   }
  ],
  "lastBar": "2026-12-29",
- "lastRun": "2026-12-29T21:07:10",
+ "lastRun": "2026-12-29T21:22:07",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -5974,7 +5981,7 @@
   },
   "BABA": {
    "date": "2026-12-29",
-   "reason": "RSI 34.6 above 30"
+   "reason": "RSI 34.7 above 30"
   },
   "GLD": {
    "date": "2026-11-25",
@@ -6005,7 +6012,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-29T16:07-05:00",
+ "lastPoll": "2026-12-29T16:22-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -10485,6 +10492,13 @@
      "action": "skip",
      "reason": "squeeze: bands inside Keltner",
      "time": "16:07"
+    },
+    {
+     "date": "2026-12-29",
+     "ticker": "BABA",
+     "action": "skip",
+     "reason": "RSI 34.7 above 30",
+     "time": "16:22"
     }
    ],
    "lastSkip": {
@@ -10674,7 +10688,7 @@
     },
     "BABA": {
      "date": "2026-12-29",
-     "reason": "RSI 34.6 above 30"
+     "reason": "RSI 34.7 above 30"
     },
     "GLD": {
      "date": "2026-11-25",
@@ -15783,9 +15797,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.67,
+    "lastMark": 9.23,
     "lastMarkDate": "2026-12-29",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -15853,10 +15867,10 @@
      },
      {
       "date": "2026-12-29",
-      "mark": 8.67,
+      "mark": 9.23,
       "source": "chain",
       "price": 461.84,
-      "time": "16:07"
+      "time": "16:22"
      }
     ]
    },
@@ -21865,6 +21879,13 @@
     "action": "skip",
     "reason": "RSI 34.6 above 30",
     "time": "16:07"
+   },
+   {
+    "date": "2026-12-29",
+    "ticker": "BABA",
+    "action": "skip",
+    "reason": "RSI 34.7 above 30",
+    "time": "16:22"
    }
   ],
   "lastSkip": {
@@ -21942,7 +21963,7 @@
    },
    "BABA": {
     "date": "2026-12-29",
-    "reason": "RSI 34.6 above 30"
+    "reason": "RSI 34.7 above 30"
    },
    "ABBV": {
     "date": "2026-12-29",

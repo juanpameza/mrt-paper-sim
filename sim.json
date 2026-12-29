@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T21:07:10",
+ "generatedAt": "2026-12-29T21:22:07",
  "asof": "2026-12-29",
- "lastPoll": "2026-12-29T16:07-05:00",
+ "lastPoll": "2026-12-29T16:22-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,13 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-23",
-   "ticker": "NFLX",
-   "action": "skip",
-   "reason": "RSI 59.4 below 70",
-   "time": "09:52"
   },
   {
    "date": "2026-12-23",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "RSI 34.6 above 30",
    "time": "16:07"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "BABA",
+   "action": "skip",
+   "reason": "RSI 34.7 above 30",
+   "time": "16:22"
   }
  ],
  "shadow": {
@@ -3653,13 +3653,6 @@
     },
     {
      "date": "2026-12-16",
-     "ticker": "JPM",
-     "action": "skip",
-     "reason": "earnings 2027-01-14 before expiry 2027-01-15",
-     "time": "16:07"
-    },
-    {
-     "date": "2026-12-16",
      "ticker": "UBER",
      "action": "skip",
      "reason": "valid setup, already traded today",
@@ -4232,6 +4225,13 @@
      "action": "skip",
      "reason": "squeeze: bands inside Keltner",
      "time": "16:07"
+    },
+    {
+     "date": "2026-12-29",
+     "ticker": "BABA",
+     "action": "skip",
+     "reason": "RSI 34.7 above 30",
+     "time": "16:22"
     }
    ]
   },
@@ -8043,9 +8043,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.67,
+    "lastMark": 9.23,
     "lastMarkDate": "2026-12-29",
-    "lastMarkTime": "16:07",
+    "lastMarkTime": "16:22",
     "markSource": "chain",
     "marks": [
      {
@@ -8113,10 +8113,10 @@
      },
      {
       "date": "2026-12-29",
-      "mark": 8.67,
+      "mark": 9.23,
       "source": "chain",
       "price": 461.84,
-      "time": "16:07"
+      "time": "16:22"
      }
     ]
    },
@@ -8692,13 +8692,6 @@
      "exit": 3.79,
      "pnl": 186.4
     }
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "NFLX",
-    "action": "skip",
-    "reason": "RSI 64.3 below 70",
-    "time": "11:07"
    },
    {
     "date": "2026-12-24",
@@ -9554,6 +9547,13 @@
     "action": "skip",
     "reason": "RSI 34.6 above 30",
     "time": "16:07"
+   },
+   {
+    "date": "2026-12-29",
+    "ticker": "BABA",
+    "action": "skip",
+    "reason": "RSI 34.7 above 30",
+    "time": "16:22"
    }
   ]
  }

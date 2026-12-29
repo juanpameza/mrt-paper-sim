@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T20:22:12",
+ "generatedAt": "2026-12-29T20:37:07",
  "asof": "2026-12-29",
- "lastPoll": "2026-12-29T15:22-05:00",
+ "lastPoll": "2026-12-29T15:37-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,20 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-23",
-   "ticker": "AMZN",
-   "action": "skip",
-   "reason": "RSI 62.0 below 70",
-   "time": "09:36"
-  },
-  {
-   "date": "2026-12-23",
-   "ticker": "NFLX",
-   "action": "skip",
-   "reason": "RSI 58.9 below 70",
-   "time": "09:36"
   },
   {
    "date": "2026-12-23",
@@ -2670,6 +2656,20 @@
    "action": "skip",
    "reason": "RSI 66.2 below 70",
    "time": "16:22"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "BABA",
+   "action": "skip",
+   "reason": "RSI 34.3 above 30",
+   "time": "15:37"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "ABBV",
+   "action": "skip",
+   "reason": "squeeze: bands inside Keltner",
+   "time": "15:37"
   }
  ],
  "shadow": {
@@ -8043,9 +8043,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.78,
+    "lastMark": 8.5,
     "lastMarkDate": "2026-12-29",
-    "lastMarkTime": "15:22",
+    "lastMarkTime": "15:37",
     "markSource": "chain",
     "marks": [
      {
@@ -8113,10 +8113,10 @@
      },
      {
       "date": "2026-12-29",
-      "mark": 8.78,
+      "mark": 8.5,
       "source": "chain",
-      "price": 461.68,
-      "time": "15:22"
+      "price": 461.44,
+      "time": "15:37"
      }
     ]
    },
@@ -8692,20 +8692,6 @@
      "exit": 3.79,
      "pnl": 186.4
     }
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "AMZN",
-    "action": "skip",
-    "reason": "RSI 63.5 below 70",
-    "time": "10:52"
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "HOOD",
-    "action": "skip",
-    "reason": "RSI 55.0 below 70",
-    "time": "10:52"
    },
    {
     "date": "2026-12-24",
@@ -9554,6 +9540,20 @@
      "exit": 4.95,
      "pnl": 242.4
     }
+   },
+   {
+    "date": "2026-12-29",
+    "ticker": "BABA",
+    "action": "skip",
+    "reason": "RSI 34.3 above 30",
+    "time": "15:37"
+   },
+   {
+    "date": "2026-12-29",
+    "ticker": "ABBV",
+    "action": "skip",
+    "reason": "squeeze: bands inside Keltner",
+    "time": "15:37"
    }
   ]
  }

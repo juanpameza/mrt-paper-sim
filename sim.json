@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-30T15:37:20",
+ "generatedAt": "2026-12-30T15:52:06",
  "asof": "2026-12-30",
- "lastPoll": "2026-12-30T10:37-05:00",
+ "lastPoll": "2026-12-30T10:52-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,13 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-23",
-   "ticker": "META",
-   "action": "skip",
-   "reason": "RSI 67.4 below 70",
-   "time": "10:22"
   },
   {
    "date": "2026-12-23",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "RSI 55.9 below 70",
    "time": "10:37"
+  },
+  {
+   "date": "2026-12-30",
+   "ticker": "UAL",
+   "action": "skip",
+   "reason": "RSI 55.6 below 70",
+   "time": "10:52"
   }
  ],
  "shadow": {
@@ -8043,9 +8043,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 9.35,
+    "lastMark": 9.32,
     "lastMarkDate": "2026-12-30",
-    "lastMarkTime": "10:37",
+    "lastMarkTime": "10:52",
     "markSource": "chain",
     "marks": [
      {
@@ -8120,10 +8120,10 @@
      },
      {
       "date": "2026-12-30",
-      "mark": 9.35,
+      "mark": 9.32,
       "source": "chain",
-      "price": 463.96,
-      "time": "10:37"
+      "price": 464.31,
+      "time": "10:52"
      }
     ]
    },
@@ -8699,13 +8699,6 @@
      "exit": 3.79,
      "pnl": 186.4
     }
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "GE",
-    "action": "skip",
-    "reason": "RSI 64.0 below 70",
-    "time": "11:22"
    },
    {
     "date": "2026-12-24",
@@ -9561,6 +9554,13 @@
     "action": "skip",
     "reason": "RSI 55.9 below 70",
     "time": "10:37"
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "UAL",
+    "action": "skip",
+    "reason": "RSI 55.6 below 70",
+    "time": "10:52"
    }
   ]
  }

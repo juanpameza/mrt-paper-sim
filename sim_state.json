@@ -5890,7 +5890,7 @@
   }
  ],
  "lastBar": "2026-12-30",
- "lastRun": "2026-12-30T20:52:28",
+ "lastRun": "2026-12-30T21:07:08",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -6117,7 +6117,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-30T15:52-05:00",
+ "lastPoll": "2026-12-30T16:07-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -10604,6 +10604,20 @@
      "action": "skip",
      "reason": "RSI 34.7 above 30",
      "time": "16:22"
+    },
+    {
+     "date": "2026-12-30",
+     "ticker": "UAL",
+     "action": "skip",
+     "reason": "squeeze: bands inside Keltner",
+     "time": "16:07"
+    },
+    {
+     "date": "2026-12-30",
+     "ticker": "ABBV",
+     "action": "skip",
+     "reason": "squeeze: bands inside Keltner",
+     "time": "16:07"
     }
    ],
    "lastSkip": {
@@ -10644,7 +10658,7 @@
      "reason": "RSI 62.9 below 70"
     },
     "UAL": {
-     "date": "2026-12-14",
+     "date": "2026-12-30",
      "reason": "squeeze: bands inside Keltner"
     },
     "MSFT": {
@@ -10760,7 +10774,7 @@
      "reason": "RSI 42.9 above 30"
     },
     "ABBV": {
-     "date": "2026-12-29",
+     "date": "2026-12-30",
      "reason": "squeeze: bands inside Keltner"
     },
     "NEM": {
@@ -15902,9 +15916,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.6,
+    "lastMark": 9.25,
     "lastMarkDate": "2026-12-30",
-    "lastMarkTime": "15:52",
+    "lastMarkTime": "16:07",
     "markSource": "chain",
     "marks": [
      {
@@ -15979,10 +15993,10 @@
      },
      {
       "date": "2026-12-30",
-      "mark": 8.6,
+      "mark": 9.25,
       "source": "chain",
-      "price": 461.85,
-      "time": "15:52"
+      "price": 462.17,
+      "time": "16:07"
      }
     ]
    },

@@ -5887,10 +5887,17 @@
    "action": "skip",
    "reason": "squeeze: bands inside Keltner",
    "time": "15:52"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "FCX",
+   "action": "skip",
+   "reason": "RSI 61.3 below 70",
+   "time": "09:36"
   }
  ],
- "lastBar": "2026-12-30",
- "lastRun": "2026-12-30T21:37:10",
+ "lastBar": "2026-12-31",
+ "lastRun": "2026-12-31T14:36:35",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -6065,8 +6072,8 @@
    "reason": "RSI 33.8 above 30"
   },
   "FCX": {
-   "date": "2026-11-20",
-   "reason": "valid setup, already traded today"
+   "date": "2026-12-31",
+   "reason": "RSI 61.3 below 70"
   },
   "HOOD": {
    "date": "2026-12-24",
@@ -6117,7 +6124,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-30T16:37-05:00",
+ "lastPoll": "2026-12-31T09:36-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -15916,9 +15923,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.93,
-    "lastMarkDate": "2026-12-30",
-    "lastMarkTime": "16:37",
+    "lastMark": 8.65,
+    "lastMarkDate": "2026-12-31",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -15997,6 +16004,13 @@
       "source": "chain",
       "price": 462.17,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-31",
+      "mark": 8.65,
+      "source": "chain",
+      "price": 459.36,
+      "time": "09:36"
      }
     ]
    },
@@ -22117,6 +22131,13 @@
     "action": "skip",
     "reason": "squeeze: bands inside Keltner",
     "time": "15:52"
+   },
+   {
+    "date": "2026-12-31",
+    "ticker": "FCX",
+    "action": "skip",
+    "reason": "RSI 61.3 below 70",
+    "time": "09:36"
    }
   ],
   "lastSkip": {
@@ -22209,8 +22230,8 @@
     "reason": "RSI 36.2 above 30"
    },
    "FCX": {
-    "date": "2026-11-20",
-    "reason": "valid setup, already have a position"
+    "date": "2026-12-31",
+    "reason": "RSI 61.3 below 70"
    },
    "HOOD": {
     "date": "2026-12-24",

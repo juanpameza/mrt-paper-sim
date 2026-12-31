@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-30T21:37:10",
- "asof": "2026-12-30",
- "lastPoll": "2026-12-30T16:37-05:00",
+ "generatedAt": "2026-12-31T14:36:35",
+ "asof": "2026-12-31",
+ "lastPoll": "2026-12-31T09:36-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,13 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-23",
-   "ticker": "AMZN",
-   "action": "skip",
-   "reason": "RSI 61.5 below 70",
-   "time": "10:52"
   },
   {
    "date": "2026-12-23",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "squeeze: bands inside Keltner",
    "time": "15:52"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "FCX",
+   "action": "skip",
+   "reason": "RSI 61.3 below 70",
+   "time": "09:36"
   }
  ],
  "shadow": {
@@ -8043,9 +8043,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.93,
-    "lastMarkDate": "2026-12-30",
-    "lastMarkTime": "16:37",
+    "lastMark": 8.65,
+    "lastMarkDate": "2026-12-31",
+    "lastMarkTime": "09:36",
     "markSource": "chain",
     "marks": [
      {
@@ -8124,6 +8124,13 @@
       "source": "chain",
       "price": 462.17,
       "time": "16:37"
+     },
+     {
+      "date": "2026-12-31",
+      "mark": 8.65,
+      "source": "chain",
+      "price": 459.36,
+      "time": "09:36"
      }
     ]
    },
@@ -8699,13 +8706,6 @@
      "exit": 3.79,
      "pnl": 186.4
     }
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "AMZN",
-    "action": "skip",
-    "reason": "RSI 63.4 below 70",
-    "time": "11:52"
    },
    {
     "date": "2026-12-24",
@@ -9561,6 +9561,13 @@
     "action": "skip",
     "reason": "squeeze: bands inside Keltner",
     "time": "15:52"
+   },
+   {
+    "date": "2026-12-31",
+    "ticker": "FCX",
+    "action": "skip",
+    "reason": "RSI 61.3 below 70",
+    "time": "09:36"
    }
   ]
  }

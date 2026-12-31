@@ -6006,10 +6006,17 @@
    "action": "skip",
    "reason": "RSI 60.4 below 70",
    "time": "13:37"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "FCX",
+   "action": "skip",
+   "reason": "RSI 60.0 below 70",
+   "time": "13:52"
   }
  ],
  "lastBar": "2026-12-31",
- "lastRun": "2026-12-31T18:37:23",
+ "lastRun": "2026-12-31T18:52:14",
  "lastSkip": {
   "WMT": {
    "date": "2026-12-17",
@@ -6185,7 +6192,7 @@
   },
   "FCX": {
    "date": "2026-12-31",
-   "reason": "RSI 60.4 below 70"
+   "reason": "RSI 60.0 below 70"
   },
   "HOOD": {
    "date": "2026-12-24",
@@ -6236,7 +6243,7 @@
    "reason": "RSI 41.8 above 30"
   }
  },
- "lastPoll": "2026-12-31T13:37-05:00",
+ "lastPoll": "2026-12-31T13:52-05:00",
  "mode": "intraday",
  "shadow": {
   "close": {
@@ -16035,9 +16042,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 7.96,
+    "lastMark": 8.31,
     "lastMarkDate": "2026-12-31",
-    "lastMarkTime": "13:37",
+    "lastMarkTime": "13:52",
     "markSource": "chain",
     "marks": [
      {
@@ -16119,10 +16126,10 @@
      },
      {
       "date": "2026-12-31",
-      "mark": 7.96,
+      "mark": 8.31,
       "source": "chain",
-      "price": 455.23,
-      "time": "13:37"
+      "price": 454.89,
+      "time": "13:52"
      }
     ]
    },
@@ -22362,6 +22369,13 @@
     "action": "skip",
     "reason": "RSI 60.4 below 70",
     "time": "13:37"
+   },
+   {
+    "date": "2026-12-31",
+    "ticker": "FCX",
+    "action": "skip",
+    "reason": "RSI 60.0 below 70",
+    "time": "13:52"
    }
   ],
   "lastSkip": {
@@ -22455,7 +22469,7 @@
    },
    "FCX": {
     "date": "2026-12-31",
-    "reason": "RSI 60.4 below 70"
+    "reason": "RSI 60.0 below 70"
    },
    "HOOD": {
     "date": "2026-12-24",

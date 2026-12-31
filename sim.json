@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-31T15:22:11",
+ "generatedAt": "2026-12-31T15:37:04",
  "asof": "2026-12-31",
- "lastPoll": "2026-12-31T10:22-05:00",
+ "lastPoll": "2026-12-31T10:37-05:00",
  "mode": "intraday",
  "settings": {
   "startCapital": 2500.0,
@@ -920,13 +920,6 @@
     "exit": 0.8,
     "pnl": -117.6
    }
-  },
-  {
-   "date": "2026-12-23",
-   "ticker": "META",
-   "action": "skip",
-   "reason": "RSI 66.8 below 70",
-   "time": "11:22"
   },
   {
    "date": "2026-12-23",
@@ -2670,6 +2663,13 @@
    "action": "skip",
    "reason": "squeeze: bands inside Keltner",
    "time": "10:22"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "FCX",
+   "action": "skip",
+   "reason": "RSI 61.0 below 70",
+   "time": "10:37"
   }
  ],
  "shadow": {
@@ -8043,9 +8043,9 @@
     },
     "createdAt": "2026-12-15T18:07:07",
     "openedAt": "13:07",
-    "lastMark": 8.45,
+    "lastMark": 8.62,
     "lastMarkDate": "2026-12-31",
-    "lastMarkTime": "10:22",
+    "lastMarkTime": "10:37",
     "markSource": "chain",
     "marks": [
      {
@@ -8127,10 +8127,10 @@
      },
      {
       "date": "2026-12-31",
-      "mark": 8.45,
+      "mark": 8.62,
       "source": "chain",
-      "price": 458.27,
-      "time": "10:22"
+      "price": 456.97,
+      "time": "10:37"
      }
     ]
    },
@@ -8706,13 +8706,6 @@
      "exit": 3.79,
      "pnl": 186.4
     }
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "GE",
-    "action": "skip",
-    "reason": "RSI 63.8 below 70",
-    "time": "12:07"
    },
    {
     "date": "2026-12-24",
@@ -9568,6 +9561,13 @@
     "action": "skip",
     "reason": "squeeze: bands inside Keltner",
     "time": "10:22"
+   },
+   {
+    "date": "2026-12-31",
+    "ticker": "FCX",
+    "action": "skip",
+    "reason": "RSI 61.0 below 70",
+    "time": "10:37"
    }
   ]
  }
